@@ -1,0 +1,135 @@
+invoice_no,invoice_date,channel,product,qty,billed_mrp,correct_mrp,billed_margin,agreed_margin,billed_rate,correct_rate,issue,amount_lost
+INV5791,2025-06-26,Marketplace A,Trail Mix,234,480,525,0.32,0.32,326.4,357.0,Old MRP used,7160.4
+INV5416,2025-05-18,Marketplace B,Trail Mix,210,480,525,0.3,0.3,336.0,367.5,Old MRP used,6615.0
+INV5682,2025-06-14,Quick Commerce B,Trail Mix,198,480,525,0.35,0.35,312.0,341.25,Old MRP used,5791.5
+INV5434,2025-05-20,Marketplace A,Filter Coffee,228,390,425,0.32,0.32,265.2,289.0,Old MRP used,5426.4
+INV5666,2025-06-12,Quick Commerce B,Filter Coffee,228,390,425,0.35,0.35,253.5,276.25,Old MRP used,5187.0
+INV5057,2025-04-06,Marketplace A,Sesame Oil,234,420,420,0.37,0.32,264.6,285.6,Wrong margin,4914.0
+INV5816,2025-06-29,Quick Commerce A,Trail Mix,168,480,525,0.36,0.36,307.2,336.0,Old MRP used,4838.4
+INV5622,2025-06-08,Marketplace B,Sesame Oil,168,420,460,0.3,0.3,294.0,322.0,Old MRP used,4704.0
+INV5625,2025-06-09,Quick Commerce B,Sesame Oil,180,420,460,0.35,0.35,273.0,299.0,Old MRP used,4680.0
+INV5752,2025-06-22,Quick Commerce A,Trail Mix,150,480,525,0.36,0.36,307.2,336.0,Old MRP used,4320.0
+INV5697,2025-06-15,Quick Commerce B,Trail Mix,138,480,525,0.35,0.35,312.0,341.25,Old MRP used,4036.5
+INV5746,2025-06-20,Quick Commerce A,Sesame Oil,156,420,460,0.36,0.36,268.8,294.4,Old MRP used,3993.6
+INV5472,2025-05-23,Quick Commerce A,Peanut Butter,234,340,340,0.41,0.36,200.6,217.6,Wrong margin,3978.0
+INV5568,2025-06-02,Quick Commerce A,Sesame Oil,168,460,460,0.41,0.36,271.4,294.4,Wrong margin,3864.0
+INV5247,2025-04-28,Quick Commerce B,Filter Coffee,186,390,390,0.4,0.35,234.0,253.5,Wrong margin,3627.0
+INV5090,2025-04-11,Quick Commerce B,Filter Coffee,186,390,390,0.4,0.35,234.0,253.5,Wrong margin,3627.0
+INV5401,2025-05-17,Quick Commerce A,Sesame Oil,138,420,460,0.36,0.36,268.8,294.4,Old MRP used,3532.8
+INV5536,2025-05-30,Quick Commerce B,Sesame Oil,132,420,460,0.35,0.35,273.0,299.0,Old MRP used,3432.0
+INV5269,2025-04-30,Quick Commerce A,Peanut Butter,192,340,340,0.41,0.36,200.6,217.6,Wrong margin,3264.0
+INV5655,2025-06-11,Marketplace A,Filter Coffee,132,390,425,0.32,0.32,265.2,289.0,Old MRP used,3141.6
+INV5528,2025-05-29,Quick Commerce B,Red Lentils,234,210,230,0.35,0.35,136.5,149.5,Old MRP used,3042.0
+INV5810,2025-06-28,Quick Commerce B,Filter Coffee,126,390,425,0.35,0.35,253.5,276.25,Old MRP used,2866.5
+INV5592,2025-06-05,Quick Commerce B,Trail Mix,174,525,525,0.38,0.35,325.5,341.25,Wrong margin,2740.5
+INV5376,2025-05-14,Quick Commerce B,Sesame Oil,120,420,420,0.4,0.35,252.0,273.0,Wrong margin,2520.0
+INV5341,2025-05-09,Marketplace B,Sesame Oil,198,420,420,0.33,0.3,281.4,294.0,Wrong margin,2494.8
+INV5702,2025-06-16,Quick Commerce A,Green Tea,198,250,250,0.41,0.36,147.5,160.0,Wrong margin,2475.0
+INV5407,2025-05-17,Marketplace A,Pasta,234,180,195,0.32,0.32,122.4,132.6,Old MRP used,2386.8
+INV5460,2025-05-23,Marketplace A,Sesame Oil,84,420,460,0.32,0.32,285.6,312.8,Old MRP used,2284.8
+INV5426,2025-05-19,Quick Commerce A,Pasta,234,180,195,0.36,0.36,115.2,124.8,Old MRP used,2246.4
+INV5311,2025-05-05,Marketplace A,Peanut Butter,132,340,340,0.37,0.32,214.2,231.2,Wrong margin,2244.0
+INV5801,2025-06-27,Marketplace B,Filter Coffee,90,390,425,0.3,0.3,273.0,297.5,Old MRP used,2205.0
+INV5090,2025-04-11,Quick Commerce B,Sesame Oil,174,420,420,0.38,0.35,260.4,273.0,Wrong margin,2192.4
+INV5377,2025-05-14,Marketplace B,Trail Mix,90,480,480,0.35,0.3,312.0,336.0,Wrong margin,2160.0
+INV5805,2025-06-27,Quick Commerce B,Peanut Butter,126,340,340,0.4,0.35,204.0,221.0,Wrong margin,2142.0
+INV5353,2025-05-11,Marketplace B,Sesame Oil,102,420,420,0.35,0.3,273.0,294.0,Wrong margin,2142.0
+INV5463,2025-05-23,Quick Commerce B,Trail Mix,72,480,525,0.35,0.35,312.0,341.25,Old MRP used,2106.0
+INV5747,2025-06-21,Marketplace A,Green Tea,168,250,250,0.37,0.32,157.5,170.0,Wrong margin,2100.0
+INV5485,2025-05-24,Marketplace A,Sesame Oil,72,420,460,0.32,0.32,285.6,312.8,Old MRP used,1958.4
+INV5572,2025-06-03,Marketplace B,Red Lentils,138,210,230,0.3,0.3,147.0,161.0,Old MRP used,1932.0
+INV5697,2025-06-15,Quick Commerce B,Filter Coffee,90,425,425,0.4,0.35,255.0,276.25,Wrong margin,1912.5
+INV5750,2025-06-22,Marketplace B,Trail Mix,60,480,525,0.3,0.3,336.0,367.5,Old MRP used,1890.0
+INV5830,2025-06-30,Quick Commerce B,Red Lentils,144,210,230,0.35,0.35,136.5,149.5,Old MRP used,1872.0
+INV5794,2025-06-26,Marketplace A,Red Lentils,132,210,230,0.32,0.32,142.8,156.4,Old MRP used,1795.2
+INV5568,2025-06-02,Quick Commerce A,Filter Coffee,138,425,425,0.39,0.36,259.25,272.0,Wrong margin,1759.5
+INV5338,2025-05-09,Marketplace B,Filter Coffee,90,390,390,0.35,0.3,253.5,273.0,Wrong margin,1755.0
+INV5289,2025-05-02,Marketplace A,Filter Coffee,150,390,390,0.35,0.32,253.5,265.2,Wrong margin,1755.0
+INV5672,2025-06-13,Marketplace A,Sesame Oil,126,460,460,0.35,0.32,299.0,312.8,Wrong margin,1738.8
+INV5419,2025-05-18,Quick Commerce A,Sesame Oil,66,420,460,0.36,0.36,268.8,294.4,Old MRP used,1689.6
+INV5517,2025-05-28,Marketplace B,Filter Coffee,132,425,425,0.33,0.3,284.75,297.5,Wrong margin,1683.0
+INV5421,2025-05-19,Marketplace A,Sesame Oil,60,420,460,0.32,0.32,285.6,312.8,Old MRP used,1632.0
+INV5156,2025-04-17,Marketplace A,Green Tea,210,250,250,0.35,0.32,162.5,170.0,Wrong margin,1575.0
+INV5400,2025-05-17,Marketplace A,Filter Coffee,66,390,425,0.32,0.32,265.2,289.0,Old MRP used,1570.8
+INV5625,2025-06-09,Quick Commerce B,Red Lentils,216,230,230,0.38,0.35,142.6,149.5,Wrong margin,1490.4
+INV5510,2025-05-27,Marketplace B,Filter Coffee,60,390,425,0.3,0.3,273.0,297.5,Old MRP used,1470.0
+INV5700,2025-06-15,Marketplace A,Sesame Oil,54,420,460,0.32,0.32,285.6,312.8,Old MRP used,1468.8
+INV5029,2025-04-04,Marketplace A,Red Lentils,228,210,210,0.35,0.32,136.5,142.8,Wrong margin,1436.4
+INV5714,2025-06-17,Quick Commerce B,Protein Bar,216,120,130,0.35,0.35,78.0,84.5,Old MRP used,1404.0
+INV5330,2025-05-08,Marketplace A,Red Lentils,132,210,210,0.37,0.32,132.3,142.8,Wrong margin,1386.0
+INV5664,2025-06-12,Quick Commerce A,Sesame Oil,54,420,460,0.36,0.36,268.8,294.4,Old MRP used,1382.4
+INV5526,2025-05-29,Quick Commerce B,Filter Coffee,60,390,425,0.35,0.35,253.5,276.25,Old MRP used,1365.0
+INV5580,2025-06-04,Quick Commerce A,Peanut Butter,132,340,340,0.39,0.36,207.4,217.6,Wrong margin,1346.4
+INV5555,2025-06-01,Marketplace B,Sesame Oil,48,420,460,0.3,0.3,294.0,322.0,Old MRP used,1344.0
+INV5798,2025-06-27,Quick Commerce A,Filter Coffee,60,390,425,0.36,0.36,249.6,272.0,Old MRP used,1344.0
+INV5639,2025-06-10,Marketplace A,Pasta,126,180,195,0.32,0.32,122.4,132.6,Old MRP used,1285.2
+INV5228,2025-04-25,Marketplace A,Green Tea,102,250,250,0.37,0.32,157.5,170.0,Wrong margin,1275.0
+INV5748,2025-06-22,Marketplace B,Protein Bar,180,120,130,0.3,0.3,84.0,91.0,Old MRP used,1260.0
+INV5606,2025-06-07,Marketplace B,Red Lentils,90,210,230,0.3,0.3,147.0,161.0,Old MRP used,1260.0
+INV5078,2025-04-09,Quick Commerce B,Red Lentils,192,210,210,0.38,0.35,130.2,136.5,Wrong margin,1209.6
+INV5435,2025-05-20,Quick Commerce B,Red Lentils,90,210,230,0.35,0.35,136.5,149.5,Old MRP used,1170.0
+INV5185,2025-04-20,Quick Commerce B,Protein Bar,192,120,120,0.4,0.35,72.0,78.0,Wrong margin,1152.0
+INV5768,2025-06-24,Marketplace B,Sesame Oil,48,460,460,0.35,0.3,299.0,322.0,Wrong margin,1104.0
+INV5747,2025-06-21,Marketplace A,Trail Mix,36,480,525,0.32,0.32,326.4,357.0,Old MRP used,1101.6
+INV5740,2025-06-19,Marketplace A,Pasta,102,180,195,0.32,0.32,122.4,132.6,Old MRP used,1040.4
+INV5793,2025-06-26,Marketplace A,Filter Coffee,42,390,425,0.32,0.32,265.2,289.0,Old MRP used,999.6
+INV5781,2025-06-25,Marketplace B,Red Lentils,144,230,230,0.33,0.3,154.1,161.0,Wrong margin,993.6
+INV5613,2025-06-08,Marketplace A,Red Lentils,72,210,230,0.32,0.32,142.8,156.4,Old MRP used,979.2
+INV5789,2025-06-26,Quick Commerce A,Sesame Oil,36,420,460,0.36,0.36,268.8,294.4,Old MRP used,921.6
+INV5648,2025-06-11,Marketplace B,Protein Bar,126,120,130,0.3,0.3,84.0,91.0,Old MRP used,882.0
+INV5810,2025-06-28,Quick Commerce B,Trail Mix,30,480,525,0.35,0.35,312.0,341.25,Old MRP used,877.5
+INV5434,2025-05-20,Marketplace A,Pasta,84,180,195,0.32,0.32,122.4,132.6,Old MRP used,856.8
+INV5526,2025-05-29,Quick Commerce B,Pasta,144,195,195,0.38,0.35,120.9,126.75,Wrong margin,842.4
+INV5794,2025-06-26,Marketplace A,Sesame Oil,60,460,460,0.35,0.32,299.0,312.8,Wrong margin,828.0
+INV5270,2025-05-01,Quick Commerce B,Rolled Oats,102,160,160,0.4,0.35,96.0,104.0,Wrong margin,816.0
+INV5807,2025-06-28,Marketplace B,Tomato Paste,168,90,90,0.35,0.3,58.5,63.0,Wrong margin,756.0
+INV5505,2025-05-26,Marketplace A,Pasta,72,180,195,0.32,0.32,122.4,132.6,Old MRP used,734.4
+INV5635,2025-06-10,Marketplace B,Protein Bar,186,130,130,0.33,0.3,87.1,91.0,Wrong margin,725.4
+INV5637,2025-06-10,Marketplace A,Filter Coffee,30,390,425,0.32,0.32,265.2,289.0,Old MRP used,714.0
+INV5079,2025-04-09,Quick Commerce B,Peanut Butter,66,340,340,0.38,0.35,210.8,221.0,Wrong margin,673.2
+INV5225,2025-04-25,Quick Commerce B,Rolled Oats,138,160,160,0.38,0.35,99.2,104.0,Wrong margin,662.4
+INV5425,2025-05-19,Quick Commerce A,Protein Bar,102,120,130,0.36,0.36,76.8,83.2,Old MRP used,652.8
+INV5238,2025-04-26,Quick Commerce A,Tomato Paste,234,90,90,0.39,0.36,54.9,57.6,Wrong margin,631.8
+INV5534,2025-05-30,Marketplace B,Pasta,60,180,195,0.3,0.3,126.0,136.5,Old MRP used,630.0
+INV5644,2025-06-11,Quick Commerce B,Protein Bar,96,120,130,0.35,0.35,78.0,84.5,Old MRP used,624.0
+INV5812,2025-06-28,Quick Commerce A,Red Lentils,48,210,230,0.36,0.36,134.4,147.2,Old MRP used,614.4
+INV5762,2025-06-23,Marketplace A,Tomato Paste,210,90,90,0.35,0.32,58.5,61.2,Wrong margin,567.0
+INV5647,2025-06-11,Quick Commerce A,Tomato Paste,204,90,90,0.39,0.36,54.9,57.6,Wrong margin,550.8
+INV5818,2025-06-29,Marketplace B,Protein Bar,78,120,130,0.3,0.3,84.0,91.0,Old MRP used,546.0
+INV5682,2025-06-14,Quick Commerce B,Filter Coffee,24,390,425,0.35,0.35,253.5,276.25,Old MRP used,546.0
+INV5163,2025-04-17,Marketplace A,Tomato Paste,198,90,90,0.35,0.32,58.5,61.2,Wrong margin,534.6
+INV5592,2025-06-05,Quick Commerce B,Rolled Oats,66,160,160,0.4,0.35,96.0,104.0,Wrong margin,528.0
+INV5386,2025-05-15,Quick Commerce B,Trail Mix,18,480,525,0.35,0.35,312.0,341.25,Old MRP used,526.5
+INV5710,2025-06-17,Quick Commerce A,Pasta,54,180,195,0.36,0.36,115.2,124.8,Old MRP used,518.4
+INV5692,2025-06-15,Marketplace A,Rolled Oats,102,160,160,0.35,0.32,104.0,108.8,Wrong margin,489.6
+INV5593,2025-06-05,Quick Commerce B,Protein Bar,72,120,130,0.35,0.35,78.0,84.5,Old MRP used,468.0
+INV5407,2025-05-17,Marketplace A,Filter Coffee,18,390,425,0.32,0.32,265.2,289.0,Old MRP used,428.4
+INV5405,2025-05-17,Marketplace A,Filter Coffee,18,390,425,0.32,0.32,265.2,289.0,Old MRP used,428.4
+INV5395,2025-05-16,Marketplace A,Red Lentils,30,210,230,0.32,0.32,142.8,156.4,Old MRP used,408.0
+INV5134,2025-04-15,Marketplace A,Tomato Paste,90,90,90,0.37,0.32,56.7,61.2,Wrong margin,405.0
+INV5565,2025-06-02,Quick Commerce B,Red Lentils,30,210,230,0.35,0.35,136.5,149.5,Old MRP used,390.0
+INV5430,2025-05-19,Marketplace B,Tomato Paste,132,90,90,0.33,0.3,60.3,63.0,Wrong margin,356.4
+INV5414,2025-05-18,Marketplace A,Pasta,30,180,195,0.32,0.32,122.4,132.6,Old MRP used,306.0
+INV5824,2025-06-30,Quick Commerce B,Protein Bar,78,130,130,0.38,0.35,80.6,84.5,Wrong margin,304.2
+INV5201,2025-04-22,Marketplace B,Pasta,54,180,180,0.33,0.3,120.6,126.0,Wrong margin,291.6
+INV5222,2025-04-25,Quick Commerce A,Pasta,30,180,180,0.41,0.36,106.2,115.2,Wrong margin,270.0
+INV5386,2025-05-15,Quick Commerce B,Pasta,24,180,195,0.35,0.35,117.0,126.75,Old MRP used,234.0
+INV5567,2025-06-02,Quick Commerce B,Protein Bar,30,130,130,0.4,0.35,78.0,84.5,Wrong margin,195.0
+INV5148,2025-04-16,Marketplace A,Tomato Paste,66,90,90,0.35,0.32,58.5,61.2,Wrong margin,178.2
+INV5438,2025-05-21,Quick Commerce B,Sesame Oil,12,460,460,0.38,0.35,285.2,299.0,Wrong margin,165.6
+INV5597,2025-06-06,Marketplace A,Filter Coffee,12,425,425,0.35,0.32,276.25,289.0,Wrong margin,153.0
+INV5135,2025-04-15,Marketplace B,Sesame Oil,12,420,420,0.33,0.3,281.4,294.0,Wrong margin,151.2
+INV5733,2025-06-19,Marketplace A,Pasta,12,180,195,0.32,0.32,122.4,132.6,Old MRP used,122.4
+INV5110,2025-04-12,Marketplace A,Rolled Oats,24,160,160,0.35,0.32,104.0,108.8,Wrong margin,115.2
+INV5674,2025-06-13,Marketplace A,Rolled Oats,18,160,160,0.35,0.32,104.0,108.8,Wrong margin,86.4
+INV5642,2025-06-11,Quick Commerce B,Protein Bar,12,120,130,0.35,0.35,78.0,84.5,Old MRP used,78.0
+INV5462,2025-05-23,Marketplace B,Pasta,12,195,195,0.33,0.3,130.65,136.5,Wrong margin,70.2
+INV5001,2025-04-01,Marketplace B,Pasta,186,180,180,0.3,0.3,126.0,126.0,Billed twice,0.0
+INV5185,2025-04-20,Quick Commerce B,Protein Bar,192,120,120,0.4,0.35,72.0,78.0,Billed twice,0.0
+INV5010,2025-04-01,Marketplace A,Peanut Butter,72,340,340,0.32,0.32,231.2,231.2,Billed twice,0.0
+INV5346,2025-05-10,Quick Commerce A,Tomato Paste,144,90,90,0.36,0.36,57.6,57.6,Billed twice,0.0
+INV5020,2025-04-03,Quick Commerce A,Peanut Butter,222,340,340,0.36,0.36,217.6,217.6,Billed twice,0.0
+INV5307,2025-05-04,Quick Commerce A,Tomato Paste,66,90,90,0.36,0.36,57.6,57.6,Billed twice,0.0
+INV5764,2025-06-23,Quick Commerce A,Peanut Butter,210,340,340,0.36,0.36,217.6,217.6,Billed twice,0.0
+INV5518,2025-05-28,Quick Commerce B,Sesame Oil,54,460,460,0.35,0.35,299.0,299.0,Billed twice,0.0
+INV5545,2025-05-31,Marketplace A,Red Lentils,90,230,230,0.32,0.32,156.4,156.4,Billed twice,0.0
