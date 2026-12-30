@@ -1,0 +1,65 @@
+product,channel,mrp,channel_margin,valid_from,valid_to
+Rolled Oats,Marketplace A,160,0.32,2025-01-01,2099-12-31
+Rolled Oats,Marketplace B,160,0.3,2025-01-01,2099-12-31
+Rolled Oats,Quick Commerce A,160,0.36,2025-01-01,2099-12-31
+Rolled Oats,Quick Commerce B,160,0.35,2025-01-01,2099-12-31
+Peanut Butter,Marketplace A,340,0.32,2025-01-01,2099-12-31
+Peanut Butter,Marketplace B,340,0.3,2025-01-01,2099-12-31
+Peanut Butter,Quick Commerce A,340,0.36,2025-01-01,2099-12-31
+Peanut Butter,Quick Commerce B,340,0.35,2025-01-01,2099-12-31
+Green Tea,Marketplace A,250,0.32,2025-01-01,2099-12-31
+Green Tea,Marketplace B,250,0.3,2025-01-01,2099-12-31
+Green Tea,Quick Commerce A,250,0.36,2025-01-01,2099-12-31
+Green Tea,Quick Commerce B,250,0.35,2025-01-01,2099-12-31
+Trail Mix,Marketplace A,480,0.32,2025-01-01,2025-05-14
+Trail Mix,Marketplace A,525,0.32,2025-05-15,2099-12-31
+Trail Mix,Marketplace B,480,0.3,2025-01-01,2025-05-14
+Trail Mix,Marketplace B,525,0.3,2025-05-15,2099-12-31
+Trail Mix,Quick Commerce A,480,0.36,2025-01-01,2025-05-14
+Trail Mix,Quick Commerce A,525,0.36,2025-05-15,2099-12-31
+Trail Mix,Quick Commerce B,480,0.35,2025-01-01,2025-05-14
+Trail Mix,Quick Commerce B,525,0.35,2025-05-15,2099-12-31
+Protein Bar,Marketplace A,120,0.32,2025-01-01,2025-05-14
+Protein Bar,Marketplace A,130,0.32,2025-05-15,2099-12-31
+Protein Bar,Marketplace B,120,0.3,2025-01-01,2025-05-14
+Protein Bar,Marketplace B,130,0.3,2025-05-15,2099-12-31
+Protein Bar,Quick Commerce A,120,0.36,2025-01-01,2025-05-14
+Protein Bar,Quick Commerce A,130,0.36,2025-05-15,2099-12-31
+Protein Bar,Quick Commerce B,120,0.35,2025-01-01,2025-05-14
+Protein Bar,Quick Commerce B,130,0.35,2025-05-15,2099-12-31
+Sesame Oil,Marketplace A,420,0.32,2025-01-01,2025-05-14
+Sesame Oil,Marketplace A,460,0.32,2025-05-15,2099-12-31
+Sesame Oil,Marketplace B,420,0.3,2025-01-01,2025-05-14
+Sesame Oil,Marketplace B,460,0.3,2025-05-15,2099-12-31
+Sesame Oil,Quick Commerce A,420,0.36,2025-01-01,2025-05-14
+Sesame Oil,Quick Commerce A,460,0.36,2025-05-15,2099-12-31
+Sesame Oil,Quick Commerce B,420,0.35,2025-01-01,2025-05-14
+Sesame Oil,Quick Commerce B,460,0.35,2025-05-15,2099-12-31
+Pasta,Marketplace A,180,0.32,2025-01-01,2025-05-14
+Pasta,Marketplace A,195,0.32,2025-05-15,2099-12-31
+Pasta,Marketplace B,180,0.3,2025-01-01,2025-05-14
+Pasta,Marketplace B,195,0.3,2025-05-15,2099-12-31
+Pasta,Quick Commerce A,180,0.36,2025-01-01,2025-05-14
+Pasta,Quick Commerce A,195,0.36,2025-05-15,2099-12-31
+Pasta,Quick Commerce B,180,0.35,2025-01-01,2025-05-14
+Pasta,Quick Commerce B,195,0.35,2025-05-15,2099-12-31
+Filter Coffee,Marketplace A,390,0.32,2025-01-01,2025-05-14
+Filter Coffee,Marketplace A,425,0.32,2025-05-15,2099-12-31
+Filter Coffee,Marketplace B,390,0.3,2025-01-01,2025-05-14
+Filter Coffee,Marketplace B,425,0.3,2025-05-15,2099-12-31
+Filter Coffee,Quick Commerce A,390,0.36,2025-01-01,2025-05-14
+Filter Coffee,Quick Commerce A,425,0.36,2025-05-15,2099-12-31
+Filter Coffee,Quick Commerce B,390,0.35,2025-01-01,2025-05-14
+Filter Coffee,Quick Commerce B,425,0.35,2025-05-15,2099-12-31
+Red Lentils,Marketplace A,210,0.32,2025-01-01,2025-05-14
+Red Lentils,Marketplace A,230,0.32,2025-05-15,2099-12-31
+Red Lentils,Marketplace B,210,0.3,2025-01-01,2025-05-14
+Red Lentils,Marketplace B,230,0.3,2025-05-15,2099-12-31
+Red Lentils,Quick Commerce A,210,0.36,2025-01-01,2025-05-14
+Red Lentils,Quick Commerce A,230,0.36,2025-05-15,2099-12-31
+Red Lentils,Quick Commerce B,210,0.35,2025-01-01,2025-05-14
+Red Lentils,Quick Commerce B,230,0.35,2025-05-15,2099-12-31
+Tomato Paste,Marketplace A,90,0.32,2025-01-01,2099-12-31
+Tomato Paste,Marketplace B,90,0.3,2025-01-01,2099-12-31
+Tomato Paste,Quick Commerce A,90,0.36,2025-01-01,2099-12-31
+Tomato Paste,Quick Commerce B,90,0.35,2025-01-01,2099-12-31

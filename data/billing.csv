@@ -1,0 +1,2104 @@
+invoice_no,invoice_date,channel,product,qty,billed_mrp,billed_rate
+INV5001,2025-04-01,Marketplace B,Rolled Oats,60,160,112.0
+INV5001,2025-04-01,Marketplace B,Pasta,186,180,126.0
+INV5001,2025-04-01,Marketplace B,Pasta,186,180,126.0
+INV5001,2025-04-01,Marketplace B,Trail Mix,168,480,336.0
+INV5001,2025-04-01,Marketplace B,Peanut Butter,132,340,238.0
+INV5002,2025-04-01,Marketplace B,Trail Mix,72,480,336.0
+INV5003,2025-04-01,Quick Commerce A,Filter Coffee,24,390,249.6
+INV5004,2025-04-01,Marketplace B,Green Tea,78,250,175.0
+INV5004,2025-04-01,Marketplace B,Protein Bar,222,120,84.0
+INV5004,2025-04-01,Marketplace B,Sesame Oil,162,420,294.0
+INV5005,2025-04-01,Marketplace B,Pasta,54,180,126.0
+INV5005,2025-04-01,Marketplace B,Sesame Oil,162,420,294.0
+INV5006,2025-04-01,Marketplace B,Sesame Oil,156,420,294.0
+INV5006,2025-04-01,Marketplace B,Rolled Oats,54,160,112.0
+INV5006,2025-04-01,Marketplace B,Peanut Butter,96,340,238.0
+INV5007,2025-04-01,Marketplace A,Peanut Butter,174,340,231.2
+INV5007,2025-04-01,Marketplace A,Red Lentils,120,210,142.8
+INV5007,2025-04-01,Marketplace A,Pasta,204,180,122.4
+INV5008,2025-04-01,Quick Commerce A,Trail Mix,102,480,307.2
+INV5008,2025-04-01,Quick Commerce A,Green Tea,138,250,160.0
+INV5008,2025-04-01,Quick Commerce A,Protein Bar,84,120,76.8
+INV5008,2025-04-01,Quick Commerce A,Sesame Oil,168,420,268.8
+INV5009,2025-04-01,Marketplace B,Red Lentils,138,210,147.0
+INV5010,2025-04-01,Marketplace A,Protein Bar,186,120,81.6
+INV5010,2025-04-01,Marketplace A,Peanut Butter,72,340,231.2
+INV5010,2025-04-01,Marketplace A,Peanut Butter,72,340,231.2
+INV5010,2025-04-01,Marketplace A,Sesame Oil,156,420,285.6
+INV5010,2025-04-01,Marketplace A,Red Lentils,84,210,142.8
+INV5011,2025-04-01,Marketplace B,Pasta,204,180,126.0
+INV5011,2025-04-01,Marketplace B,Rolled Oats,216,160,112.0
+INV5012,2025-04-02,Quick Commerce A,Green Tea,54,250,160.0
+INV5012,2025-04-02,Quick Commerce A,Red Lentils,144,210,134.4
+INV5012,2025-04-02,Quick Commerce A,Sesame Oil,72,420,268.8
+INV5012,2025-04-02,Quick Commerce A,Peanut Butter,162,340,217.6
+INV5013,2025-04-02,Quick Commerce B,Trail Mix,60,480,312.0
+INV5013,2025-04-02,Quick Commerce B,Rolled Oats,222,160,104.0
+INV5013,2025-04-02,Quick Commerce B,Tomato Paste,132,90,58.5
+INV5014,2025-04-02,Marketplace A,Tomato Paste,132,90,61.2
+INV5015,2025-04-02,Quick Commerce B,Pasta,138,180,117.0
+INV5016,2025-04-03,Marketplace B,Rolled Oats,12,160,112.0
+INV5016,2025-04-03,Marketplace B,Tomato Paste,96,90,63.0
+INV5017,2025-04-03,Quick Commerce A,Rolled Oats,144,160,102.4
+INV5018,2025-04-03,Quick Commerce A,Sesame Oil,36,420,268.8
+INV5019,2025-04-03,Marketplace B,Tomato Paste,54,90,63.0
+INV5020,2025-04-03,Quick Commerce A,Tomato Paste,132,90,57.6
+INV5020,2025-04-03,Quick Commerce A,Peanut Butter,222,340,217.6
+INV5020,2025-04-03,Quick Commerce A,Peanut Butter,222,340,217.6
+INV5021,2025-04-03,Quick Commerce A,Rolled Oats,60,160,102.4
+INV5022,2025-04-03,Marketplace A,Trail Mix,222,480,326.4
+INV5022,2025-04-03,Marketplace A,Pasta,42,180,122.4
+INV5022,2025-04-03,Marketplace A,Green Tea,186,250,170.0
+INV5022,2025-04-03,Marketplace A,Filter Coffee,72,390,265.2
+INV5023,2025-04-03,Quick Commerce B,Tomato Paste,24,90,58.5
+INV5023,2025-04-03,Quick Commerce B,Green Tea,210,250,162.5
+INV5023,2025-04-03,Quick Commerce B,Trail Mix,132,480,312.0
+INV5024,2025-04-03,Marketplace B,Rolled Oats,66,160,112.0
+INV5024,2025-04-03,Marketplace B,Protein Bar,12,120,84.0
+INV5025,2025-04-03,Quick Commerce A,Rolled Oats,36,160,102.4
+INV5025,2025-04-03,Quick Commerce A,Tomato Paste,36,90,57.6
+INV5026,2025-04-03,Marketplace A,Sesame Oil,36,420,285.6
+INV5026,2025-04-03,Marketplace A,Green Tea,228,250,170.0
+INV5026,2025-04-03,Marketplace A,Protein Bar,96,120,81.6
+INV5026,2025-04-03,Marketplace A,Rolled Oats,180,160,108.8
+INV5027,2025-04-03,Marketplace A,Trail Mix,162,480,326.4
+INV5027,2025-04-03,Marketplace A,Pasta,60,180,122.4
+INV5028,2025-04-03,Marketplace A,Red Lentils,216,210,142.8
+INV5028,2025-04-03,Marketplace A,Tomato Paste,150,90,61.2
+INV5029,2025-04-04,Marketplace A,Green Tea,102,250,170.0
+INV5029,2025-04-04,Marketplace A,Red Lentils,228,210,136.5
+INV5030,2025-04-04,Marketplace B,Pasta,156,180,126.0
+INV5031,2025-04-04,Marketplace A,Rolled Oats,24,160,108.8
+INV5032,2025-04-04,Quick Commerce B,Trail Mix,24,480,312.0
+INV5032,2025-04-04,Quick Commerce B,Peanut Butter,78,340,221.0
+INV5032,2025-04-04,Quick Commerce B,Sesame Oil,12,420,273.0
+INV5032,2025-04-04,Quick Commerce B,Red Lentils,144,210,136.5
+INV5033,2025-04-04,Marketplace A,Trail Mix,210,480,326.4
+INV5034,2025-04-04,Quick Commerce A,Sesame Oil,174,420,268.8
+INV5034,2025-04-04,Quick Commerce A,Tomato Paste,192,90,57.6
+INV5034,2025-04-04,Quick Commerce A,Filter Coffee,108,390,249.6
+INV5035,2025-04-04,Marketplace B,Rolled Oats,72,160,112.0
+INV5035,2025-04-04,Marketplace B,Green Tea,66,250,175.0
+INV5036,2025-04-04,Marketplace A,Sesame Oil,192,420,285.6
+INV5036,2025-04-04,Marketplace A,Red Lentils,108,210,142.8
+INV5036,2025-04-04,Marketplace A,Trail Mix,30,480,326.4
+INV5037,2025-04-04,Marketplace B,Tomato Paste,234,90,63.0
+INV5037,2025-04-04,Marketplace B,Rolled Oats,42,160,112.0
+INV5037,2025-04-04,Marketplace B,Sesame Oil,78,420,294.0
+INV5038,2025-04-04,Marketplace B,Peanut Butter,192,340,238.0
+INV5038,2025-04-04,Marketplace B,Rolled Oats,60,160,112.0
+INV5039,2025-04-04,Marketplace A,Trail Mix,120,480,326.4
+INV5039,2025-04-04,Marketplace A,Red Lentils,216,210,142.8
+INV5039,2025-04-04,Marketplace A,Protein Bar,36,120,81.6
+INV5040,2025-04-05,Marketplace A,Green Tea,66,250,170.0
+INV5041,2025-04-05,Quick Commerce A,Red Lentils,96,210,134.4
+INV5041,2025-04-05,Quick Commerce A,Peanut Butter,48,340,217.6
+INV5041,2025-04-05,Quick Commerce A,Pasta,78,180,115.2
+INV5041,2025-04-05,Quick Commerce A,Protein Bar,30,120,76.8
+INV5042,2025-04-05,Marketplace B,Pasta,174,180,126.0
+INV5043,2025-04-05,Marketplace A,Green Tea,126,250,170.0
+INV5044,2025-04-05,Marketplace B,Pasta,96,180,126.0
+INV5044,2025-04-05,Marketplace B,Protein Bar,162,120,84.0
+INV5044,2025-04-05,Marketplace B,Rolled Oats,162,160,112.0
+INV5044,2025-04-05,Marketplace B,Tomato Paste,144,90,63.0
+INV5045,2025-04-05,Quick Commerce B,Trail Mix,138,480,312.0
+INV5045,2025-04-05,Quick Commerce B,Green Tea,72,250,162.5
+INV5045,2025-04-05,Quick Commerce B,Rolled Oats,150,160,104.0
+INV5046,2025-04-05,Quick Commerce A,Filter Coffee,72,390,249.6
+INV5046,2025-04-05,Quick Commerce A,Green Tea,126,250,160.0
+INV5046,2025-04-05,Quick Commerce A,Peanut Butter,48,340,217.6
+INV5046,2025-04-05,Quick Commerce A,Rolled Oats,114,160,102.4
+INV5047,2025-04-05,Marketplace A,Sesame Oil,228,420,285.6
+INV5048,2025-04-05,Marketplace B,Sesame Oil,150,420,294.0
+INV5048,2025-04-05,Marketplace B,Pasta,198,180,126.0
+INV5048,2025-04-05,Marketplace B,Rolled Oats,24,160,112.0
+INV5049,2025-04-06,Quick Commerce B,Filter Coffee,84,390,253.5
+INV5049,2025-04-06,Quick Commerce B,Trail Mix,222,480,312.0
+INV5049,2025-04-06,Quick Commerce B,Rolled Oats,66,160,104.0
+INV5049,2025-04-06,Quick Commerce B,Red Lentils,36,210,136.5
+INV5050,2025-04-06,Quick Commerce A,Protein Bar,228,120,76.8
+INV5051,2025-04-06,Marketplace A,Green Tea,12,250,170.0
+INV5051,2025-04-06,Marketplace A,Trail Mix,54,480,326.4
+INV5051,2025-04-06,Marketplace A,Tomato Paste,120,90,61.2
+INV5052,2025-04-06,Quick Commerce A,Tomato Paste,120,90,57.6
+INV5053,2025-04-06,Marketplace B,Tomato Paste,204,90,63.0
+INV5053,2025-04-06,Marketplace B,Peanut Butter,120,340,238.0
+INV5053,2025-04-06,Marketplace B,Filter Coffee,204,390,273.0
+INV5053,2025-04-06,Marketplace B,Protein Bar,174,120,84.0
+INV5054,2025-04-06,Quick Commerce B,Trail Mix,120,480,312.0
+INV5055,2025-04-06,Quick Commerce A,Protein Bar,12,120,76.8
+INV5056,2025-04-06,Quick Commerce B,Green Tea,90,250,162.5
+INV5056,2025-04-06,Quick Commerce B,Peanut Butter,162,340,221.0
+INV5057,2025-04-06,Marketplace A,Trail Mix,228,480,326.4
+INV5057,2025-04-06,Marketplace A,Sesame Oil,234,420,264.6
+INV5057,2025-04-06,Marketplace A,Red Lentils,138,210,142.8
+INV5058,2025-04-06,Quick Commerce B,Trail Mix,186,480,312.0
+INV5058,2025-04-06,Quick Commerce B,Green Tea,54,250,162.5
+INV5058,2025-04-06,Quick Commerce B,Protein Bar,132,120,78.0
+INV5058,2025-04-06,Quick Commerce B,Pasta,30,180,117.0
+INV5059,2025-04-06,Quick Commerce B,Tomato Paste,78,90,58.5
+INV5059,2025-04-06,Quick Commerce B,Trail Mix,84,480,312.0
+INV5059,2025-04-06,Quick Commerce B,Peanut Butter,120,340,221.0
+INV5060,2025-04-07,Quick Commerce A,Sesame Oil,78,420,268.8
+INV5060,2025-04-07,Quick Commerce A,Pasta,12,180,115.2
+INV5060,2025-04-07,Quick Commerce A,Rolled Oats,180,160,102.4
+INV5060,2025-04-07,Quick Commerce A,Protein Bar,156,120,76.8
+INV5061,2025-04-07,Marketplace A,Rolled Oats,24,160,108.8
+INV5062,2025-04-07,Marketplace B,Red Lentils,234,210,147.0
+INV5062,2025-04-07,Marketplace B,Peanut Butter,102,340,238.0
+INV5062,2025-04-07,Marketplace B,Protein Bar,186,120,84.0
+INV5063,2025-04-07,Quick Commerce B,Rolled Oats,78,160,104.0
+INV5063,2025-04-07,Quick Commerce B,Filter Coffee,132,390,253.5
+INV5063,2025-04-07,Quick Commerce B,Trail Mix,138,480,312.0
+INV5063,2025-04-07,Quick Commerce B,Red Lentils,174,210,136.5
+INV5064,2025-04-07,Marketplace B,Trail Mix,90,480,336.0
+INV5064,2025-04-07,Marketplace B,Sesame Oil,102,420,294.0
+INV5064,2025-04-07,Marketplace B,Peanut Butter,48,340,238.0
+INV5064,2025-04-07,Marketplace B,Pasta,90,180,126.0
+INV5065,2025-04-07,Quick Commerce A,Sesame Oil,144,420,268.8
+INV5065,2025-04-07,Quick Commerce A,Tomato Paste,24,90,57.6
+INV5066,2025-04-07,Marketplace B,Red Lentils,18,210,147.0
+INV5066,2025-04-07,Marketplace B,Protein Bar,216,120,84.0
+INV5066,2025-04-07,Marketplace B,Green Tea,150,250,175.0
+INV5066,2025-04-07,Marketplace B,Rolled Oats,90,160,112.0
+INV5067,2025-04-07,Marketplace A,Filter Coffee,18,390,265.2
+INV5068,2025-04-07,Quick Commerce A,Red Lentils,198,210,134.4
+INV5068,2025-04-07,Quick Commerce A,Sesame Oil,144,420,268.8
+INV5068,2025-04-07,Quick Commerce A,Protein Bar,60,120,76.8
+INV5068,2025-04-07,Quick Commerce A,Peanut Butter,168,340,217.6
+INV5069,2025-04-07,Quick Commerce A,Filter Coffee,150,390,249.6
+INV5069,2025-04-07,Quick Commerce A,Sesame Oil,234,420,268.8
+INV5070,2025-04-08,Marketplace A,Peanut Butter,222,340,231.2
+INV5070,2025-04-08,Marketplace A,Sesame Oil,12,420,285.6
+INV5071,2025-04-08,Marketplace B,Filter Coffee,78,390,273.0
+INV5071,2025-04-08,Marketplace B,Rolled Oats,96,160,112.0
+INV5071,2025-04-08,Marketplace B,Tomato Paste,186,90,63.0
+INV5071,2025-04-08,Marketplace B,Trail Mix,96,480,336.0
+INV5072,2025-04-08,Marketplace B,Tomato Paste,174,90,63.0
+INV5072,2025-04-08,Marketplace B,Protein Bar,72,120,84.0
+INV5072,2025-04-08,Marketplace B,Trail Mix,198,480,336.0
+INV5073,2025-04-08,Marketplace A,Filter Coffee,114,390,265.2
+INV5074,2025-04-09,Marketplace B,Pasta,42,180,126.0
+INV5074,2025-04-09,Marketplace B,Protein Bar,84,120,84.0
+INV5075,2025-04-09,Quick Commerce A,Tomato Paste,186,90,57.6
+INV5076,2025-04-09,Marketplace B,Rolled Oats,30,160,112.0
+INV5077,2025-04-09,Marketplace A,Green Tea,12,250,170.0
+INV5077,2025-04-09,Marketplace A,Protein Bar,126,120,81.6
+INV5077,2025-04-09,Marketplace A,Rolled Oats,84,160,108.8
+INV5077,2025-04-09,Marketplace A,Peanut Butter,162,340,231.2
+INV5078,2025-04-09,Quick Commerce B,Red Lentils,192,210,130.2
+INV5078,2025-04-09,Quick Commerce B,Rolled Oats,138,160,104.0
+INV5078,2025-04-09,Quick Commerce B,Sesame Oil,24,420,273.0
+INV5078,2025-04-09,Quick Commerce B,Pasta,234,180,117.0
+INV5079,2025-04-09,Quick Commerce B,Pasta,114,180,117.0
+INV5079,2025-04-09,Quick Commerce B,Peanut Butter,66,340,210.8
+INV5080,2025-04-09,Marketplace A,Rolled Oats,216,160,108.8
+INV5080,2025-04-09,Marketplace A,Tomato Paste,222,90,61.2
+INV5080,2025-04-09,Marketplace A,Sesame Oil,108,420,285.6
+INV5080,2025-04-09,Marketplace A,Protein Bar,18,120,81.6
+INV5081,2025-04-09,Quick Commerce A,Pasta,12,180,115.2
+INV5081,2025-04-09,Quick Commerce A,Peanut Butter,24,340,217.6
+INV5081,2025-04-09,Quick Commerce A,Red Lentils,156,210,134.4
+INV5082,2025-04-10,Marketplace A,Tomato Paste,48,90,61.2
+INV5082,2025-04-10,Marketplace A,Trail Mix,60,480,326.4
+INV5082,2025-04-10,Marketplace A,Filter Coffee,204,390,265.2
+INV5082,2025-04-10,Marketplace A,Sesame Oil,60,420,285.6
+INV5083,2025-04-10,Quick Commerce A,Sesame Oil,114,420,268.8
+INV5084,2025-04-10,Marketplace B,Pasta,132,180,126.0
+INV5085,2025-04-10,Marketplace B,Tomato Paste,30,90,63.0
+INV5085,2025-04-10,Marketplace B,Sesame Oil,24,420,294.0
+INV5085,2025-04-10,Marketplace B,Peanut Butter,108,340,238.0
+INV5086,2025-04-10,Quick Commerce B,Protein Bar,198,120,78.0
+INV5086,2025-04-10,Quick Commerce B,Pasta,180,180,117.0
+INV5087,2025-04-10,Quick Commerce B,Protein Bar,126,120,78.0
+INV5087,2025-04-10,Quick Commerce B,Pasta,108,180,117.0
+INV5087,2025-04-10,Quick Commerce B,Rolled Oats,144,160,104.0
+INV5088,2025-04-10,Marketplace B,Red Lentils,216,210,147.0
+INV5088,2025-04-10,Marketplace B,Green Tea,228,250,175.0
+INV5088,2025-04-10,Marketplace B,Peanut Butter,204,340,238.0
+INV5089,2025-04-10,Marketplace B,Tomato Paste,168,90,63.0
+INV5089,2025-04-10,Marketplace B,Peanut Butter,72,340,238.0
+INV5089,2025-04-10,Marketplace B,Protein Bar,24,120,84.0
+INV5089,2025-04-10,Marketplace B,Pasta,144,180,126.0
+INV5090,2025-04-11,Quick Commerce B,Sesame Oil,174,420,260.4
+INV5090,2025-04-11,Quick Commerce B,Pasta,120,180,117.0
+INV5090,2025-04-11,Quick Commerce B,Filter Coffee,186,390,234.0
+INV5091,2025-04-11,Quick Commerce A,Sesame Oil,66,420,268.8
+INV5091,2025-04-11,Quick Commerce A,Peanut Butter,222,340,217.6
+INV5091,2025-04-11,Quick Commerce A,Trail Mix,234,480,307.2
+INV5091,2025-04-11,Quick Commerce A,Protein Bar,30,120,76.8
+INV5092,2025-04-11,Quick Commerce A,Sesame Oil,156,420,268.8
+INV5093,2025-04-11,Marketplace A,Red Lentils,216,210,142.8
+INV5094,2025-04-11,Quick Commerce A,Filter Coffee,204,390,249.6
+INV5094,2025-04-11,Quick Commerce A,Red Lentils,54,210,134.4
+INV5095,2025-04-11,Marketplace B,Rolled Oats,12,160,112.0
+INV5095,2025-04-11,Marketplace B,Pasta,228,180,126.0
+INV5096,2025-04-11,Marketplace A,Pasta,18,180,122.4
+INV5096,2025-04-11,Marketplace A,Protein Bar,126,120,81.6
+INV5097,2025-04-11,Marketplace A,Red Lentils,24,210,142.8
+INV5097,2025-04-11,Marketplace A,Pasta,180,180,122.4
+INV5097,2025-04-11,Marketplace A,Peanut Butter,204,340,231.2
+INV5098,2025-04-11,Quick Commerce B,Sesame Oil,18,420,273.0
+INV5099,2025-04-11,Marketplace A,Rolled Oats,156,160,108.8
+INV5100,2025-04-11,Quick Commerce B,Peanut Butter,192,340,221.0
+INV5100,2025-04-11,Quick Commerce B,Green Tea,138,250,162.5
+INV5100,2025-04-11,Quick Commerce B,Tomato Paste,42,90,58.5
+INV5100,2025-04-11,Quick Commerce B,Sesame Oil,126,420,273.0
+INV5101,2025-04-11,Quick Commerce A,Red Lentils,216,210,134.4
+INV5101,2025-04-11,Quick Commerce A,Tomato Paste,54,90,57.6
+INV5101,2025-04-11,Quick Commerce A,Trail Mix,150,480,307.2
+INV5101,2025-04-11,Quick Commerce A,Protein Bar,132,120,76.8
+INV5102,2025-04-11,Quick Commerce B,Tomato Paste,54,90,58.5
+INV5102,2025-04-11,Quick Commerce B,Rolled Oats,60,160,104.0
+INV5103,2025-04-12,Quick Commerce A,Red Lentils,210,210,134.4
+INV5103,2025-04-12,Quick Commerce A,Filter Coffee,30,390,249.6
+INV5104,2025-04-12,Quick Commerce B,Red Lentils,66,210,136.5
+INV5104,2025-04-12,Quick Commerce B,Trail Mix,54,480,312.0
+INV5104,2025-04-12,Quick Commerce B,Rolled Oats,42,160,104.0
+INV5104,2025-04-12,Quick Commerce B,Peanut Butter,222,340,221.0
+INV5105,2025-04-12,Quick Commerce A,Protein Bar,78,120,76.8
+INV5105,2025-04-12,Quick Commerce A,Rolled Oats,150,160,102.4
+INV5105,2025-04-12,Quick Commerce A,Filter Coffee,12,390,249.6
+INV5106,2025-04-12,Marketplace A,Peanut Butter,180,340,231.2
+INV5106,2025-04-12,Marketplace A,Pasta,216,180,122.4
+INV5106,2025-04-12,Marketplace A,Red Lentils,210,210,142.8
+INV5107,2025-04-12,Marketplace B,Red Lentils,162,210,147.0
+INV5107,2025-04-12,Marketplace B,Trail Mix,168,480,336.0
+INV5107,2025-04-12,Marketplace B,Peanut Butter,108,340,238.0
+INV5108,2025-04-12,Quick Commerce A,Green Tea,186,250,160.0
+INV5109,2025-04-12,Quick Commerce A,Rolled Oats,216,160,102.4
+INV5109,2025-04-12,Quick Commerce A,Tomato Paste,66,90,57.6
+INV5109,2025-04-12,Quick Commerce A,Red Lentils,90,210,134.4
+INV5110,2025-04-12,Marketplace A,Rolled Oats,24,160,104.0
+INV5110,2025-04-12,Marketplace A,Green Tea,72,250,170.0
+INV5111,2025-04-12,Marketplace A,Rolled Oats,228,160,108.8
+INV5111,2025-04-12,Marketplace A,Protein Bar,84,120,81.6
+INV5111,2025-04-12,Marketplace A,Filter Coffee,96,390,265.2
+INV5111,2025-04-12,Marketplace A,Pasta,96,180,122.4
+INV5112,2025-04-12,Quick Commerce A,Tomato Paste,48,90,57.6
+INV5112,2025-04-12,Quick Commerce A,Pasta,12,180,115.2
+INV5113,2025-04-12,Marketplace B,Pasta,168,180,126.0
+INV5113,2025-04-12,Marketplace B,Sesame Oil,150,420,294.0
+INV5113,2025-04-12,Marketplace B,Protein Bar,222,120,84.0
+INV5113,2025-04-12,Marketplace B,Green Tea,18,250,175.0
+INV5114,2025-04-13,Quick Commerce B,Rolled Oats,216,160,104.0
+INV5114,2025-04-13,Quick Commerce B,Pasta,138,180,117.0
+INV5114,2025-04-13,Quick Commerce B,Protein Bar,84,120,78.0
+INV5114,2025-04-13,Quick Commerce B,Filter Coffee,102,390,253.5
+INV5115,2025-04-13,Marketplace B,Peanut Butter,204,340,238.0
+INV5115,2025-04-13,Marketplace B,Green Tea,48,250,175.0
+INV5115,2025-04-13,Marketplace B,Red Lentils,132,210,147.0
+INV5116,2025-04-13,Quick Commerce B,Trail Mix,210,480,312.0
+INV5117,2025-04-13,Marketplace B,Red Lentils,24,210,147.0
+INV5118,2025-04-13,Quick Commerce A,Tomato Paste,108,90,57.6
+INV5118,2025-04-13,Quick Commerce A,Trail Mix,156,480,307.2
+INV5118,2025-04-13,Quick Commerce A,Filter Coffee,42,390,249.6
+INV5118,2025-04-13,Quick Commerce A,Green Tea,222,250,160.0
+INV5119,2025-04-13,Marketplace A,Sesame Oil,78,420,285.6
+INV5119,2025-04-13,Marketplace A,Red Lentils,228,210,142.8
+INV5120,2025-04-13,Quick Commerce B,Protein Bar,24,120,78.0
+INV5120,2025-04-13,Quick Commerce B,Green Tea,180,250,162.5
+INV5120,2025-04-13,Quick Commerce B,Rolled Oats,48,160,104.0
+INV5121,2025-04-13,Quick Commerce A,Sesame Oil,192,420,268.8
+INV5121,2025-04-13,Quick Commerce A,Filter Coffee,24,390,249.6
+INV5121,2025-04-13,Quick Commerce A,Pasta,48,180,115.2
+INV5122,2025-04-13,Quick Commerce B,Red Lentils,174,210,136.5
+INV5123,2025-04-13,Quick Commerce B,Trail Mix,60,480,312.0
+INV5123,2025-04-13,Quick Commerce B,Sesame Oil,198,420,273.0
+INV5123,2025-04-13,Quick Commerce B,Protein Bar,30,120,78.0
+INV5124,2025-04-14,Quick Commerce A,Pasta,24,180,115.2
+INV5124,2025-04-14,Quick Commerce A,Sesame Oil,102,420,268.8
+INV5124,2025-04-14,Quick Commerce A,Red Lentils,228,210,134.4
+INV5125,2025-04-14,Quick Commerce B,Rolled Oats,162,160,104.0
+INV5125,2025-04-14,Quick Commerce B,Protein Bar,174,120,78.0
+INV5126,2025-04-14,Quick Commerce B,Trail Mix,42,480,312.0
+INV5126,2025-04-14,Quick Commerce B,Filter Coffee,144,390,253.5
+INV5126,2025-04-14,Quick Commerce B,Protein Bar,90,120,78.0
+INV5127,2025-04-14,Quick Commerce A,Trail Mix,126,480,307.2
+INV5127,2025-04-14,Quick Commerce A,Pasta,72,180,115.2
+INV5128,2025-04-14,Marketplace B,Trail Mix,114,480,336.0
+INV5128,2025-04-14,Marketplace B,Protein Bar,180,120,84.0
+INV5128,2025-04-14,Marketplace B,Sesame Oil,36,420,294.0
+INV5128,2025-04-14,Marketplace B,Red Lentils,30,210,147.0
+INV5129,2025-04-14,Quick Commerce B,Red Lentils,42,210,136.5
+INV5130,2025-04-14,Marketplace A,Peanut Butter,60,340,231.2
+INV5130,2025-04-14,Marketplace A,Trail Mix,168,480,326.4
+INV5130,2025-04-14,Marketplace A,Filter Coffee,126,390,265.2
+INV5131,2025-04-15,Marketplace A,Tomato Paste,108,90,61.2
+INV5131,2025-04-15,Marketplace A,Peanut Butter,156,340,231.2
+INV5132,2025-04-15,Quick Commerce A,Protein Bar,204,120,76.8
+INV5132,2025-04-15,Quick Commerce A,Pasta,36,180,115.2
+INV5132,2025-04-15,Quick Commerce A,Green Tea,222,250,160.0
+INV5132,2025-04-15,Quick Commerce A,Peanut Butter,126,340,217.6
+INV5133,2025-04-15,Marketplace B,Sesame Oil,174,420,294.0
+INV5133,2025-04-15,Marketplace B,Tomato Paste,84,90,63.0
+INV5134,2025-04-15,Marketplace A,Tomato Paste,90,90,56.7
+INV5135,2025-04-15,Marketplace B,Filter Coffee,144,390,273.0
+INV5135,2025-04-15,Marketplace B,Sesame Oil,12,420,281.4
+INV5135,2025-04-15,Marketplace B,Green Tea,18,250,175.0
+INV5136,2025-04-15,Quick Commerce B,Sesame Oil,174,420,273.0
+INV5136,2025-04-15,Quick Commerce B,Protein Bar,18,120,78.0
+INV5137,2025-04-15,Marketplace A,Peanut Butter,54,340,231.2
+INV5137,2025-04-15,Marketplace A,Green Tea,192,250,170.0
+INV5137,2025-04-15,Marketplace A,Trail Mix,228,480,326.4
+INV5137,2025-04-15,Marketplace A,Filter Coffee,132,390,265.2
+INV5138,2025-04-15,Quick Commerce A,Red Lentils,90,210,134.4
+INV5138,2025-04-15,Quick Commerce A,Sesame Oil,228,420,268.8
+INV5138,2025-04-15,Quick Commerce A,Trail Mix,192,480,307.2
+INV5139,2025-04-16,Marketplace B,Tomato Paste,210,90,63.0
+INV5140,2025-04-16,Quick Commerce B,Filter Coffee,48,390,253.5
+INV5140,2025-04-16,Quick Commerce B,Pasta,90,180,117.0
+INV5141,2025-04-16,Marketplace A,Trail Mix,66,480,326.4
+INV5142,2025-04-16,Marketplace B,Protein Bar,84,120,84.0
+INV5142,2025-04-16,Marketplace B,Sesame Oil,144,420,294.0
+INV5142,2025-04-16,Marketplace B,Peanut Butter,186,340,238.0
+INV5142,2025-04-16,Marketplace B,Filter Coffee,210,390,273.0
+INV5143,2025-04-16,Quick Commerce A,Sesame Oil,186,420,268.8
+INV5143,2025-04-16,Quick Commerce A,Tomato Paste,84,90,57.6
+INV5144,2025-04-16,Quick Commerce A,Tomato Paste,180,90,57.6
+INV5144,2025-04-16,Quick Commerce A,Sesame Oil,12,420,268.8
+INV5144,2025-04-16,Quick Commerce A,Filter Coffee,234,390,249.6
+INV5145,2025-04-16,Quick Commerce B,Pasta,108,180,117.0
+INV5145,2025-04-16,Quick Commerce B,Tomato Paste,102,90,58.5
+INV5145,2025-04-16,Quick Commerce B,Sesame Oil,222,420,273.0
+INV5146,2025-04-16,Marketplace B,Filter Coffee,192,390,273.0
+INV5147,2025-04-16,Quick Commerce B,Rolled Oats,66,160,104.0
+INV5148,2025-04-16,Marketplace A,Tomato Paste,66,90,58.5
+INV5149,2025-04-16,Marketplace A,Peanut Butter,204,340,231.2
+INV5149,2025-04-16,Marketplace A,Pasta,210,180,122.4
+INV5149,2025-04-16,Marketplace A,Rolled Oats,210,160,108.8
+INV5149,2025-04-16,Marketplace A,Filter Coffee,204,390,265.2
+INV5150,2025-04-16,Quick Commerce B,Sesame Oil,120,420,273.0
+INV5151,2025-04-16,Quick Commerce B,Filter Coffee,48,390,253.5
+INV5152,2025-04-16,Marketplace B,Trail Mix,12,480,336.0
+INV5152,2025-04-16,Marketplace B,Tomato Paste,24,90,63.0
+INV5152,2025-04-16,Marketplace B,Filter Coffee,102,390,273.0
+INV5152,2025-04-16,Marketplace B,Rolled Oats,96,160,112.0
+INV5153,2025-04-16,Quick Commerce B,Green Tea,162,250,162.5
+INV5153,2025-04-16,Quick Commerce B,Protein Bar,234,120,78.0
+INV5153,2025-04-16,Quick Commerce B,Red Lentils,42,210,136.5
+INV5153,2025-04-16,Quick Commerce B,Filter Coffee,198,390,253.5
+INV5154,2025-04-16,Quick Commerce A,Filter Coffee,168,390,249.6
+INV5154,2025-04-16,Quick Commerce A,Rolled Oats,12,160,102.4
+INV5154,2025-04-16,Quick Commerce A,Pasta,120,180,115.2
+INV5154,2025-04-16,Quick Commerce A,Trail Mix,60,480,307.2
+INV5155,2025-04-17,Marketplace B,Sesame Oil,96,420,294.0
+INV5156,2025-04-17,Marketplace A,Rolled Oats,234,160,108.8
+INV5156,2025-04-17,Marketplace A,Pasta,138,180,122.4
+INV5156,2025-04-17,Marketplace A,Tomato Paste,120,90,61.2
+INV5156,2025-04-17,Marketplace A,Green Tea,210,250,162.5
+INV5157,2025-04-17,Marketplace B,Trail Mix,66,480,336.0
+INV5157,2025-04-17,Marketplace B,Rolled Oats,102,160,112.0
+INV5157,2025-04-17,Marketplace B,Green Tea,90,250,175.0
+INV5157,2025-04-17,Marketplace B,Filter Coffee,234,390,273.0
+INV5158,2025-04-17,Marketplace B,Green Tea,120,250,175.0
+INV5158,2025-04-17,Marketplace B,Rolled Oats,144,160,112.0
+INV5159,2025-04-17,Quick Commerce A,Rolled Oats,192,160,102.4
+INV5160,2025-04-17,Marketplace B,Sesame Oil,48,420,294.0
+INV5161,2025-04-17,Quick Commerce A,Red Lentils,156,210,134.4
+INV5161,2025-04-17,Quick Commerce A,Green Tea,132,250,160.0
+INV5162,2025-04-17,Marketplace A,Pasta,60,180,122.4
+INV5163,2025-04-17,Marketplace A,Sesame Oil,36,420,285.6
+INV5163,2025-04-17,Marketplace A,Tomato Paste,198,90,58.5
+INV5164,2025-04-17,Quick Commerce A,Sesame Oil,48,420,268.8
+INV5164,2025-04-17,Quick Commerce A,Rolled Oats,18,160,102.4
+INV5165,2025-04-17,Marketplace A,Rolled Oats,216,160,108.8
+INV5165,2025-04-17,Marketplace A,Green Tea,108,250,170.0
+INV5166,2025-04-18,Marketplace A,Rolled Oats,18,160,108.8
+INV5167,2025-04-18,Quick Commerce A,Rolled Oats,192,160,102.4
+INV5167,2025-04-18,Quick Commerce A,Tomato Paste,42,90,57.6
+INV5167,2025-04-18,Quick Commerce A,Red Lentils,96,210,134.4
+INV5168,2025-04-18,Marketplace B,Pasta,72,180,126.0
+INV5169,2025-04-18,Marketplace A,Sesame Oil,114,420,285.6
+INV5169,2025-04-18,Marketplace A,Protein Bar,138,120,81.6
+INV5169,2025-04-18,Marketplace A,Rolled Oats,144,160,108.8
+INV5170,2025-04-18,Quick Commerce B,Rolled Oats,78,160,104.0
+INV5170,2025-04-18,Quick Commerce B,Trail Mix,18,480,312.0
+INV5170,2025-04-18,Quick Commerce B,Tomato Paste,48,90,58.5
+INV5171,2025-04-18,Marketplace B,Filter Coffee,228,390,273.0
+INV5171,2025-04-18,Marketplace B,Green Tea,24,250,175.0
+INV5171,2025-04-18,Marketplace B,Trail Mix,90,480,336.0
+INV5171,2025-04-18,Marketplace B,Rolled Oats,18,160,112.0
+INV5172,2025-04-18,Marketplace B,Tomato Paste,162,90,63.0
+INV5172,2025-04-18,Marketplace B,Protein Bar,168,120,84.0
+INV5173,2025-04-18,Quick Commerce A,Protein Bar,66,120,76.8
+INV5174,2025-04-18,Quick Commerce A,Peanut Butter,174,340,217.6
+INV5174,2025-04-18,Quick Commerce A,Trail Mix,42,480,307.2
+INV5175,2025-04-18,Marketplace A,Pasta,162,180,122.4
+INV5175,2025-04-18,Marketplace A,Tomato Paste,156,90,61.2
+INV5176,2025-04-18,Quick Commerce A,Green Tea,60,250,160.0
+INV5177,2025-04-19,Quick Commerce A,Sesame Oil,60,420,268.8
+INV5177,2025-04-19,Quick Commerce A,Trail Mix,108,480,307.2
+INV5177,2025-04-19,Quick Commerce A,Green Tea,84,250,160.0
+INV5177,2025-04-19,Quick Commerce A,Tomato Paste,30,90,57.6
+INV5178,2025-04-20,Quick Commerce B,Red Lentils,186,210,136.5
+INV5178,2025-04-20,Quick Commerce B,Filter Coffee,114,390,253.5
+INV5178,2025-04-20,Quick Commerce B,Tomato Paste,78,90,58.5
+INV5179,2025-04-20,Marketplace A,Pasta,186,180,122.4
+INV5179,2025-04-20,Marketplace A,Rolled Oats,72,160,108.8
+INV5179,2025-04-20,Marketplace A,Trail Mix,144,480,326.4
+INV5180,2025-04-20,Marketplace B,Trail Mix,204,480,336.0
+INV5180,2025-04-20,Marketplace B,Rolled Oats,144,160,112.0
+INV5180,2025-04-20,Marketplace B,Green Tea,144,250,175.0
+INV5180,2025-04-20,Marketplace B,Filter Coffee,60,390,273.0
+INV5181,2025-04-20,Marketplace A,Tomato Paste,126,90,61.2
+INV5181,2025-04-20,Marketplace A,Trail Mix,90,480,326.4
+INV5181,2025-04-20,Marketplace A,Protein Bar,180,120,81.6
+INV5181,2025-04-20,Marketplace A,Red Lentils,90,210,142.8
+INV5182,2025-04-20,Quick Commerce B,Filter Coffee,210,390,253.5
+INV5182,2025-04-20,Quick Commerce B,Red Lentils,48,210,136.5
+INV5182,2025-04-20,Quick Commerce B,Rolled Oats,66,160,104.0
+INV5182,2025-04-20,Quick Commerce B,Peanut Butter,114,340,221.0
+INV5183,2025-04-20,Quick Commerce B,Tomato Paste,12,90,58.5
+INV5184,2025-04-20,Marketplace A,Filter Coffee,162,390,265.2
+INV5185,2025-04-20,Quick Commerce B,Trail Mix,198,480,312.0
+INV5185,2025-04-20,Quick Commerce B,Protein Bar,192,120,72.0
+INV5185,2025-04-20,Quick Commerce B,Protein Bar,192,120,72.0
+INV5186,2025-04-20,Marketplace A,Pasta,192,180,122.4
+INV5186,2025-04-20,Marketplace A,Rolled Oats,66,160,108.8
+INV5186,2025-04-20,Marketplace A,Protein Bar,36,120,81.6
+INV5187,2025-04-20,Marketplace A,Rolled Oats,210,160,108.8
+INV5187,2025-04-20,Marketplace A,Peanut Butter,222,340,231.2
+INV5187,2025-04-20,Marketplace A,Trail Mix,66,480,326.4
+INV5187,2025-04-20,Marketplace A,Green Tea,114,250,170.0
+INV5188,2025-04-20,Quick Commerce A,Protein Bar,162,120,76.8
+INV5188,2025-04-20,Quick Commerce A,Filter Coffee,174,390,249.6
+INV5189,2025-04-21,Marketplace A,Green Tea,174,250,170.0
+INV5189,2025-04-21,Marketplace A,Protein Bar,84,120,81.6
+INV5190,2025-04-21,Marketplace A,Rolled Oats,180,160,108.8
+INV5191,2025-04-21,Marketplace B,Peanut Butter,186,340,238.0
+INV5191,2025-04-21,Marketplace B,Pasta,108,180,126.0
+INV5192,2025-04-21,Marketplace A,Filter Coffee,72,390,265.2
+INV5193,2025-04-21,Quick Commerce A,Green Tea,204,250,160.0
+INV5193,2025-04-21,Quick Commerce A,Peanut Butter,84,340,217.6
+INV5193,2025-04-21,Quick Commerce A,Sesame Oil,192,420,268.8
+INV5194,2025-04-21,Quick Commerce B,Tomato Paste,108,90,58.5
+INV5195,2025-04-21,Quick Commerce B,Rolled Oats,120,160,104.0
+INV5196,2025-04-21,Quick Commerce A,Tomato Paste,150,90,57.6
+INV5196,2025-04-21,Quick Commerce A,Red Lentils,162,210,134.4
+INV5197,2025-04-21,Marketplace B,Green Tea,126,250,175.0
+INV5197,2025-04-21,Marketplace B,Tomato Paste,138,90,63.0
+INV5197,2025-04-21,Marketplace B,Protein Bar,126,120,84.0
+INV5198,2025-04-21,Marketplace A,Tomato Paste,96,90,61.2
+INV5198,2025-04-21,Marketplace A,Filter Coffee,114,390,265.2
+INV5199,2025-04-22,Marketplace A,Rolled Oats,36,160,108.8
+INV5199,2025-04-22,Marketplace A,Trail Mix,102,480,326.4
+INV5199,2025-04-22,Marketplace A,Pasta,234,180,122.4
+INV5199,2025-04-22,Marketplace A,Green Tea,216,250,170.0
+INV5200,2025-04-22,Marketplace B,Rolled Oats,150,160,112.0
+INV5200,2025-04-22,Marketplace B,Trail Mix,66,480,336.0
+INV5200,2025-04-22,Marketplace B,Sesame Oil,234,420,294.0
+INV5201,2025-04-22,Marketplace B,Red Lentils,78,210,147.0
+INV5201,2025-04-22,Marketplace B,Tomato Paste,198,90,63.0
+INV5201,2025-04-22,Marketplace B,Pasta,54,180,120.6
+INV5201,2025-04-22,Marketplace B,Rolled Oats,192,160,112.0
+INV5202,2025-04-22,Marketplace A,Protein Bar,174,120,81.6
+INV5202,2025-04-22,Marketplace A,Pasta,90,180,122.4
+INV5202,2025-04-22,Marketplace A,Tomato Paste,126,90,61.2
+INV5203,2025-04-22,Marketplace B,Green Tea,30,250,175.0
+INV5203,2025-04-22,Marketplace B,Red Lentils,222,210,147.0
+INV5203,2025-04-22,Marketplace B,Tomato Paste,54,90,63.0
+INV5204,2025-04-22,Marketplace B,Tomato Paste,162,90,63.0
+INV5205,2025-04-23,Quick Commerce A,Green Tea,234,250,160.0
+INV5206,2025-04-23,Quick Commerce B,Green Tea,198,250,162.5
+INV5206,2025-04-23,Quick Commerce B,Filter Coffee,54,390,253.5
+INV5207,2025-04-23,Quick Commerce A,Pasta,192,180,115.2
+INV5207,2025-04-23,Quick Commerce A,Rolled Oats,78,160,102.4
+INV5208,2025-04-23,Marketplace A,Protein Bar,84,120,81.6
+INV5209,2025-04-23,Quick Commerce B,Sesame Oil,228,420,273.0
+INV5209,2025-04-23,Quick Commerce B,Filter Coffee,222,390,253.5
+INV5209,2025-04-23,Quick Commerce B,Protein Bar,102,120,78.0
+INV5210,2025-04-23,Quick Commerce A,Sesame Oil,66,420,268.8
+INV5210,2025-04-23,Quick Commerce A,Trail Mix,114,480,307.2
+INV5210,2025-04-23,Quick Commerce A,Filter Coffee,156,390,249.6
+INV5211,2025-04-23,Quick Commerce A,Sesame Oil,84,420,268.8
+INV5211,2025-04-23,Quick Commerce A,Green Tea,168,250,160.0
+INV5211,2025-04-23,Quick Commerce A,Peanut Butter,198,340,217.6
+INV5212,2025-04-23,Quick Commerce B,Red Lentils,204,210,136.5
+INV5212,2025-04-23,Quick Commerce B,Trail Mix,66,480,312.0
+INV5212,2025-04-23,Quick Commerce B,Sesame Oil,192,420,273.0
+INV5213,2025-04-23,Quick Commerce A,Sesame Oil,78,420,268.8
+INV5213,2025-04-23,Quick Commerce A,Tomato Paste,234,90,57.6
+INV5213,2025-04-23,Quick Commerce A,Rolled Oats,72,160,102.4
+INV5214,2025-04-24,Marketplace A,Protein Bar,114,120,81.6
+INV5214,2025-04-24,Marketplace A,Trail Mix,66,480,326.4
+INV5215,2025-04-24,Quick Commerce A,Peanut Butter,216,340,217.6
+INV5216,2025-04-24,Quick Commerce B,Tomato Paste,126,90,58.5
+INV5216,2025-04-24,Quick Commerce B,Peanut Butter,30,340,221.0
+INV5216,2025-04-24,Quick Commerce B,Green Tea,60,250,162.5
+INV5217,2025-04-24,Marketplace B,Tomato Paste,42,90,63.0
+INV5217,2025-04-24,Marketplace B,Rolled Oats,234,160,112.0
+INV5218,2025-04-24,Marketplace B,Green Tea,48,250,175.0
+INV5218,2025-04-24,Marketplace B,Tomato Paste,24,90,63.0
+INV5218,2025-04-24,Marketplace B,Trail Mix,24,480,336.0
+INV5218,2025-04-24,Marketplace B,Protein Bar,156,120,84.0
+INV5219,2025-04-25,Quick Commerce B,Sesame Oil,108,420,273.0
+INV5220,2025-04-25,Quick Commerce A,Peanut Butter,36,340,217.6
+INV5220,2025-04-25,Quick Commerce A,Rolled Oats,150,160,102.4
+INV5221,2025-04-25,Quick Commerce B,Peanut Butter,96,340,221.0
+INV5221,2025-04-25,Quick Commerce B,Trail Mix,168,480,312.0
+INV5221,2025-04-25,Quick Commerce B,Protein Bar,90,120,78.0
+INV5222,2025-04-25,Quick Commerce A,Pasta,30,180,106.2
+INV5223,2025-04-25,Quick Commerce B,Sesame Oil,60,420,273.0
+INV5223,2025-04-25,Quick Commerce B,Peanut Butter,60,340,221.0
+INV5224,2025-04-25,Marketplace A,Protein Bar,192,120,81.6
+INV5224,2025-04-25,Marketplace A,Trail Mix,174,480,326.4
+INV5224,2025-04-25,Marketplace A,Tomato Paste,54,90,61.2
+INV5225,2025-04-25,Quick Commerce B,Rolled Oats,138,160,99.2
+INV5225,2025-04-25,Quick Commerce B,Filter Coffee,48,390,253.5
+INV5226,2025-04-25,Quick Commerce B,Green Tea,42,250,162.5
+INV5226,2025-04-25,Quick Commerce B,Pasta,210,180,117.0
+INV5227,2025-04-25,Marketplace A,Rolled Oats,180,160,108.8
+INV5227,2025-04-25,Marketplace A,Peanut Butter,180,340,231.2
+INV5227,2025-04-25,Marketplace A,Sesame Oil,18,420,285.6
+INV5228,2025-04-25,Marketplace A,Green Tea,102,250,157.5
+INV5229,2025-04-26,Quick Commerce B,Trail Mix,174,480,312.0
+INV5229,2025-04-26,Quick Commerce B,Peanut Butter,66,340,221.0
+INV5229,2025-04-26,Quick Commerce B,Filter Coffee,144,390,253.5
+INV5230,2025-04-26,Quick Commerce B,Green Tea,36,250,162.5
+INV5230,2025-04-26,Quick Commerce B,Tomato Paste,198,90,58.5
+INV5231,2025-04-26,Quick Commerce A,Sesame Oil,222,420,268.8
+INV5231,2025-04-26,Quick Commerce A,Tomato Paste,84,90,57.6
+INV5231,2025-04-26,Quick Commerce A,Green Tea,222,250,160.0
+INV5232,2025-04-26,Marketplace B,Green Tea,192,250,175.0
+INV5232,2025-04-26,Marketplace B,Pasta,144,180,126.0
+INV5232,2025-04-26,Marketplace B,Trail Mix,180,480,336.0
+INV5233,2025-04-26,Marketplace A,Tomato Paste,174,90,61.2
+INV5234,2025-04-26,Marketplace B,Tomato Paste,18,90,63.0
+INV5235,2025-04-26,Marketplace A,Peanut Butter,222,340,231.2
+INV5235,2025-04-26,Marketplace A,Pasta,66,180,122.4
+INV5235,2025-04-26,Marketplace A,Protein Bar,150,120,81.6
+INV5236,2025-04-26,Quick Commerce A,Trail Mix,114,480,307.2
+INV5236,2025-04-26,Quick Commerce A,Protein Bar,162,120,76.8
+INV5236,2025-04-26,Quick Commerce A,Red Lentils,216,210,134.4
+INV5236,2025-04-26,Quick Commerce A,Tomato Paste,120,90,57.6
+INV5237,2025-04-26,Marketplace A,Filter Coffee,24,390,265.2
+INV5237,2025-04-26,Marketplace A,Red Lentils,186,210,142.8
+INV5237,2025-04-26,Marketplace A,Pasta,204,180,122.4
+INV5238,2025-04-26,Quick Commerce A,Filter Coffee,156,390,249.6
+INV5238,2025-04-26,Quick Commerce A,Tomato Paste,234,90,54.9
+INV5239,2025-04-26,Marketplace B,Sesame Oil,66,420,294.0
+INV5239,2025-04-26,Marketplace B,Tomato Paste,18,90,63.0
+INV5240,2025-04-27,Quick Commerce B,Peanut Butter,174,340,221.0
+INV5240,2025-04-27,Quick Commerce B,Red Lentils,36,210,136.5
+INV5240,2025-04-27,Quick Commerce B,Sesame Oil,78,420,273.0
+INV5240,2025-04-27,Quick Commerce B,Protein Bar,72,120,78.0
+INV5241,2025-04-27,Marketplace B,Rolled Oats,204,160,112.0
+INV5241,2025-04-27,Marketplace B,Protein Bar,90,120,84.0
+INV5241,2025-04-27,Marketplace B,Tomato Paste,162,90,63.0
+INV5242,2025-04-27,Marketplace B,Trail Mix,72,480,336.0
+INV5242,2025-04-27,Marketplace B,Rolled Oats,120,160,112.0
+INV5243,2025-04-27,Marketplace B,Red Lentils,114,210,147.0
+INV5243,2025-04-27,Marketplace B,Peanut Butter,108,340,238.0
+INV5244,2025-04-27,Marketplace A,Tomato Paste,204,90,61.2
+INV5244,2025-04-27,Marketplace A,Rolled Oats,228,160,108.8
+INV5244,2025-04-27,Marketplace A,Trail Mix,84,480,326.4
+INV5244,2025-04-27,Marketplace A,Protein Bar,18,120,81.6
+INV5245,2025-04-28,Marketplace B,Trail Mix,96,480,336.0
+INV5245,2025-04-28,Marketplace B,Rolled Oats,102,160,112.0
+INV5246,2025-04-28,Quick Commerce B,Green Tea,90,250,162.5
+INV5246,2025-04-28,Quick Commerce B,Red Lentils,144,210,136.5
+INV5246,2025-04-28,Quick Commerce B,Rolled Oats,120,160,104.0
+INV5246,2025-04-28,Quick Commerce B,Filter Coffee,96,390,253.5
+INV5247,2025-04-28,Quick Commerce B,Rolled Oats,48,160,104.0
+INV5247,2025-04-28,Quick Commerce B,Peanut Butter,60,340,221.0
+INV5247,2025-04-28,Quick Commerce B,Filter Coffee,186,390,234.0
+INV5248,2025-04-28,Marketplace A,Pasta,180,180,122.4
+INV5248,2025-04-28,Marketplace A,Tomato Paste,90,90,61.2
+INV5249,2025-04-28,Marketplace A,Filter Coffee,216,390,265.2
+INV5250,2025-04-28,Marketplace B,Protein Bar,204,120,84.0
+INV5250,2025-04-28,Marketplace B,Sesame Oil,204,420,294.0
+INV5250,2025-04-28,Marketplace B,Peanut Butter,54,340,238.0
+INV5250,2025-04-28,Marketplace B,Trail Mix,18,480,336.0
+INV5251,2025-04-28,Marketplace A,Pasta,30,180,122.4
+INV5251,2025-04-28,Marketplace A,Filter Coffee,150,390,265.2
+INV5251,2025-04-28,Marketplace A,Rolled Oats,216,160,108.8
+INV5252,2025-04-28,Quick Commerce B,Red Lentils,42,210,136.5
+INV5252,2025-04-28,Quick Commerce B,Tomato Paste,66,90,58.5
+INV5252,2025-04-28,Quick Commerce B,Pasta,54,180,117.0
+INV5253,2025-04-29,Quick Commerce A,Tomato Paste,180,90,57.6
+INV5253,2025-04-29,Quick Commerce A,Protein Bar,228,120,76.8
+INV5253,2025-04-29,Quick Commerce A,Rolled Oats,54,160,102.4
+INV5253,2025-04-29,Quick Commerce A,Trail Mix,84,480,307.2
+INV5254,2025-04-29,Marketplace A,Trail Mix,144,480,326.4
+INV5254,2025-04-29,Marketplace A,Pasta,72,180,122.4
+INV5254,2025-04-29,Marketplace A,Peanut Butter,90,340,231.2
+INV5254,2025-04-29,Marketplace A,Filter Coffee,66,390,265.2
+INV5255,2025-04-29,Quick Commerce B,Green Tea,90,250,162.5
+INV5256,2025-04-29,Marketplace B,Rolled Oats,204,160,112.0
+INV5256,2025-04-29,Marketplace B,Tomato Paste,48,90,63.0
+INV5256,2025-04-29,Marketplace B,Sesame Oil,138,420,294.0
+INV5256,2025-04-29,Marketplace B,Pasta,144,180,126.0
+INV5257,2025-04-29,Quick Commerce A,Red Lentils,216,210,134.4
+INV5257,2025-04-29,Quick Commerce A,Pasta,66,180,115.2
+INV5258,2025-04-29,Quick Commerce A,Trail Mix,120,480,307.2
+INV5258,2025-04-29,Quick Commerce A,Rolled Oats,228,160,102.4
+INV5258,2025-04-29,Quick Commerce A,Sesame Oil,192,420,268.8
+INV5258,2025-04-29,Quick Commerce A,Red Lentils,114,210,134.4
+INV5259,2025-04-29,Marketplace B,Green Tea,216,250,175.0
+INV5259,2025-04-29,Marketplace B,Sesame Oil,84,420,294.0
+INV5259,2025-04-29,Marketplace B,Red Lentils,192,210,147.0
+INV5259,2025-04-29,Marketplace B,Protein Bar,78,120,84.0
+INV5260,2025-04-29,Quick Commerce B,Green Tea,168,250,162.5
+INV5260,2025-04-29,Quick Commerce B,Filter Coffee,228,390,253.5
+INV5260,2025-04-29,Quick Commerce B,Pasta,36,180,117.0
+INV5261,2025-04-29,Quick Commerce A,Tomato Paste,12,90,57.6
+INV5262,2025-04-29,Quick Commerce A,Green Tea,150,250,160.0
+INV5262,2025-04-29,Quick Commerce A,Trail Mix,108,480,307.2
+INV5262,2025-04-29,Quick Commerce A,Rolled Oats,60,160,102.4
+INV5263,2025-04-29,Quick Commerce B,Green Tea,60,250,162.5
+INV5263,2025-04-29,Quick Commerce B,Pasta,174,180,117.0
+INV5263,2025-04-29,Quick Commerce B,Trail Mix,42,480,312.0
+INV5263,2025-04-29,Quick Commerce B,Rolled Oats,48,160,104.0
+INV5264,2025-04-30,Marketplace A,Peanut Butter,234,340,231.2
+INV5264,2025-04-30,Marketplace A,Filter Coffee,156,390,265.2
+INV5264,2025-04-30,Marketplace A,Tomato Paste,66,90,61.2
+INV5265,2025-04-30,Marketplace B,Rolled Oats,132,160,112.0
+INV5265,2025-04-30,Marketplace B,Trail Mix,126,480,336.0
+INV5265,2025-04-30,Marketplace B,Filter Coffee,24,390,273.0
+INV5265,2025-04-30,Marketplace B,Protein Bar,228,120,84.0
+INV5266,2025-04-30,Quick Commerce B,Tomato Paste,162,90,58.5
+INV5266,2025-04-30,Quick Commerce B,Protein Bar,126,120,78.0
+INV5266,2025-04-30,Quick Commerce B,Filter Coffee,138,390,253.5
+INV5267,2025-04-30,Marketplace A,Red Lentils,192,210,142.8
+INV5268,2025-04-30,Quick Commerce B,Rolled Oats,186,160,104.0
+INV5268,2025-04-30,Quick Commerce B,Peanut Butter,162,340,221.0
+INV5268,2025-04-30,Quick Commerce B,Pasta,132,180,117.0
+INV5268,2025-04-30,Quick Commerce B,Tomato Paste,204,90,58.5
+INV5269,2025-04-30,Quick Commerce A,Sesame Oil,12,420,268.8
+INV5269,2025-04-30,Quick Commerce A,Protein Bar,102,120,76.8
+INV5269,2025-04-30,Quick Commerce A,Peanut Butter,192,340,200.6
+INV5270,2025-05-01,Quick Commerce B,Pasta,198,180,117.0
+INV5270,2025-05-01,Quick Commerce B,Rolled Oats,102,160,96.0
+INV5271,2025-05-01,Quick Commerce A,Protein Bar,132,120,76.8
+INV5271,2025-05-01,Quick Commerce A,Pasta,138,180,115.2
+INV5271,2025-05-01,Quick Commerce A,Filter Coffee,180,390,249.6
+INV5271,2025-05-01,Quick Commerce A,Rolled Oats,222,160,102.4
+INV5272,2025-05-01,Quick Commerce B,Trail Mix,84,480,312.0
+INV5272,2025-05-01,Quick Commerce B,Sesame Oil,132,420,273.0
+INV5272,2025-05-01,Quick Commerce B,Tomato Paste,120,90,58.5
+INV5272,2025-05-01,Quick Commerce B,Rolled Oats,198,160,104.0
+INV5273,2025-05-01,Quick Commerce A,Green Tea,174,250,160.0
+INV5273,2025-05-01,Quick Commerce A,Peanut Butter,18,340,217.6
+INV5273,2025-05-01,Quick Commerce A,Red Lentils,228,210,134.4
+INV5274,2025-05-01,Quick Commerce A,Rolled Oats,36,160,102.4
+INV5274,2025-05-01,Quick Commerce A,Pasta,138,180,115.2
+INV5274,2025-05-01,Quick Commerce A,Red Lentils,108,210,134.4
+INV5275,2025-05-01,Quick Commerce A,Pasta,168,180,115.2
+INV5276,2025-05-01,Marketplace A,Trail Mix,24,480,326.4
+INV5276,2025-05-01,Marketplace A,Rolled Oats,96,160,108.8
+INV5277,2025-05-01,Marketplace B,Tomato Paste,24,90,63.0
+INV5278,2025-05-02,Quick Commerce B,Sesame Oil,36,420,273.0
+INV5279,2025-05-02,Marketplace B,Tomato Paste,90,90,63.0
+INV5279,2025-05-02,Marketplace B,Protein Bar,90,120,84.0
+INV5279,2025-05-02,Marketplace B,Peanut Butter,186,340,238.0
+INV5279,2025-05-02,Marketplace B,Sesame Oil,102,420,294.0
+INV5280,2025-05-02,Marketplace B,Filter Coffee,96,390,273.0
+INV5280,2025-05-02,Marketplace B,Protein Bar,54,120,84.0
+INV5280,2025-05-02,Marketplace B,Red Lentils,36,210,147.0
+INV5281,2025-05-02,Quick Commerce A,Trail Mix,30,480,307.2
+INV5281,2025-05-02,Quick Commerce A,Tomato Paste,228,90,57.6
+INV5281,2025-05-02,Quick Commerce A,Filter Coffee,138,390,249.6
+INV5281,2025-05-02,Quick Commerce A,Green Tea,18,250,160.0
+INV5282,2025-05-02,Marketplace A,Red Lentils,150,210,142.8
+INV5283,2025-05-02,Marketplace B,Pasta,24,180,126.0
+INV5284,2025-05-02,Quick Commerce A,Pasta,114,180,115.2
+INV5284,2025-05-02,Quick Commerce A,Trail Mix,198,480,307.2
+INV5285,2025-05-02,Quick Commerce A,Pasta,36,180,115.2
+INV5285,2025-05-02,Quick Commerce A,Rolled Oats,186,160,102.4
+INV5286,2025-05-02,Marketplace B,Peanut Butter,132,340,238.0
+INV5287,2025-05-02,Quick Commerce B,Pasta,126,180,117.0
+INV5287,2025-05-02,Quick Commerce B,Tomato Paste,150,90,58.5
+INV5287,2025-05-02,Quick Commerce B,Rolled Oats,132,160,104.0
+INV5288,2025-05-02,Marketplace B,Red Lentils,162,210,147.0
+INV5289,2025-05-02,Marketplace A,Filter Coffee,150,390,253.5
+INV5289,2025-05-02,Marketplace A,Sesame Oil,192,420,285.6
+INV5289,2025-05-02,Marketplace A,Tomato Paste,138,90,61.2
+INV5289,2025-05-02,Marketplace A,Red Lentils,156,210,142.8
+INV5290,2025-05-03,Quick Commerce A,Sesame Oil,120,420,268.8
+INV5290,2025-05-03,Quick Commerce A,Red Lentils,126,210,134.4
+INV5291,2025-05-03,Marketplace B,Sesame Oil,228,420,294.0
+INV5291,2025-05-03,Marketplace B,Green Tea,24,250,175.0
+INV5291,2025-05-03,Marketplace B,Protein Bar,84,120,84.0
+INV5291,2025-05-03,Marketplace B,Peanut Butter,48,340,238.0
+INV5292,2025-05-03,Marketplace B,Peanut Butter,54,340,238.0
+INV5292,2025-05-03,Marketplace B,Green Tea,138,250,175.0
+INV5292,2025-05-03,Marketplace B,Rolled Oats,126,160,112.0
+INV5292,2025-05-03,Marketplace B,Tomato Paste,54,90,63.0
+INV5293,2025-05-03,Quick Commerce A,Sesame Oil,234,420,268.8
+INV5293,2025-05-03,Quick Commerce A,Trail Mix,24,480,307.2
+INV5293,2025-05-03,Quick Commerce A,Pasta,42,180,115.2
+INV5293,2025-05-03,Quick Commerce A,Rolled Oats,12,160,102.4
+INV5294,2025-05-03,Quick Commerce B,Red Lentils,108,210,136.5
+INV5294,2025-05-03,Quick Commerce B,Green Tea,12,250,162.5
+INV5294,2025-05-03,Quick Commerce B,Tomato Paste,36,90,58.5
+INV5294,2025-05-03,Quick Commerce B,Pasta,24,180,117.0
+INV5295,2025-05-03,Quick Commerce A,Red Lentils,138,210,134.4
+INV5295,2025-05-03,Quick Commerce A,Protein Bar,54,120,76.8
+INV5295,2025-05-03,Quick Commerce A,Filter Coffee,198,390,249.6
+INV5295,2025-05-03,Quick Commerce A,Pasta,78,180,115.2
+INV5296,2025-05-03,Quick Commerce B,Trail Mix,126,480,312.0
+INV5297,2025-05-03,Marketplace A,Green Tea,144,250,170.0
+INV5298,2025-05-04,Quick Commerce B,Protein Bar,108,120,78.0
+INV5298,2025-05-04,Quick Commerce B,Sesame Oil,156,420,273.0
+INV5299,2025-05-04,Quick Commerce A,Protein Bar,66,120,76.8
+INV5300,2025-05-04,Marketplace A,Trail Mix,84,480,326.4
+INV5300,2025-05-04,Marketplace A,Tomato Paste,168,90,61.2
+INV5300,2025-05-04,Marketplace A,Protein Bar,138,120,81.6
+INV5300,2025-05-04,Marketplace A,Green Tea,12,250,170.0
+INV5301,2025-05-04,Quick Commerce B,Filter Coffee,150,390,253.5
+INV5301,2025-05-04,Quick Commerce B,Peanut Butter,78,340,221.0
+INV5301,2025-05-04,Quick Commerce B,Rolled Oats,150,160,104.0
+INV5302,2025-05-04,Quick Commerce A,Tomato Paste,102,90,57.6
+INV5303,2025-05-04,Marketplace A,Filter Coffee,30,390,265.2
+INV5303,2025-05-04,Marketplace A,Protein Bar,18,120,81.6
+INV5304,2025-05-04,Marketplace A,Protein Bar,48,120,81.6
+INV5304,2025-05-04,Marketplace A,Filter Coffee,192,390,265.2
+INV5304,2025-05-04,Marketplace A,Rolled Oats,180,160,108.8
+INV5304,2025-05-04,Marketplace A,Trail Mix,132,480,326.4
+INV5305,2025-05-04,Marketplace A,Peanut Butter,66,340,231.2
+INV5305,2025-05-04,Marketplace A,Protein Bar,144,120,81.6
+INV5305,2025-05-04,Marketplace A,Green Tea,42,250,170.0
+INV5305,2025-05-04,Marketplace A,Pasta,228,180,122.4
+INV5306,2025-05-04,Quick Commerce A,Trail Mix,18,480,307.2
+INV5306,2025-05-04,Quick Commerce A,Protein Bar,192,120,76.8
+INV5306,2025-05-04,Quick Commerce A,Tomato Paste,102,90,57.6
+INV5307,2025-05-04,Quick Commerce A,Red Lentils,102,210,134.4
+INV5307,2025-05-04,Quick Commerce A,Tomato Paste,66,90,57.6
+INV5307,2025-05-04,Quick Commerce A,Tomato Paste,66,90,57.6
+INV5307,2025-05-04,Quick Commerce A,Green Tea,168,250,160.0
+INV5308,2025-05-04,Marketplace A,Red Lentils,66,210,142.8
+INV5309,2025-05-05,Marketplace A,Protein Bar,12,120,81.6
+INV5309,2025-05-05,Marketplace A,Trail Mix,132,480,326.4
+INV5309,2025-05-05,Marketplace A,Peanut Butter,78,340,231.2
+INV5309,2025-05-05,Marketplace A,Sesame Oil,30,420,285.6
+INV5310,2025-05-05,Quick Commerce B,Pasta,54,180,117.0
+INV5310,2025-05-05,Quick Commerce B,Tomato Paste,216,90,58.5
+INV5310,2025-05-05,Quick Commerce B,Red Lentils,198,210,136.5
+INV5311,2025-05-05,Marketplace A,Tomato Paste,114,90,61.2
+INV5311,2025-05-05,Marketplace A,Rolled Oats,138,160,108.8
+INV5311,2025-05-05,Marketplace A,Peanut Butter,132,340,214.2
+INV5311,2025-05-05,Marketplace A,Protein Bar,30,120,81.6
+INV5312,2025-05-05,Quick Commerce A,Peanut Butter,186,340,217.6
+INV5313,2025-05-06,Marketplace A,Pasta,228,180,122.4
+INV5314,2025-05-06,Quick Commerce B,Protein Bar,90,120,78.0
+INV5315,2025-05-06,Marketplace B,Filter Coffee,138,390,273.0
+INV5315,2025-05-06,Marketplace B,Sesame Oil,30,420,294.0
+INV5315,2025-05-06,Marketplace B,Green Tea,90,250,175.0
+INV5316,2025-05-06,Quick Commerce A,Pasta,66,180,115.2
+INV5316,2025-05-06,Quick Commerce A,Red Lentils,78,210,134.4
+INV5317,2025-05-06,Quick Commerce A,Filter Coffee,66,390,249.6
+INV5317,2025-05-06,Quick Commerce A,Pasta,84,180,115.2
+INV5318,2025-05-06,Marketplace A,Filter Coffee,210,390,265.2
+INV5318,2025-05-06,Marketplace A,Green Tea,222,250,170.0
+INV5319,2025-05-06,Quick Commerce B,Protein Bar,222,120,78.0
+INV5319,2025-05-06,Quick Commerce B,Filter Coffee,138,390,253.5
+INV5319,2025-05-06,Quick Commerce B,Red Lentils,102,210,136.5
+INV5320,2025-05-07,Quick Commerce B,Red Lentils,138,210,136.5
+INV5320,2025-05-07,Quick Commerce B,Peanut Butter,198,340,221.0
+INV5320,2025-05-07,Quick Commerce B,Green Tea,174,250,162.5
+INV5321,2025-05-07,Marketplace A,Tomato Paste,54,90,61.2
+INV5321,2025-05-07,Marketplace A,Rolled Oats,36,160,108.8
+INV5322,2025-05-07,Marketplace A,Peanut Butter,72,340,231.2
+INV5322,2025-05-07,Marketplace A,Green Tea,120,250,170.0
+INV5322,2025-05-07,Marketplace A,Filter Coffee,42,390,265.2
+INV5322,2025-05-07,Marketplace A,Tomato Paste,216,90,61.2
+INV5323,2025-05-07,Quick Commerce B,Red Lentils,48,210,136.5
+INV5324,2025-05-07,Marketplace A,Sesame Oil,120,420,285.6
+INV5324,2025-05-07,Marketplace A,Peanut Butter,132,340,231.2
+INV5324,2025-05-07,Marketplace A,Tomato Paste,78,90,61.2
+INV5325,2025-05-07,Marketplace B,Protein Bar,138,120,84.0
+INV5325,2025-05-07,Marketplace B,Trail Mix,168,480,336.0
+INV5326,2025-05-07,Quick Commerce B,Filter Coffee,162,390,253.5
+INV5326,2025-05-07,Quick Commerce B,Peanut Butter,84,340,221.0
+INV5327,2025-05-07,Marketplace A,Peanut Butter,216,340,231.2
+INV5327,2025-05-07,Marketplace A,Rolled Oats,216,160,108.8
+INV5327,2025-05-07,Marketplace A,Protein Bar,150,120,81.6
+INV5328,2025-05-08,Quick Commerce B,Peanut Butter,36,340,221.0
+INV5329,2025-05-08,Marketplace B,Filter Coffee,222,390,273.0
+INV5329,2025-05-08,Marketplace B,Tomato Paste,150,90,63.0
+INV5330,2025-05-08,Marketplace A,Pasta,204,180,122.4
+INV5330,2025-05-08,Marketplace A,Red Lentils,132,210,132.3
+INV5330,2025-05-08,Marketplace A,Trail Mix,114,480,326.4
+INV5331,2025-05-08,Marketplace B,Red Lentils,30,210,147.0
+INV5331,2025-05-08,Marketplace B,Green Tea,30,250,175.0
+INV5331,2025-05-08,Marketplace B,Rolled Oats,192,160,112.0
+INV5332,2025-05-08,Marketplace B,Red Lentils,132,210,147.0
+INV5332,2025-05-08,Marketplace B,Protein Bar,168,120,84.0
+INV5332,2025-05-08,Marketplace B,Sesame Oil,60,420,294.0
+INV5332,2025-05-08,Marketplace B,Pasta,126,180,126.0
+INV5333,2025-05-09,Quick Commerce B,Sesame Oil,120,420,273.0
+INV5334,2025-05-09,Marketplace A,Tomato Paste,186,90,61.2
+INV5335,2025-05-09,Quick Commerce B,Green Tea,192,250,162.5
+INV5336,2025-05-09,Marketplace A,Red Lentils,138,210,142.8
+INV5336,2025-05-09,Marketplace A,Rolled Oats,120,160,108.8
+INV5337,2025-05-09,Quick Commerce B,Tomato Paste,60,90,58.5
+INV5337,2025-05-09,Quick Commerce B,Pasta,156,180,117.0
+INV5338,2025-05-09,Marketplace B,Filter Coffee,90,390,253.5
+INV5339,2025-05-09,Quick Commerce A,Green Tea,168,250,160.0
+INV5340,2025-05-09,Marketplace B,Rolled Oats,204,160,112.0
+INV5340,2025-05-09,Marketplace B,Pasta,120,180,126.0
+INV5340,2025-05-09,Marketplace B,Tomato Paste,96,90,63.0
+INV5340,2025-05-09,Marketplace B,Sesame Oil,30,420,294.0
+INV5341,2025-05-09,Marketplace B,Peanut Butter,162,340,238.0
+INV5341,2025-05-09,Marketplace B,Green Tea,72,250,175.0
+INV5341,2025-05-09,Marketplace B,Sesame Oil,198,420,281.4
+INV5342,2025-05-09,Quick Commerce B,Filter Coffee,90,390,253.5
+INV5342,2025-05-09,Quick Commerce B,Red Lentils,192,210,136.5
+INV5342,2025-05-09,Quick Commerce B,Protein Bar,90,120,78.0
+INV5343,2025-05-09,Marketplace A,Filter Coffee,144,390,265.2
+INV5343,2025-05-09,Marketplace A,Red Lentils,60,210,142.8
+INV5343,2025-05-09,Marketplace A,Green Tea,60,250,170.0
+INV5344,2025-05-09,Marketplace A,Filter Coffee,216,390,265.2
+INV5345,2025-05-10,Quick Commerce B,Green Tea,126,250,162.5
+INV5345,2025-05-10,Quick Commerce B,Sesame Oil,222,420,273.0
+INV5346,2025-05-10,Quick Commerce A,Peanut Butter,96,340,217.6
+INV5346,2025-05-10,Quick Commerce A,Filter Coffee,48,390,249.6
+INV5346,2025-05-10,Quick Commerce A,Tomato Paste,144,90,57.6
+INV5346,2025-05-10,Quick Commerce A,Tomato Paste,144,90,57.6
+INV5347,2025-05-10,Marketplace A,Green Tea,114,250,170.0
+INV5348,2025-05-10,Marketplace B,Filter Coffee,108,390,273.0
+INV5348,2025-05-10,Marketplace B,Tomato Paste,108,90,63.0
+INV5349,2025-05-10,Marketplace B,Sesame Oil,96,420,294.0
+INV5349,2025-05-10,Marketplace B,Trail Mix,90,480,336.0
+INV5349,2025-05-10,Marketplace B,Pasta,234,180,126.0
+INV5350,2025-05-10,Quick Commerce B,Filter Coffee,24,390,253.5
+INV5350,2025-05-10,Quick Commerce B,Protein Bar,24,120,78.0
+INV5351,2025-05-10,Quick Commerce B,Trail Mix,156,480,312.0
+INV5351,2025-05-10,Quick Commerce B,Green Tea,114,250,162.5
+INV5351,2025-05-10,Quick Commerce B,Peanut Butter,54,340,221.0
+INV5352,2025-05-11,Quick Commerce A,Pasta,102,180,115.2
+INV5353,2025-05-11,Marketplace B,Tomato Paste,18,90,63.0
+INV5353,2025-05-11,Marketplace B,Filter Coffee,60,390,273.0
+INV5353,2025-05-11,Marketplace B,Sesame Oil,102,420,273.0
+INV5354,2025-05-11,Marketplace A,Rolled Oats,156,160,108.8
+INV5354,2025-05-11,Marketplace A,Pasta,12,180,122.4
+INV5354,2025-05-11,Marketplace A,Peanut Butter,210,340,231.2
+INV5355,2025-05-11,Quick Commerce A,Peanut Butter,48,340,217.6
+INV5355,2025-05-11,Quick Commerce A,Red Lentils,168,210,134.4
+INV5356,2025-05-11,Marketplace A,Protein Bar,162,120,81.6
+INV5356,2025-05-11,Marketplace A,Pasta,126,180,122.4
+INV5356,2025-05-11,Marketplace A,Tomato Paste,210,90,61.2
+INV5357,2025-05-11,Quick Commerce A,Trail Mix,120,480,307.2
+INV5357,2025-05-11,Quick Commerce A,Green Tea,186,250,160.0
+INV5357,2025-05-11,Quick Commerce A,Rolled Oats,234,160,102.4
+INV5358,2025-05-11,Marketplace A,Sesame Oil,66,420,285.6
+INV5358,2025-05-11,Marketplace A,Green Tea,132,250,170.0
+INV5358,2025-05-11,Marketplace A,Protein Bar,42,120,81.6
+INV5359,2025-05-11,Marketplace B,Protein Bar,210,120,84.0
+INV5359,2025-05-11,Marketplace B,Tomato Paste,150,90,63.0
+INV5359,2025-05-11,Marketplace B,Sesame Oil,108,420,294.0
+INV5359,2025-05-11,Marketplace B,Green Tea,120,250,175.0
+INV5360,2025-05-11,Quick Commerce B,Tomato Paste,18,90,58.5
+INV5360,2025-05-11,Quick Commerce B,Green Tea,84,250,162.5
+INV5360,2025-05-11,Quick Commerce B,Trail Mix,36,480,312.0
+INV5361,2025-05-11,Marketplace B,Peanut Butter,120,340,238.0
+INV5361,2025-05-11,Marketplace B,Tomato Paste,120,90,63.0
+INV5361,2025-05-11,Marketplace B,Rolled Oats,96,160,112.0
+INV5361,2025-05-11,Marketplace B,Trail Mix,204,480,336.0
+INV5362,2025-05-11,Marketplace B,Filter Coffee,24,390,273.0
+INV5363,2025-05-12,Quick Commerce B,Tomato Paste,156,90,58.5
+INV5363,2025-05-12,Quick Commerce B,Trail Mix,96,480,312.0
+INV5364,2025-05-12,Marketplace A,Protein Bar,18,120,81.6
+INV5364,2025-05-12,Marketplace A,Pasta,120,180,122.4
+INV5365,2025-05-12,Quick Commerce A,Red Lentils,72,210,134.4
+INV5365,2025-05-12,Quick Commerce A,Trail Mix,12,480,307.2
+INV5366,2025-05-12,Quick Commerce A,Peanut Butter,48,340,217.6
+INV5367,2025-05-12,Quick Commerce A,Rolled Oats,204,160,102.4
+INV5368,2025-05-13,Quick Commerce A,Green Tea,48,250,160.0
+INV5369,2025-05-13,Quick Commerce B,Red Lentils,198,210,136.5
+INV5369,2025-05-13,Quick Commerce B,Green Tea,132,250,162.5
+INV5370,2025-05-13,Quick Commerce B,Red Lentils,102,210,136.5
+INV5370,2025-05-13,Quick Commerce B,Sesame Oil,186,420,273.0
+INV5370,2025-05-13,Quick Commerce B,Peanut Butter,48,340,221.0
+INV5370,2025-05-13,Quick Commerce B,Pasta,24,180,117.0
+INV5371,2025-05-13,Marketplace A,Trail Mix,156,480,326.4
+INV5371,2025-05-13,Marketplace A,Sesame Oil,216,420,285.6
+INV5371,2025-05-13,Marketplace A,Protein Bar,72,120,81.6
+INV5371,2025-05-13,Marketplace A,Pasta,126,180,122.4
+INV5372,2025-05-13,Quick Commerce B,Rolled Oats,18,160,104.0
+INV5373,2025-05-13,Quick Commerce A,Trail Mix,222,480,307.2
+INV5373,2025-05-13,Quick Commerce A,Peanut Butter,186,340,217.6
+INV5374,2025-05-14,Marketplace B,Pasta,72,180,126.0
+INV5375,2025-05-14,Quick Commerce A,Trail Mix,42,480,307.2
+INV5375,2025-05-14,Quick Commerce A,Sesame Oil,222,420,268.8
+INV5375,2025-05-14,Quick Commerce A,Red Lentils,192,210,134.4
+INV5376,2025-05-14,Quick Commerce B,Sesame Oil,120,420,252.0
+INV5377,2025-05-14,Marketplace B,Trail Mix,90,480,312.0
+INV5377,2025-05-14,Marketplace B,Pasta,78,180,126.0
+INV5377,2025-05-14,Marketplace B,Protein Bar,18,120,84.0
+INV5377,2025-05-14,Marketplace B,Green Tea,66,250,175.0
+INV5378,2025-05-14,Marketplace A,Green Tea,36,250,170.0
+INV5378,2025-05-14,Marketplace A,Red Lentils,126,210,142.8
+INV5378,2025-05-14,Marketplace A,Protein Bar,198,120,81.6
+INV5378,2025-05-14,Marketplace A,Sesame Oil,96,420,285.6
+INV5379,2025-05-14,Quick Commerce B,Green Tea,222,250,162.5
+INV5379,2025-05-14,Quick Commerce B,Tomato Paste,60,90,58.5
+INV5379,2025-05-14,Quick Commerce B,Red Lentils,186,210,136.5
+INV5380,2025-05-14,Quick Commerce B,Green Tea,60,250,162.5
+INV5380,2025-05-14,Quick Commerce B,Red Lentils,234,210,136.5
+INV5380,2025-05-14,Quick Commerce B,Protein Bar,96,120,78.0
+INV5380,2025-05-14,Quick Commerce B,Tomato Paste,216,90,58.5
+INV5381,2025-05-14,Marketplace B,Rolled Oats,120,160,112.0
+INV5382,2025-05-14,Marketplace B,Filter Coffee,42,390,273.0
+INV5382,2025-05-14,Marketplace B,Green Tea,60,250,175.0
+INV5382,2025-05-14,Marketplace B,Pasta,24,180,126.0
+INV5382,2025-05-14,Marketplace B,Rolled Oats,90,160,112.0
+INV5383,2025-05-14,Marketplace A,Peanut Butter,102,340,231.2
+INV5384,2025-05-14,Quick Commerce A,Tomato Paste,162,90,57.6
+INV5384,2025-05-14,Quick Commerce A,Rolled Oats,48,160,102.4
+INV5384,2025-05-14,Quick Commerce A,Pasta,216,180,115.2
+INV5385,2025-05-14,Marketplace B,Tomato Paste,234,90,63.0
+INV5386,2025-05-15,Quick Commerce B,Protein Bar,24,130,84.5
+INV5386,2025-05-15,Quick Commerce B,Pasta,24,180,117.0
+INV5386,2025-05-15,Quick Commerce B,Peanut Butter,96,340,221.0
+INV5386,2025-05-15,Quick Commerce B,Trail Mix,18,480,312.0
+INV5387,2025-05-15,Quick Commerce B,Pasta,78,195,126.75
+INV5387,2025-05-15,Quick Commerce B,Protein Bar,156,130,84.5
+INV5388,2025-05-15,Quick Commerce B,Protein Bar,162,130,84.5
+INV5388,2025-05-15,Quick Commerce B,Red Lentils,42,230,149.5
+INV5388,2025-05-15,Quick Commerce B,Peanut Butter,144,340,221.0
+INV5389,2025-05-15,Quick Commerce A,Red Lentils,162,230,147.2
+INV5390,2025-05-15,Marketplace A,Red Lentils,18,230,156.4
+INV5390,2025-05-15,Marketplace A,Protein Bar,114,130,88.4
+INV5391,2025-05-16,Quick Commerce B,Tomato Paste,132,90,58.5
+INV5392,2025-05-16,Marketplace B,Filter Coffee,84,425,297.5
+INV5393,2025-05-16,Quick Commerce B,Tomato Paste,84,90,58.5
+INV5393,2025-05-16,Quick Commerce B,Pasta,162,195,126.75
+INV5393,2025-05-16,Quick Commerce B,Peanut Butter,72,340,221.0
+INV5393,2025-05-16,Quick Commerce B,Protein Bar,36,130,84.5
+INV5394,2025-05-16,Quick Commerce A,Peanut Butter,78,340,217.6
+INV5394,2025-05-16,Quick Commerce A,Protein Bar,180,130,83.2
+INV5394,2025-05-16,Quick Commerce A,Filter Coffee,12,425,272.0
+INV5394,2025-05-16,Quick Commerce A,Pasta,54,195,124.8
+INV5395,2025-05-16,Marketplace A,Sesame Oil,108,460,312.8
+INV5395,2025-05-16,Marketplace A,Trail Mix,90,525,357.0
+INV5395,2025-05-16,Marketplace A,Red Lentils,30,210,142.8
+INV5396,2025-05-16,Marketplace B,Sesame Oil,150,460,322.0
+INV5396,2025-05-16,Marketplace B,Pasta,234,195,136.5
+INV5396,2025-05-16,Marketplace B,Peanut Butter,78,340,238.0
+INV5396,2025-05-16,Marketplace B,Rolled Oats,132,160,112.0
+INV5397,2025-05-16,Marketplace A,Tomato Paste,168,90,61.2
+INV5397,2025-05-16,Marketplace A,Trail Mix,156,525,357.0
+INV5397,2025-05-16,Marketplace A,Protein Bar,150,130,88.4
+INV5398,2025-05-16,Quick Commerce A,Rolled Oats,78,160,102.4
+INV5398,2025-05-16,Quick Commerce A,Green Tea,144,250,160.0
+INV5399,2025-05-17,Quick Commerce A,Pasta,78,195,124.8
+INV5400,2025-05-17,Marketplace A,Filter Coffee,66,390,265.2
+INV5400,2025-05-17,Marketplace A,Peanut Butter,156,340,231.2
+INV5400,2025-05-17,Marketplace A,Red Lentils,156,230,156.4
+INV5401,2025-05-17,Quick Commerce A,Rolled Oats,18,160,102.4
+INV5401,2025-05-17,Quick Commerce A,Sesame Oil,138,420,268.8
+INV5401,2025-05-17,Quick Commerce A,Peanut Butter,18,340,217.6
+INV5401,2025-05-17,Quick Commerce A,Filter Coffee,30,425,272.0
+INV5402,2025-05-17,Marketplace B,Protein Bar,186,130,91.0
+INV5402,2025-05-17,Marketplace B,Trail Mix,234,525,367.5
+INV5403,2025-05-17,Marketplace B,Protein Bar,24,130,91.0
+INV5404,2025-05-17,Quick Commerce A,Protein Bar,150,130,83.2
+INV5405,2025-05-17,Marketplace A,Tomato Paste,54,90,61.2
+INV5405,2025-05-17,Marketplace A,Filter Coffee,18,390,265.2
+INV5405,2025-05-17,Marketplace A,Rolled Oats,78,160,108.8
+INV5405,2025-05-17,Marketplace A,Red Lentils,234,230,156.4
+INV5406,2025-05-17,Marketplace B,Rolled Oats,90,160,112.0
+INV5406,2025-05-17,Marketplace B,Red Lentils,48,230,161.0
+INV5407,2025-05-17,Marketplace A,Filter Coffee,18,390,265.2
+INV5407,2025-05-17,Marketplace A,Pasta,234,180,122.4
+INV5407,2025-05-17,Marketplace A,Protein Bar,162,130,88.4
+INV5408,2025-05-17,Quick Commerce B,Filter Coffee,114,425,276.25
+INV5408,2025-05-17,Quick Commerce B,Peanut Butter,60,340,221.0
+INV5408,2025-05-17,Quick Commerce B,Green Tea,120,250,162.5
+INV5408,2025-05-17,Quick Commerce B,Rolled Oats,234,160,104.0
+INV5409,2025-05-17,Quick Commerce A,Peanut Butter,234,340,217.6
+INV5410,2025-05-18,Marketplace A,Protein Bar,102,130,88.4
+INV5410,2025-05-18,Marketplace A,Peanut Butter,168,340,231.2
+INV5411,2025-05-18,Marketplace B,Filter Coffee,126,425,297.5
+INV5411,2025-05-18,Marketplace B,Tomato Paste,66,90,63.0
+INV5412,2025-05-18,Marketplace B,Peanut Butter,78,340,238.0
+INV5413,2025-05-18,Marketplace A,Peanut Butter,18,340,231.2
+INV5413,2025-05-18,Marketplace A,Filter Coffee,78,425,289.0
+INV5413,2025-05-18,Marketplace A,Tomato Paste,222,90,61.2
+INV5414,2025-05-18,Marketplace A,Pasta,30,180,122.4
+INV5414,2025-05-18,Marketplace A,Protein Bar,138,130,88.4
+INV5414,2025-05-18,Marketplace A,Sesame Oil,186,460,312.8
+INV5414,2025-05-18,Marketplace A,Green Tea,66,250,170.0
+INV5415,2025-05-18,Quick Commerce B,Tomato Paste,30,90,58.5
+INV5416,2025-05-18,Marketplace B,Filter Coffee,36,425,297.5
+INV5416,2025-05-18,Marketplace B,Trail Mix,210,480,336.0
+INV5416,2025-05-18,Marketplace B,Peanut Butter,120,340,238.0
+INV5416,2025-05-18,Marketplace B,Green Tea,66,250,175.0
+INV5417,2025-05-18,Quick Commerce B,Peanut Butter,42,340,221.0
+INV5417,2025-05-18,Quick Commerce B,Green Tea,192,250,162.5
+INV5417,2025-05-18,Quick Commerce B,Filter Coffee,216,425,276.25
+INV5417,2025-05-18,Quick Commerce B,Rolled Oats,102,160,104.0
+INV5418,2025-05-18,Quick Commerce A,Green Tea,48,250,160.0
+INV5418,2025-05-18,Quick Commerce A,Peanut Butter,234,340,217.6
+INV5418,2025-05-18,Quick Commerce A,Tomato Paste,168,90,57.6
+INV5418,2025-05-18,Quick Commerce A,Pasta,60,195,124.8
+INV5419,2025-05-18,Quick Commerce A,Trail Mix,72,525,336.0
+INV5419,2025-05-18,Quick Commerce A,Sesame Oil,66,420,268.8
+INV5419,2025-05-18,Quick Commerce A,Protein Bar,192,130,83.2
+INV5419,2025-05-18,Quick Commerce A,Tomato Paste,90,90,57.6
+INV5420,2025-05-18,Marketplace B,Tomato Paste,54,90,63.0
+INV5421,2025-05-19,Marketplace A,Sesame Oil,60,420,285.6
+INV5422,2025-05-19,Marketplace A,Pasta,234,195,132.6
+INV5422,2025-05-19,Marketplace A,Red Lentils,36,230,156.4
+INV5422,2025-05-19,Marketplace A,Sesame Oil,30,460,312.8
+INV5422,2025-05-19,Marketplace A,Trail Mix,36,525,357.0
+INV5423,2025-05-19,Quick Commerce B,Peanut Butter,162,340,221.0
+INV5423,2025-05-19,Quick Commerce B,Sesame Oil,114,460,299.0
+INV5423,2025-05-19,Quick Commerce B,Rolled Oats,24,160,104.0
+INV5423,2025-05-19,Quick Commerce B,Pasta,24,195,126.75
+INV5424,2025-05-19,Quick Commerce A,Filter Coffee,24,425,272.0
+INV5424,2025-05-19,Quick Commerce A,Sesame Oil,72,460,294.4
+INV5424,2025-05-19,Quick Commerce A,Protein Bar,198,130,83.2
+INV5425,2025-05-19,Quick Commerce A,Red Lentils,84,230,147.2
+INV5425,2025-05-19,Quick Commerce A,Protein Bar,102,120,76.8
+INV5425,2025-05-19,Quick Commerce A,Peanut Butter,24,340,217.6
+INV5425,2025-05-19,Quick Commerce A,Sesame Oil,210,460,294.4
+INV5426,2025-05-19,Quick Commerce A,Pasta,234,180,115.2
+INV5426,2025-05-19,Quick Commerce A,Rolled Oats,120,160,102.4
+INV5426,2025-05-19,Quick Commerce A,Peanut Butter,132,340,217.6
+INV5426,2025-05-19,Quick Commerce A,Trail Mix,198,525,336.0
+INV5427,2025-05-19,Quick Commerce A,Sesame Oil,24,460,294.4
+INV5427,2025-05-19,Quick Commerce A,Rolled Oats,90,160,102.4
+INV5428,2025-05-19,Marketplace A,Pasta,138,195,132.6
+INV5429,2025-05-19,Marketplace A,Protein Bar,234,130,88.4
+INV5430,2025-05-19,Marketplace B,Tomato Paste,132,90,60.3
+INV5430,2025-05-19,Marketplace B,Peanut Butter,60,340,238.0
+INV5430,2025-05-19,Marketplace B,Filter Coffee,222,425,297.5
+INV5431,2025-05-19,Quick Commerce A,Sesame Oil,102,460,294.4
+INV5431,2025-05-19,Quick Commerce A,Pasta,216,195,124.8
+INV5431,2025-05-19,Quick Commerce A,Green Tea,72,250,160.0
+INV5432,2025-05-20,Quick Commerce A,Protein Bar,108,130,83.2
+INV5432,2025-05-20,Quick Commerce A,Green Tea,96,250,160.0
+INV5433,2025-05-20,Quick Commerce B,Peanut Butter,144,340,221.0
+INV5433,2025-05-20,Quick Commerce B,Filter Coffee,120,425,276.25
+INV5433,2025-05-20,Quick Commerce B,Red Lentils,72,230,149.5
+INV5433,2025-05-20,Quick Commerce B,Rolled Oats,60,160,104.0
+INV5434,2025-05-20,Marketplace A,Pasta,84,180,122.4
+INV5434,2025-05-20,Marketplace A,Filter Coffee,228,390,265.2
+INV5434,2025-05-20,Marketplace A,Sesame Oil,72,460,312.8
+INV5434,2025-05-20,Marketplace A,Rolled Oats,222,160,108.8
+INV5435,2025-05-20,Quick Commerce B,Pasta,84,195,126.75
+INV5435,2025-05-20,Quick Commerce B,Red Lentils,90,210,136.5
+INV5436,2025-05-20,Quick Commerce A,Green Tea,48,250,160.0
+INV5436,2025-05-20,Quick Commerce A,Red Lentils,198,230,147.2
+INV5436,2025-05-20,Quick Commerce A,Protein Bar,72,130,83.2
+INV5437,2025-05-21,Marketplace A,Rolled Oats,18,160,108.8
+INV5437,2025-05-21,Marketplace A,Filter Coffee,36,425,289.0
+INV5438,2025-05-21,Quick Commerce B,Sesame Oil,12,460,285.2
+INV5438,2025-05-21,Quick Commerce B,Rolled Oats,48,160,104.0
+INV5438,2025-05-21,Quick Commerce B,Tomato Paste,18,90,58.5
+INV5438,2025-05-21,Quick Commerce B,Green Tea,36,250,162.5
+INV5439,2025-05-21,Marketplace B,Red Lentils,132,230,161.0
+INV5439,2025-05-21,Marketplace B,Rolled Oats,48,160,112.0
+INV5439,2025-05-21,Marketplace B,Tomato Paste,48,90,63.0
+INV5440,2025-05-21,Quick Commerce B,Filter Coffee,162,425,276.25
+INV5440,2025-05-21,Quick Commerce B,Tomato Paste,156,90,58.5
+INV5441,2025-05-21,Marketplace B,Filter Coffee,60,425,297.5
+INV5441,2025-05-21,Marketplace B,Peanut Butter,48,340,238.0
+INV5441,2025-05-21,Marketplace B,Rolled Oats,222,160,112.0
+INV5442,2025-05-21,Quick Commerce A,Filter Coffee,72,425,272.0
+INV5442,2025-05-21,Quick Commerce A,Sesame Oil,102,460,294.4
+INV5443,2025-05-21,Quick Commerce B,Red Lentils,204,230,149.5
+INV5443,2025-05-21,Quick Commerce B,Green Tea,192,250,162.5
+INV5444,2025-05-21,Quick Commerce A,Filter Coffee,54,425,272.0
+INV5444,2025-05-21,Quick Commerce A,Rolled Oats,36,160,102.4
+INV5445,2025-05-21,Marketplace B,Protein Bar,222,130,91.0
+INV5445,2025-05-21,Marketplace B,Sesame Oil,222,460,322.0
+INV5445,2025-05-21,Marketplace B,Green Tea,216,250,175.0
+INV5446,2025-05-21,Marketplace A,Sesame Oil,84,460,312.8
+INV5447,2025-05-21,Quick Commerce B,Trail Mix,60,525,341.25
+INV5447,2025-05-21,Quick Commerce B,Tomato Paste,180,90,58.5
+INV5447,2025-05-21,Quick Commerce B,Filter Coffee,156,425,276.25
+INV5447,2025-05-21,Quick Commerce B,Rolled Oats,30,160,104.0
+INV5448,2025-05-21,Marketplace B,Red Lentils,180,230,161.0
+INV5449,2025-05-22,Marketplace A,Filter Coffee,18,425,289.0
+INV5449,2025-05-22,Marketplace A,Red Lentils,216,230,156.4
+INV5449,2025-05-22,Marketplace A,Sesame Oil,180,460,312.8
+INV5450,2025-05-22,Marketplace A,Sesame Oil,150,460,312.8
+INV5450,2025-05-22,Marketplace A,Protein Bar,84,130,88.4
+INV5450,2025-05-22,Marketplace A,Green Tea,180,250,170.0
+INV5450,2025-05-22,Marketplace A,Tomato Paste,102,90,61.2
+INV5451,2025-05-22,Quick Commerce A,Rolled Oats,126,160,102.4
+INV5451,2025-05-22,Quick Commerce A,Peanut Butter,216,340,217.6
+INV5451,2025-05-22,Quick Commerce A,Trail Mix,114,525,336.0
+INV5451,2025-05-22,Quick Commerce A,Protein Bar,198,130,83.2
+INV5452,2025-05-22,Marketplace B,Green Tea,84,250,175.0
+INV5453,2025-05-22,Quick Commerce A,Green Tea,132,250,160.0
+INV5453,2025-05-22,Quick Commerce A,Red Lentils,24,230,147.2
+INV5454,2025-05-22,Marketplace B,Rolled Oats,72,160,112.0
+INV5454,2025-05-22,Marketplace B,Sesame Oil,126,460,322.0
+INV5455,2025-05-22,Marketplace A,Protein Bar,198,130,88.4
+INV5455,2025-05-22,Marketplace A,Trail Mix,210,525,357.0
+INV5456,2025-05-22,Marketplace B,Green Tea,144,250,175.0
+INV5456,2025-05-22,Marketplace B,Pasta,144,195,136.5
+INV5456,2025-05-22,Marketplace B,Trail Mix,72,525,367.5
+INV5457,2025-05-22,Marketplace B,Peanut Butter,30,340,238.0
+INV5457,2025-05-22,Marketplace B,Red Lentils,198,230,161.0
+INV5458,2025-05-22,Quick Commerce B,Pasta,78,195,126.75
+INV5459,2025-05-22,Marketplace B,Red Lentils,114,230,161.0
+INV5459,2025-05-22,Marketplace B,Peanut Butter,54,340,238.0
+INV5459,2025-05-22,Marketplace B,Trail Mix,36,525,367.5
+INV5460,2025-05-23,Marketplace A,Trail Mix,144,525,357.0
+INV5460,2025-05-23,Marketplace A,Tomato Paste,222,90,61.2
+INV5460,2025-05-23,Marketplace A,Sesame Oil,84,420,285.6
+INV5460,2025-05-23,Marketplace A,Protein Bar,114,130,88.4
+INV5461,2025-05-23,Marketplace B,Tomato Paste,192,90,63.0
+INV5461,2025-05-23,Marketplace B,Protein Bar,132,130,91.0
+INV5461,2025-05-23,Marketplace B,Rolled Oats,48,160,112.0
+INV5461,2025-05-23,Marketplace B,Peanut Butter,186,340,238.0
+INV5462,2025-05-23,Marketplace B,Pasta,12,195,130.65
+INV5463,2025-05-23,Quick Commerce B,Trail Mix,72,480,312.0
+INV5463,2025-05-23,Quick Commerce B,Peanut Butter,204,340,221.0
+INV5464,2025-05-23,Quick Commerce A,Green Tea,96,250,160.0
+INV5464,2025-05-23,Quick Commerce A,Filter Coffee,126,425,272.0
+INV5464,2025-05-23,Quick Commerce A,Trail Mix,24,525,336.0
+INV5465,2025-05-23,Quick Commerce A,Tomato Paste,180,90,57.6
+INV5465,2025-05-23,Quick Commerce A,Protein Bar,168,130,83.2
+INV5465,2025-05-23,Quick Commerce A,Rolled Oats,120,160,102.4
+INV5465,2025-05-23,Quick Commerce A,Pasta,198,195,124.8
+INV5466,2025-05-23,Marketplace B,Trail Mix,186,525,367.5
+INV5467,2025-05-23,Marketplace B,Pasta,150,195,136.5
+INV5468,2025-05-23,Marketplace B,Sesame Oil,36,460,322.0
+INV5468,2025-05-23,Marketplace B,Pasta,126,195,136.5
+INV5468,2025-05-23,Marketplace B,Filter Coffee,180,425,297.5
+INV5469,2025-05-23,Quick Commerce B,Filter Coffee,120,425,276.25
+INV5470,2025-05-23,Quick Commerce B,Protein Bar,222,130,84.5
+INV5470,2025-05-23,Quick Commerce B,Filter Coffee,84,425,276.25
+INV5471,2025-05-23,Quick Commerce A,Sesame Oil,222,460,294.4
+INV5472,2025-05-23,Quick Commerce A,Trail Mix,234,525,336.0
+INV5472,2025-05-23,Quick Commerce A,Tomato Paste,150,90,57.6
+INV5472,2025-05-23,Quick Commerce A,Protein Bar,72,130,83.2
+INV5472,2025-05-23,Quick Commerce A,Peanut Butter,234,340,200.6
+INV5473,2025-05-23,Quick Commerce A,Tomato Paste,102,90,57.6
+INV5473,2025-05-23,Quick Commerce A,Sesame Oil,210,460,294.4
+INV5473,2025-05-23,Quick Commerce A,Filter Coffee,150,425,272.0
+INV5474,2025-05-23,Quick Commerce B,Sesame Oil,72,460,299.0
+INV5474,2025-05-23,Quick Commerce B,Red Lentils,192,230,149.5
+INV5474,2025-05-23,Quick Commerce B,Tomato Paste,186,90,58.5
+INV5474,2025-05-23,Quick Commerce B,Filter Coffee,192,425,276.25
+INV5475,2025-05-24,Quick Commerce B,Green Tea,186,250,162.5
+INV5476,2025-05-24,Quick Commerce A,Tomato Paste,198,90,57.6
+INV5477,2025-05-24,Marketplace B,Trail Mix,162,525,367.5
+INV5477,2025-05-24,Marketplace B,Green Tea,222,250,175.0
+INV5477,2025-05-24,Marketplace B,Protein Bar,12,130,91.0
+INV5477,2025-05-24,Marketplace B,Filter Coffee,24,425,297.5
+INV5478,2025-05-24,Marketplace B,Green Tea,198,250,175.0
+INV5478,2025-05-24,Marketplace B,Peanut Butter,78,340,238.0
+INV5479,2025-05-24,Marketplace A,Trail Mix,222,525,357.0
+INV5479,2025-05-24,Marketplace A,Pasta,126,195,132.6
+INV5479,2025-05-24,Marketplace A,Sesame Oil,180,460,312.8
+INV5479,2025-05-24,Marketplace A,Peanut Butter,204,340,231.2
+INV5480,2025-05-24,Quick Commerce A,Trail Mix,48,525,336.0
+INV5480,2025-05-24,Quick Commerce A,Red Lentils,60,230,147.2
+INV5480,2025-05-24,Quick Commerce A,Green Tea,12,250,160.0
+INV5480,2025-05-24,Quick Commerce A,Pasta,228,195,124.8
+INV5481,2025-05-24,Marketplace A,Sesame Oil,234,460,312.8
+INV5481,2025-05-24,Marketplace A,Rolled Oats,228,160,108.8
+INV5481,2025-05-24,Marketplace A,Peanut Butter,168,340,231.2
+INV5481,2025-05-24,Marketplace A,Green Tea,132,250,170.0
+INV5482,2025-05-24,Quick Commerce B,Peanut Butter,156,340,221.0
+INV5482,2025-05-24,Quick Commerce B,Sesame Oil,72,460,299.0
+INV5482,2025-05-24,Quick Commerce B,Rolled Oats,204,160,104.0
+INV5483,2025-05-24,Marketplace A,Tomato Paste,102,90,61.2
+INV5483,2025-05-24,Marketplace A,Green Tea,198,250,170.0
+INV5484,2025-05-24,Marketplace A,Red Lentils,42,230,156.4
+INV5485,2025-05-24,Marketplace A,Rolled Oats,228,160,108.8
+INV5485,2025-05-24,Marketplace A,Sesame Oil,72,420,285.6
+INV5485,2025-05-24,Marketplace A,Protein Bar,168,130,88.4
+INV5485,2025-05-24,Marketplace A,Red Lentils,228,230,156.4
+INV5486,2025-05-24,Quick Commerce A,Tomato Paste,102,90,57.6
+INV5486,2025-05-24,Quick Commerce A,Trail Mix,114,525,336.0
+INV5486,2025-05-24,Quick Commerce A,Green Tea,12,250,160.0
+INV5486,2025-05-24,Quick Commerce A,Sesame Oil,48,460,294.4
+INV5487,2025-05-24,Marketplace B,Green Tea,180,250,175.0
+INV5487,2025-05-24,Marketplace B,Pasta,132,195,136.5
+INV5488,2025-05-25,Quick Commerce B,Green Tea,162,250,162.5
+INV5489,2025-05-25,Marketplace A,Protein Bar,204,130,88.4
+INV5490,2025-05-25,Quick Commerce A,Tomato Paste,66,90,57.6
+INV5491,2025-05-25,Quick Commerce A,Red Lentils,36,230,147.2
+INV5492,2025-05-25,Marketplace A,Green Tea,120,250,170.0
+INV5493,2025-05-25,Quick Commerce B,Tomato Paste,168,90,58.5
+INV5493,2025-05-25,Quick Commerce B,Protein Bar,30,130,84.5
+INV5493,2025-05-25,Quick Commerce B,Rolled Oats,66,160,104.0
+INV5493,2025-05-25,Quick Commerce B,Red Lentils,42,230,149.5
+INV5494,2025-05-25,Marketplace B,Pasta,198,195,136.5
+INV5494,2025-05-25,Marketplace B,Filter Coffee,138,425,297.5
+INV5495,2025-05-25,Quick Commerce A,Tomato Paste,180,90,57.6
+INV5495,2025-05-25,Quick Commerce A,Red Lentils,132,230,147.2
+INV5495,2025-05-25,Quick Commerce A,Green Tea,12,250,160.0
+INV5495,2025-05-25,Quick Commerce A,Filter Coffee,24,425,272.0
+INV5496,2025-05-25,Quick Commerce A,Sesame Oil,168,460,294.4
+INV5496,2025-05-25,Quick Commerce A,Rolled Oats,60,160,102.4
+INV5496,2025-05-25,Quick Commerce A,Green Tea,48,250,160.0
+INV5496,2025-05-25,Quick Commerce A,Filter Coffee,168,425,272.0
+INV5497,2025-05-25,Quick Commerce A,Protein Bar,48,130,83.2
+INV5498,2025-05-25,Marketplace B,Tomato Paste,228,90,63.0
+INV5498,2025-05-25,Marketplace B,Red Lentils,126,230,161.0
+INV5498,2025-05-25,Marketplace B,Green Tea,126,250,175.0
+INV5498,2025-05-25,Marketplace B,Protein Bar,72,130,91.0
+INV5499,2025-05-26,Quick Commerce B,Peanut Butter,174,340,221.0
+INV5500,2025-05-26,Marketplace A,Red Lentils,168,230,156.4
+INV5501,2025-05-26,Marketplace A,Filter Coffee,60,425,289.0
+INV5501,2025-05-26,Marketplace A,Peanut Butter,210,340,231.2
+INV5501,2025-05-26,Marketplace A,Red Lentils,168,230,156.4
+INV5501,2025-05-26,Marketplace A,Rolled Oats,96,160,108.8
+INV5502,2025-05-26,Marketplace B,Rolled Oats,114,160,112.0
+INV5502,2025-05-26,Marketplace B,Peanut Butter,174,340,238.0
+INV5502,2025-05-26,Marketplace B,Pasta,66,195,136.5
+INV5503,2025-05-26,Marketplace A,Rolled Oats,96,160,108.8
+INV5504,2025-05-26,Marketplace B,Trail Mix,216,525,367.5
+INV5504,2025-05-26,Marketplace B,Rolled Oats,12,160,112.0
+INV5504,2025-05-26,Marketplace B,Tomato Paste,24,90,63.0
+INV5505,2025-05-26,Marketplace A,Sesame Oil,114,460,312.8
+INV5505,2025-05-26,Marketplace A,Pasta,72,180,122.4
+INV5505,2025-05-26,Marketplace A,Green Tea,120,250,170.0
+INV5506,2025-05-26,Marketplace A,Green Tea,222,250,170.0
+INV5506,2025-05-26,Marketplace A,Trail Mix,84,525,357.0
+INV5506,2025-05-26,Marketplace A,Red Lentils,144,230,156.4
+INV5507,2025-05-27,Marketplace A,Rolled Oats,12,160,108.8
+INV5507,2025-05-27,Marketplace A,Trail Mix,78,525,357.0
+INV5508,2025-05-27,Quick Commerce B,Tomato Paste,78,90,58.5
+INV5508,2025-05-27,Quick Commerce B,Pasta,168,195,126.75
+INV5509,2025-05-27,Quick Commerce A,Pasta,144,195,124.8
+INV5509,2025-05-27,Quick Commerce A,Tomato Paste,114,90,57.6
+INV5510,2025-05-27,Marketplace B,Protein Bar,108,130,91.0
+INV5510,2025-05-27,Marketplace B,Red Lentils,48,230,161.0
+INV5510,2025-05-27,Marketplace B,Filter Coffee,60,390,273.0
+INV5510,2025-05-27,Marketplace B,Rolled Oats,18,160,112.0
+INV5511,2025-05-27,Marketplace A,Pasta,18,195,132.6
+INV5511,2025-05-27,Marketplace A,Protein Bar,30,130,88.4
+INV5511,2025-05-27,Marketplace A,Filter Coffee,162,425,289.0
+INV5512,2025-05-27,Marketplace B,Peanut Butter,138,340,238.0
+INV5512,2025-05-27,Marketplace B,Rolled Oats,234,160,112.0
+INV5512,2025-05-27,Marketplace B,Filter Coffee,150,425,297.5
+INV5512,2025-05-27,Marketplace B,Tomato Paste,12,90,63.0
+INV5513,2025-05-27,Quick Commerce A,Green Tea,96,250,160.0
+INV5514,2025-05-28,Marketplace B,Tomato Paste,156,90,63.0
+INV5515,2025-05-28,Quick Commerce A,Protein Bar,72,130,83.2
+INV5515,2025-05-28,Quick Commerce A,Sesame Oil,138,460,294.4
+INV5516,2025-05-28,Quick Commerce B,Pasta,120,195,126.75
+INV5516,2025-05-28,Quick Commerce B,Green Tea,36,250,162.5
+INV5516,2025-05-28,Quick Commerce B,Sesame Oil,174,460,299.0
+INV5516,2025-05-28,Quick Commerce B,Peanut Butter,72,340,221.0
+INV5517,2025-05-28,Marketplace B,Red Lentils,36,230,161.0
+INV5517,2025-05-28,Marketplace B,Peanut Butter,66,340,238.0
+INV5517,2025-05-28,Marketplace B,Filter Coffee,132,425,284.75
+INV5518,2025-05-28,Quick Commerce B,Sesame Oil,54,460,299.0
+INV5518,2025-05-28,Quick Commerce B,Sesame Oil,54,460,299.0
+INV5518,2025-05-28,Quick Commerce B,Pasta,150,195,126.75
+INV5519,2025-05-28,Marketplace B,Peanut Butter,186,340,238.0
+INV5520,2025-05-29,Marketplace B,Sesame Oil,186,460,322.0
+INV5520,2025-05-29,Marketplace B,Protein Bar,24,130,91.0
+INV5521,2025-05-29,Quick Commerce B,Pasta,216,195,126.75
+INV5521,2025-05-29,Quick Commerce B,Sesame Oil,114,460,299.0
+INV5521,2025-05-29,Quick Commerce B,Rolled Oats,156,160,104.0
+INV5522,2025-05-29,Marketplace B,Sesame Oil,108,460,322.0
+INV5522,2025-05-29,Marketplace B,Peanut Butter,126,340,238.0
+INV5522,2025-05-29,Marketplace B,Filter Coffee,108,425,297.5
+INV5522,2025-05-29,Marketplace B,Pasta,120,195,136.5
+INV5523,2025-05-29,Marketplace A,Red Lentils,60,230,156.4
+INV5523,2025-05-29,Marketplace A,Peanut Butter,222,340,231.2
+INV5523,2025-05-29,Marketplace A,Green Tea,132,250,170.0
+INV5523,2025-05-29,Marketplace A,Protein Bar,138,130,88.4
+INV5524,2025-05-29,Marketplace A,Green Tea,36,250,170.0
+INV5525,2025-05-29,Quick Commerce B,Pasta,234,195,126.75
+INV5525,2025-05-29,Quick Commerce B,Protein Bar,138,130,84.5
+INV5525,2025-05-29,Quick Commerce B,Tomato Paste,186,90,58.5
+INV5525,2025-05-29,Quick Commerce B,Green Tea,198,250,162.5
+INV5526,2025-05-29,Quick Commerce B,Filter Coffee,60,390,253.5
+INV5526,2025-05-29,Quick Commerce B,Peanut Butter,168,340,221.0
+INV5526,2025-05-29,Quick Commerce B,Pasta,144,195,120.9
+INV5526,2025-05-29,Quick Commerce B,Rolled Oats,126,160,104.0
+INV5527,2025-05-29,Quick Commerce B,Pasta,192,195,126.75
+INV5527,2025-05-29,Quick Commerce B,Trail Mix,192,525,341.25
+INV5527,2025-05-29,Quick Commerce B,Rolled Oats,114,160,104.0
+INV5528,2025-05-29,Quick Commerce B,Peanut Butter,36,340,221.0
+INV5528,2025-05-29,Quick Commerce B,Red Lentils,234,210,136.5
+INV5528,2025-05-29,Quick Commerce B,Sesame Oil,120,460,299.0
+INV5528,2025-05-29,Quick Commerce B,Protein Bar,192,130,84.5
+INV5529,2025-05-29,Quick Commerce B,Rolled Oats,78,160,104.0
+INV5529,2025-05-29,Quick Commerce B,Pasta,222,195,126.75
+INV5529,2025-05-29,Quick Commerce B,Tomato Paste,204,90,58.5
+INV5530,2025-05-29,Quick Commerce B,Trail Mix,60,525,341.25
+INV5530,2025-05-29,Quick Commerce B,Filter Coffee,222,425,276.25
+INV5531,2025-05-30,Quick Commerce B,Protein Bar,90,130,84.5
+INV5531,2025-05-30,Quick Commerce B,Red Lentils,84,230,149.5
+INV5532,2025-05-30,Quick Commerce B,Protein Bar,108,130,84.5
+INV5532,2025-05-30,Quick Commerce B,Filter Coffee,12,425,276.25
+INV5532,2025-05-30,Quick Commerce B,Peanut Butter,54,340,221.0
+INV5533,2025-05-30,Quick Commerce A,Sesame Oil,162,460,294.4
+INV5534,2025-05-30,Marketplace B,Peanut Butter,138,340,238.0
+INV5534,2025-05-30,Marketplace B,Pasta,60,180,126.0
+INV5534,2025-05-30,Marketplace B,Protein Bar,54,130,91.0
+INV5534,2025-05-30,Marketplace B,Red Lentils,162,230,161.0
+INV5535,2025-05-30,Marketplace B,Protein Bar,234,130,91.0
+INV5535,2025-05-30,Marketplace B,Rolled Oats,30,160,112.0
+INV5535,2025-05-30,Marketplace B,Pasta,90,195,136.5
+INV5535,2025-05-30,Marketplace B,Green Tea,78,250,175.0
+INV5536,2025-05-30,Quick Commerce B,Sesame Oil,132,420,273.0
+INV5536,2025-05-30,Quick Commerce B,Protein Bar,36,130,84.5
+INV5537,2025-05-30,Marketplace B,Filter Coffee,96,425,297.5
+INV5537,2025-05-30,Marketplace B,Pasta,72,195,136.5
+INV5537,2025-05-30,Marketplace B,Protein Bar,204,130,91.0
+INV5538,2025-05-31,Quick Commerce B,Trail Mix,186,525,341.25
+INV5539,2025-05-31,Marketplace B,Trail Mix,108,525,367.5
+INV5539,2025-05-31,Marketplace B,Tomato Paste,144,90,63.0
+INV5539,2025-05-31,Marketplace B,Green Tea,90,250,175.0
+INV5540,2025-05-31,Quick Commerce A,Protein Bar,96,130,83.2
+INV5540,2025-05-31,Quick Commerce A,Peanut Butter,216,340,217.6
+INV5540,2025-05-31,Quick Commerce A,Sesame Oil,216,460,294.4
+INV5540,2025-05-31,Quick Commerce A,Pasta,36,195,124.8
+INV5541,2025-05-31,Quick Commerce A,Protein Bar,222,130,83.2
+INV5541,2025-05-31,Quick Commerce A,Rolled Oats,36,160,102.4
+INV5541,2025-05-31,Quick Commerce A,Red Lentils,180,230,147.2
+INV5541,2025-05-31,Quick Commerce A,Peanut Butter,144,340,217.6
+INV5542,2025-05-31,Quick Commerce A,Filter Coffee,78,425,272.0
+INV5542,2025-05-31,Quick Commerce A,Green Tea,96,250,160.0
+INV5542,2025-05-31,Quick Commerce A,Red Lentils,90,230,147.2
+INV5543,2025-05-31,Marketplace A,Sesame Oil,156,460,312.8
+INV5543,2025-05-31,Marketplace A,Filter Coffee,144,425,289.0
+INV5543,2025-05-31,Marketplace A,Green Tea,114,250,170.0
+INV5543,2025-05-31,Marketplace A,Peanut Butter,96,340,231.2
+INV5544,2025-05-31,Quick Commerce A,Rolled Oats,216,160,102.4
+INV5544,2025-05-31,Quick Commerce A,Pasta,210,195,124.8
+INV5545,2025-05-31,Marketplace A,Red Lentils,90,230,156.4
+INV5545,2025-05-31,Marketplace A,Red Lentils,90,230,156.4
+INV5545,2025-05-31,Marketplace A,Protein Bar,186,130,88.4
+INV5546,2025-05-31,Marketplace B,Green Tea,210,250,175.0
+INV5546,2025-05-31,Marketplace B,Pasta,66,195,136.5
+INV5546,2025-05-31,Marketplace B,Protein Bar,168,130,91.0
+INV5546,2025-05-31,Marketplace B,Rolled Oats,162,160,112.0
+INV5547,2025-05-31,Marketplace B,Sesame Oil,186,460,322.0
+INV5548,2025-05-31,Marketplace A,Filter Coffee,12,425,289.0
+INV5548,2025-05-31,Marketplace A,Rolled Oats,216,160,108.8
+INV5549,2025-06-01,Marketplace B,Red Lentils,228,230,161.0
+INV5549,2025-06-01,Marketplace B,Green Tea,90,250,175.0
+INV5549,2025-06-01,Marketplace B,Protein Bar,234,130,91.0
+INV5549,2025-06-01,Marketplace B,Rolled Oats,198,160,112.0
+INV5550,2025-06-01,Quick Commerce B,Green Tea,12,250,162.5
+INV5550,2025-06-01,Quick Commerce B,Pasta,186,195,126.75
+INV5551,2025-06-01,Quick Commerce A,Filter Coffee,192,425,272.0
+INV5551,2025-06-01,Quick Commerce A,Sesame Oil,60,460,294.4
+INV5551,2025-06-01,Quick Commerce A,Red Lentils,24,230,147.2
+INV5551,2025-06-01,Quick Commerce A,Protein Bar,24,130,83.2
+INV5552,2025-06-01,Quick Commerce A,Filter Coffee,216,425,272.0
+INV5553,2025-06-01,Marketplace B,Red Lentils,96,230,161.0
+INV5553,2025-06-01,Marketplace B,Peanut Butter,174,340,238.0
+INV5553,2025-06-01,Marketplace B,Green Tea,30,250,175.0
+INV5553,2025-06-01,Marketplace B,Rolled Oats,54,160,112.0
+INV5554,2025-06-01,Marketplace B,Trail Mix,120,525,367.5
+INV5555,2025-06-01,Marketplace B,Trail Mix,198,525,367.5
+INV5555,2025-06-01,Marketplace B,Sesame Oil,48,420,294.0
+INV5555,2025-06-01,Marketplace B,Rolled Oats,60,160,112.0
+INV5555,2025-06-01,Marketplace B,Green Tea,18,250,175.0
+INV5556,2025-06-01,Marketplace B,Filter Coffee,228,425,297.5
+INV5556,2025-06-01,Marketplace B,Pasta,78,195,136.5
+INV5556,2025-06-01,Marketplace B,Red Lentils,12,230,161.0
+INV5556,2025-06-01,Marketplace B,Peanut Butter,108,340,238.0
+INV5557,2025-06-01,Marketplace A,Red Lentils,180,230,156.4
+INV5558,2025-06-01,Quick Commerce B,Filter Coffee,54,425,276.25
+INV5558,2025-06-01,Quick Commerce B,Tomato Paste,216,90,58.5
+INV5558,2025-06-01,Quick Commerce B,Red Lentils,210,230,149.5
+INV5558,2025-06-01,Quick Commerce B,Peanut Butter,96,340,221.0
+INV5559,2025-06-01,Marketplace A,Red Lentils,96,230,156.4
+INV5559,2025-06-01,Marketplace A,Filter Coffee,126,425,289.0
+INV5559,2025-06-01,Marketplace A,Trail Mix,60,525,357.0
+INV5559,2025-06-01,Marketplace A,Protein Bar,132,130,88.4
+INV5560,2025-06-01,Marketplace A,Pasta,36,195,132.6
+INV5561,2025-06-01,Quick Commerce A,Rolled Oats,162,160,102.4
+INV5561,2025-06-01,Quick Commerce A,Pasta,186,195,124.8
+INV5561,2025-06-01,Quick Commerce A,Green Tea,204,250,160.0
+INV5562,2025-06-02,Quick Commerce B,Trail Mix,54,525,341.25
+INV5562,2025-06-02,Quick Commerce B,Green Tea,162,250,162.5
+INV5563,2025-06-02,Marketplace A,Rolled Oats,12,160,108.8
+INV5564,2025-06-02,Quick Commerce B,Filter Coffee,186,425,276.25
+INV5564,2025-06-02,Quick Commerce B,Red Lentils,180,230,149.5
+INV5565,2025-06-02,Quick Commerce B,Red Lentils,30,210,136.5
+INV5565,2025-06-02,Quick Commerce B,Rolled Oats,18,160,104.0
+INV5565,2025-06-02,Quick Commerce B,Sesame Oil,78,460,299.0
+INV5566,2025-06-02,Marketplace B,Sesame Oil,204,460,322.0
+INV5567,2025-06-02,Quick Commerce B,Protein Bar,30,130,78.0
+INV5568,2025-06-02,Quick Commerce A,Sesame Oil,168,460,271.4
+INV5568,2025-06-02,Quick Commerce A,Rolled Oats,192,160,102.4
+INV5568,2025-06-02,Quick Commerce A,Filter Coffee,138,425,259.25
+INV5568,2025-06-02,Quick Commerce A,Pasta,78,195,124.8
+INV5569,2025-06-02,Quick Commerce B,Protein Bar,198,130,84.5
+INV5569,2025-06-02,Quick Commerce B,Rolled Oats,54,160,104.0
+INV5569,2025-06-02,Quick Commerce B,Tomato Paste,120,90,58.5
+INV5569,2025-06-02,Quick Commerce B,Peanut Butter,72,340,221.0
+INV5570,2025-06-02,Quick Commerce B,Sesame Oil,102,460,299.0
+INV5571,2025-06-02,Marketplace B,Trail Mix,48,525,367.5
+INV5572,2025-06-03,Marketplace B,Peanut Butter,102,340,238.0
+INV5572,2025-06-03,Marketplace B,Red Lentils,138,210,147.0
+INV5572,2025-06-03,Marketplace B,Tomato Paste,42,90,63.0
+INV5572,2025-06-03,Marketplace B,Rolled Oats,12,160,112.0
+INV5573,2025-06-03,Marketplace B,Sesame Oil,60,460,322.0
+INV5573,2025-06-03,Marketplace B,Tomato Paste,96,90,63.0
+INV5573,2025-06-03,Marketplace B,Rolled Oats,54,160,112.0
+INV5574,2025-06-03,Quick Commerce A,Pasta,72,195,124.8
+INV5575,2025-06-03,Quick Commerce B,Protein Bar,102,130,84.5
+INV5575,2025-06-03,Quick Commerce B,Red Lentils,114,230,149.5
+INV5575,2025-06-03,Quick Commerce B,Trail Mix,108,525,341.25
+INV5576,2025-06-03,Marketplace A,Trail Mix,156,525,357.0
+INV5576,2025-06-03,Marketplace A,Tomato Paste,210,90,61.2
+INV5576,2025-06-03,Marketplace A,Rolled Oats,90,160,108.8
+INV5577,2025-06-03,Quick Commerce A,Tomato Paste,18,90,57.6
+INV5578,2025-06-03,Marketplace A,Red Lentils,84,230,156.4
+INV5578,2025-06-03,Marketplace A,Green Tea,36,250,170.0
+INV5579,2025-06-04,Quick Commerce B,Trail Mix,234,525,341.25
+INV5579,2025-06-04,Quick Commerce B,Green Tea,120,250,162.5
+INV5579,2025-06-04,Quick Commerce B,Peanut Butter,192,340,221.0
+INV5579,2025-06-04,Quick Commerce B,Filter Coffee,48,425,276.25
+INV5580,2025-06-04,Quick Commerce A,Tomato Paste,42,90,57.6
+INV5580,2025-06-04,Quick Commerce A,Peanut Butter,132,340,207.4
+INV5580,2025-06-04,Quick Commerce A,Sesame Oil,114,460,294.4
+INV5580,2025-06-04,Quick Commerce A,Trail Mix,210,525,336.0
+INV5581,2025-06-04,Quick Commerce A,Pasta,102,195,124.8
+INV5581,2025-06-04,Quick Commerce A,Red Lentils,210,230,147.2
+INV5581,2025-06-04,Quick Commerce A,Tomato Paste,42,90,57.6
+INV5581,2025-06-04,Quick Commerce A,Green Tea,96,250,160.0
+INV5582,2025-06-04,Marketplace B,Trail Mix,18,525,367.5
+INV5582,2025-06-04,Marketplace B,Protein Bar,192,130,91.0
+INV5583,2025-06-04,Marketplace B,Protein Bar,18,130,91.0
+INV5583,2025-06-04,Marketplace B,Filter Coffee,48,425,297.5
+INV5584,2025-06-04,Quick Commerce B,Peanut Butter,66,340,221.0
+INV5585,2025-06-04,Quick Commerce B,Filter Coffee,168,425,276.25
+INV5586,2025-06-04,Marketplace A,Sesame Oil,192,460,312.8
+INV5586,2025-06-04,Marketplace A,Protein Bar,54,130,88.4
+INV5586,2025-06-04,Marketplace A,Green Tea,66,250,170.0
+INV5587,2025-06-04,Marketplace B,Red Lentils,138,230,161.0
+INV5588,2025-06-04,Marketplace B,Pasta,78,195,136.5
+INV5588,2025-06-04,Marketplace B,Protein Bar,120,130,91.0
+INV5589,2025-06-04,Marketplace B,Green Tea,114,250,175.0
+INV5590,2025-06-04,Quick Commerce A,Filter Coffee,132,425,272.0
+INV5590,2025-06-04,Quick Commerce A,Red Lentils,72,230,147.2
+INV5590,2025-06-04,Quick Commerce A,Peanut Butter,162,340,217.6
+INV5590,2025-06-04,Quick Commerce A,Pasta,162,195,124.8
+INV5591,2025-06-05,Quick Commerce B,Protein Bar,90,130,84.5
+INV5592,2025-06-05,Quick Commerce B,Trail Mix,174,525,325.5
+INV5592,2025-06-05,Quick Commerce B,Rolled Oats,66,160,96.0
+INV5592,2025-06-05,Quick Commerce B,Green Tea,108,250,162.5
+INV5593,2025-06-05,Quick Commerce B,Red Lentils,42,230,149.5
+INV5593,2025-06-05,Quick Commerce B,Tomato Paste,120,90,58.5
+INV5593,2025-06-05,Quick Commerce B,Rolled Oats,168,160,104.0
+INV5593,2025-06-05,Quick Commerce B,Protein Bar,72,120,78.0
+INV5594,2025-06-05,Marketplace A,Tomato Paste,186,90,61.2
+INV5594,2025-06-05,Marketplace A,Red Lentils,192,230,156.4
+INV5595,2025-06-05,Marketplace A,Rolled Oats,36,160,108.8
+INV5595,2025-06-05,Marketplace A,Green Tea,120,250,170.0
+INV5596,2025-06-06,Quick Commerce A,Green Tea,204,250,160.0
+INV5596,2025-06-06,Quick Commerce A,Filter Coffee,228,425,272.0
+INV5596,2025-06-06,Quick Commerce A,Tomato Paste,108,90,57.6
+INV5596,2025-06-06,Quick Commerce A,Peanut Butter,234,340,217.6
+INV5597,2025-06-06,Marketplace A,Rolled Oats,204,160,108.8
+INV5597,2025-06-06,Marketplace A,Filter Coffee,12,425,276.25
+INV5597,2025-06-06,Marketplace A,Protein Bar,198,130,88.4
+INV5597,2025-06-06,Marketplace A,Tomato Paste,150,90,61.2
+INV5598,2025-06-06,Quick Commerce A,Pasta,54,195,124.8
+INV5598,2025-06-06,Quick Commerce A,Filter Coffee,150,425,272.0
+INV5598,2025-06-06,Quick Commerce A,Sesame Oil,90,460,294.4
+INV5598,2025-06-06,Quick Commerce A,Peanut Butter,24,340,217.6
+INV5599,2025-06-06,Marketplace A,Green Tea,150,250,170.0
+INV5600,2025-06-06,Quick Commerce A,Filter Coffee,162,425,272.0
+INV5600,2025-06-06,Quick Commerce A,Green Tea,150,250,160.0
+INV5600,2025-06-06,Quick Commerce A,Red Lentils,222,230,147.2
+INV5601,2025-06-06,Marketplace A,Filter Coffee,186,425,289.0
+INV5601,2025-06-06,Marketplace A,Green Tea,186,250,170.0
+INV5602,2025-06-06,Quick Commerce A,Rolled Oats,138,160,102.4
+INV5603,2025-06-06,Marketplace A,Peanut Butter,222,340,231.2
+INV5603,2025-06-06,Marketplace A,Pasta,138,195,132.6
+INV5604,2025-06-06,Marketplace B,Rolled Oats,132,160,112.0
+INV5604,2025-06-06,Marketplace B,Trail Mix,222,525,367.5
+INV5605,2025-06-07,Marketplace A,Pasta,84,195,132.6
+INV5605,2025-06-07,Marketplace A,Filter Coffee,54,425,289.0
+INV5606,2025-06-07,Marketplace B,Pasta,204,195,136.5
+INV5606,2025-06-07,Marketplace B,Red Lentils,90,210,147.0
+INV5606,2025-06-07,Marketplace B,Sesame Oil,234,460,322.0
+INV5606,2025-06-07,Marketplace B,Tomato Paste,216,90,63.0
+INV5607,2025-06-07,Marketplace B,Sesame Oil,216,460,322.0
+INV5607,2025-06-07,Marketplace B,Tomato Paste,162,90,63.0
+INV5608,2025-06-07,Quick Commerce A,Pasta,156,195,124.8
+INV5608,2025-06-07,Quick Commerce A,Rolled Oats,144,160,102.4
+INV5608,2025-06-07,Quick Commerce A,Green Tea,66,250,160.0
+INV5609,2025-06-07,Quick Commerce A,Sesame Oil,204,460,294.4
+INV5609,2025-06-07,Quick Commerce A,Green Tea,114,250,160.0
+INV5609,2025-06-07,Quick Commerce A,Tomato Paste,36,90,57.6
+INV5609,2025-06-07,Quick Commerce A,Trail Mix,174,525,336.0
+INV5610,2025-06-07,Quick Commerce A,Peanut Butter,66,340,217.6
+INV5610,2025-06-07,Quick Commerce A,Protein Bar,66,130,83.2
+INV5611,2025-06-08,Marketplace B,Peanut Butter,48,340,238.0
+INV5611,2025-06-08,Marketplace B,Pasta,156,195,136.5
+INV5611,2025-06-08,Marketplace B,Rolled Oats,12,160,112.0
+INV5612,2025-06-08,Quick Commerce B,Pasta,36,195,126.75
+INV5612,2025-06-08,Quick Commerce B,Green Tea,114,250,162.5
+INV5612,2025-06-08,Quick Commerce B,Rolled Oats,126,160,104.0
+INV5613,2025-06-08,Marketplace A,Red Lentils,72,210,142.8
+INV5613,2025-06-08,Marketplace A,Green Tea,12,250,170.0
+INV5613,2025-06-08,Marketplace A,Tomato Paste,138,90,61.2
+INV5613,2025-06-08,Marketplace A,Peanut Butter,204,340,231.2
+INV5614,2025-06-08,Quick Commerce B,Tomato Paste,126,90,58.5
+INV5614,2025-06-08,Quick Commerce B,Green Tea,174,250,162.5
+INV5614,2025-06-08,Quick Commerce B,Trail Mix,78,525,341.25
+INV5615,2025-06-08,Quick Commerce B,Peanut Butter,210,340,221.0
+INV5615,2025-06-08,Quick Commerce B,Green Tea,138,250,162.5
+INV5616,2025-06-08,Quick Commerce B,Filter Coffee,174,425,276.25
+INV5616,2025-06-08,Quick Commerce B,Red Lentils,30,230,149.5
+INV5617,2025-06-08,Quick Commerce B,Protein Bar,132,130,84.5
+INV5617,2025-06-08,Quick Commerce B,Pasta,192,195,126.75
+INV5618,2025-06-08,Marketplace A,Tomato Paste,96,90,61.2
+INV5618,2025-06-08,Marketplace A,Filter Coffee,210,425,289.0
+INV5619,2025-06-08,Marketplace B,Red Lentils,78,230,161.0
+INV5620,2025-06-08,Quick Commerce A,Filter Coffee,210,425,272.0
+INV5620,2025-06-08,Quick Commerce A,Peanut Butter,90,340,217.6
+INV5620,2025-06-08,Quick Commerce A,Protein Bar,12,130,83.2
+INV5620,2025-06-08,Quick Commerce A,Tomato Paste,12,90,57.6
+INV5621,2025-06-08,Quick Commerce B,Trail Mix,234,525,341.25
+INV5621,2025-06-08,Quick Commerce B,Green Tea,210,250,162.5
+INV5621,2025-06-08,Quick Commerce B,Protein Bar,60,130,84.5
+INV5621,2025-06-08,Quick Commerce B,Rolled Oats,30,160,104.0
+INV5622,2025-06-08,Marketplace B,Sesame Oil,168,420,294.0
+INV5623,2025-06-08,Quick Commerce A,Filter Coffee,60,425,272.0
+INV5623,2025-06-08,Quick Commerce A,Pasta,216,195,124.8
+INV5624,2025-06-08,Quick Commerce A,Green Tea,102,250,160.0
+INV5624,2025-06-08,Quick Commerce A,Tomato Paste,234,90,57.6
+INV5625,2025-06-09,Quick Commerce B,Red Lentils,216,230,142.6
+INV5625,2025-06-09,Quick Commerce B,Peanut Butter,78,340,221.0
+INV5625,2025-06-09,Quick Commerce B,Sesame Oil,180,420,273.0
+INV5626,2025-06-09,Marketplace A,Trail Mix,162,525,357.0
+INV5626,2025-06-09,Marketplace A,Red Lentils,234,230,156.4
+INV5626,2025-06-09,Marketplace A,Green Tea,90,250,170.0
+INV5626,2025-06-09,Marketplace A,Rolled Oats,72,160,108.8
+INV5627,2025-06-09,Quick Commerce A,Peanut Butter,186,340,217.6
+INV5627,2025-06-09,Quick Commerce A,Rolled Oats,78,160,102.4
+INV5627,2025-06-09,Quick Commerce A,Tomato Paste,222,90,57.6
+INV5627,2025-06-09,Quick Commerce A,Red Lentils,198,230,147.2
+INV5628,2025-06-09,Quick Commerce B,Filter Coffee,234,425,276.25
+INV5628,2025-06-09,Quick Commerce B,Trail Mix,210,525,341.25
+INV5628,2025-06-09,Quick Commerce B,Rolled Oats,192,160,104.0
+INV5629,2025-06-09,Marketplace B,Rolled Oats,18,160,112.0
+INV5629,2025-06-09,Marketplace B,Green Tea,168,250,175.0
+INV5629,2025-06-09,Marketplace B,Filter Coffee,162,425,297.5
+INV5629,2025-06-09,Marketplace B,Pasta,132,195,136.5
+INV5630,2025-06-09,Marketplace A,Trail Mix,150,525,357.0
+INV5630,2025-06-09,Marketplace A,Red Lentils,150,230,156.4
+INV5631,2025-06-09,Marketplace A,Peanut Butter,138,340,231.2
+INV5631,2025-06-09,Marketplace A,Sesame Oil,60,460,312.8
+INV5631,2025-06-09,Marketplace A,Pasta,108,195,132.6
+INV5631,2025-06-09,Marketplace A,Green Tea,36,250,170.0
+INV5632,2025-06-09,Marketplace B,Rolled Oats,174,160,112.0
+INV5632,2025-06-09,Marketplace B,Pasta,30,195,136.5
+INV5633,2025-06-10,Marketplace A,Protein Bar,186,130,88.4
+INV5633,2025-06-10,Marketplace A,Sesame Oil,78,460,312.8
+INV5634,2025-06-10,Quick Commerce B,Protein Bar,66,130,84.5
+INV5634,2025-06-10,Quick Commerce B,Green Tea,156,250,162.5
+INV5635,2025-06-10,Marketplace B,Tomato Paste,54,90,63.0
+INV5635,2025-06-10,Marketplace B,Protein Bar,186,130,87.1
+INV5636,2025-06-10,Quick Commerce A,Trail Mix,84,525,336.0
+INV5636,2025-06-10,Quick Commerce A,Protein Bar,138,130,83.2
+INV5637,2025-06-10,Marketplace A,Green Tea,162,250,170.0
+INV5637,2025-06-10,Marketplace A,Peanut Butter,150,340,231.2
+INV5637,2025-06-10,Marketplace A,Protein Bar,108,130,88.4
+INV5637,2025-06-10,Marketplace A,Filter Coffee,30,390,265.2
+INV5638,2025-06-10,Quick Commerce A,Tomato Paste,198,90,57.6
+INV5638,2025-06-10,Quick Commerce A,Green Tea,18,250,160.0
+INV5638,2025-06-10,Quick Commerce A,Peanut Butter,192,340,217.6
+INV5638,2025-06-10,Quick Commerce A,Trail Mix,186,525,336.0
+INV5639,2025-06-10,Marketplace A,Pasta,126,180,122.4
+INV5639,2025-06-10,Marketplace A,Rolled Oats,156,160,108.8
+INV5639,2025-06-10,Marketplace A,Trail Mix,120,525,357.0
+INV5639,2025-06-10,Marketplace A,Filter Coffee,150,425,289.0
+INV5640,2025-06-10,Quick Commerce A,Filter Coffee,36,425,272.0
+INV5640,2025-06-10,Quick Commerce A,Trail Mix,204,525,336.0
+INV5640,2025-06-10,Quick Commerce A,Red Lentils,12,230,147.2
+INV5640,2025-06-10,Quick Commerce A,Tomato Paste,204,90,57.6
+INV5641,2025-06-10,Quick Commerce B,Tomato Paste,168,90,58.5
+INV5641,2025-06-10,Quick Commerce B,Rolled Oats,228,160,104.0
+INV5642,2025-06-11,Quick Commerce B,Pasta,24,195,126.75
+INV5642,2025-06-11,Quick Commerce B,Protein Bar,12,120,78.0
+INV5642,2025-06-11,Quick Commerce B,Rolled Oats,30,160,104.0
+INV5642,2025-06-11,Quick Commerce B,Trail Mix,48,525,341.25
+INV5643,2025-06-11,Quick Commerce A,Trail Mix,138,525,336.0
+INV5643,2025-06-11,Quick Commerce A,Green Tea,114,250,160.0
+INV5643,2025-06-11,Quick Commerce A,Tomato Paste,78,90,57.6
+INV5643,2025-06-11,Quick Commerce A,Sesame Oil,234,460,294.4
+INV5644,2025-06-11,Quick Commerce B,Green Tea,138,250,162.5
+INV5644,2025-06-11,Quick Commerce B,Sesame Oil,216,460,299.0
+INV5644,2025-06-11,Quick Commerce B,Pasta,222,195,126.75
+INV5644,2025-06-11,Quick Commerce B,Protein Bar,96,120,78.0
+INV5645,2025-06-11,Marketplace A,Protein Bar,126,130,88.4
+INV5645,2025-06-11,Marketplace A,Pasta,54,195,132.6
+INV5645,2025-06-11,Marketplace A,Tomato Paste,96,90,61.2
+INV5646,2025-06-11,Quick Commerce A,Red Lentils,18,230,147.2
+INV5647,2025-06-11,Quick Commerce A,Sesame Oil,204,460,294.4
+INV5647,2025-06-11,Quick Commerce A,Trail Mix,96,525,336.0
+INV5647,2025-06-11,Quick Commerce A,Protein Bar,60,130,83.2
+INV5647,2025-06-11,Quick Commerce A,Tomato Paste,204,90,54.9
+INV5648,2025-06-11,Marketplace B,Green Tea,12,250,175.0
+INV5648,2025-06-11,Marketplace B,Filter Coffee,222,425,297.5
+INV5648,2025-06-11,Marketplace B,Protein Bar,126,120,84.0
+INV5649,2025-06-11,Quick Commerce B,Filter Coffee,210,425,276.25
+INV5649,2025-06-11,Quick Commerce B,Peanut Butter,48,340,221.0
+INV5650,2025-06-11,Quick Commerce B,Filter Coffee,192,425,276.25
+INV5651,2025-06-11,Quick Commerce B,Green Tea,78,250,162.5
+INV5651,2025-06-11,Quick Commerce B,Peanut Butter,48,340,221.0
+INV5651,2025-06-11,Quick Commerce B,Trail Mix,60,525,341.25
+INV5652,2025-06-11,Quick Commerce A,Filter Coffee,126,425,272.0
+INV5652,2025-06-11,Quick Commerce A,Pasta,102,195,124.8
+INV5652,2025-06-11,Quick Commerce A,Peanut Butter,12,340,217.6
+INV5653,2025-06-11,Marketplace B,Tomato Paste,168,90,63.0
+INV5654,2025-06-11,Marketplace B,Rolled Oats,180,160,112.0
+INV5654,2025-06-11,Marketplace B,Protein Bar,126,130,91.0
+INV5654,2025-06-11,Marketplace B,Filter Coffee,204,425,297.5
+INV5655,2025-06-11,Marketplace A,Filter Coffee,132,390,265.2
+INV5655,2025-06-11,Marketplace A,Sesame Oil,12,460,312.8
+INV5655,2025-06-11,Marketplace A,Protein Bar,150,130,88.4
+INV5655,2025-06-11,Marketplace A,Pasta,180,195,132.6
+INV5656,2025-06-11,Marketplace A,Red Lentils,24,230,156.4
+INV5657,2025-06-11,Marketplace A,Rolled Oats,180,160,108.8
+INV5658,2025-06-11,Quick Commerce B,Rolled Oats,114,160,104.0
+INV5658,2025-06-11,Quick Commerce B,Red Lentils,192,230,149.5
+INV5658,2025-06-11,Quick Commerce B,Tomato Paste,138,90,58.5
+INV5659,2025-06-12,Marketplace B,Pasta,216,195,136.5
+INV5660,2025-06-12,Quick Commerce B,Protein Bar,60,130,84.5
+INV5660,2025-06-12,Quick Commerce B,Green Tea,216,250,162.5
+INV5660,2025-06-12,Quick Commerce B,Red Lentils,132,230,149.5
+INV5660,2025-06-12,Quick Commerce B,Tomato Paste,18,90,58.5
+INV5661,2025-06-12,Quick Commerce A,Sesame Oil,96,460,294.4
+INV5661,2025-06-12,Quick Commerce A,Tomato Paste,72,90,57.6
+INV5661,2025-06-12,Quick Commerce A,Green Tea,102,250,160.0
+INV5661,2025-06-12,Quick Commerce A,Pasta,144,195,124.8
+INV5662,2025-06-12,Quick Commerce A,Sesame Oil,66,460,294.4
+INV5662,2025-06-12,Quick Commerce A,Protein Bar,216,130,83.2
+INV5662,2025-06-12,Quick Commerce A,Rolled Oats,102,160,102.4
+INV5663,2025-06-12,Marketplace B,Tomato Paste,48,90,63.0
+INV5663,2025-06-12,Marketplace B,Trail Mix,42,525,367.5
+INV5664,2025-06-12,Quick Commerce A,Sesame Oil,54,420,268.8
+INV5664,2025-06-12,Quick Commerce A,Pasta,150,195,124.8
+INV5664,2025-06-12,Quick Commerce A,Tomato Paste,120,90,57.6
+INV5664,2025-06-12,Quick Commerce A,Protein Bar,210,130,83.2
+INV5665,2025-06-12,Marketplace A,Filter Coffee,30,425,289.0
+INV5665,2025-06-12,Marketplace A,Red Lentils,216,230,156.4
+INV5665,2025-06-12,Marketplace A,Pasta,84,195,132.6
+INV5666,2025-06-12,Quick Commerce B,Tomato Paste,198,90,58.5
+INV5666,2025-06-12,Quick Commerce B,Rolled Oats,114,160,104.0
+INV5666,2025-06-12,Quick Commerce B,Filter Coffee,228,390,253.5
+INV5667,2025-06-12,Quick Commerce B,Protein Bar,162,130,84.5
+INV5668,2025-06-13,Marketplace A,Green Tea,72,250,170.0
+INV5669,2025-06-13,Marketplace B,Peanut Butter,24,340,238.0
+INV5670,2025-06-13,Marketplace B,Peanut Butter,24,340,238.0
+INV5670,2025-06-13,Marketplace B,Rolled Oats,12,160,112.0
+INV5670,2025-06-13,Marketplace B,Trail Mix,150,525,367.5
+INV5670,2025-06-13,Marketplace B,Protein Bar,168,130,91.0
+INV5671,2025-06-13,Quick Commerce A,Peanut Butter,108,340,217.6
+INV5672,2025-06-13,Marketplace A,Tomato Paste,78,90,61.2
+INV5672,2025-06-13,Marketplace A,Red Lentils,60,230,156.4
+INV5672,2025-06-13,Marketplace A,Rolled Oats,174,160,108.8
+INV5672,2025-06-13,Marketplace A,Sesame Oil,126,460,299.0
+INV5673,2025-06-13,Marketplace B,Trail Mix,198,525,367.5
+INV5674,2025-06-13,Marketplace A,Rolled Oats,18,160,104.0
+INV5675,2025-06-13,Quick Commerce A,Filter Coffee,90,425,272.0
+INV5675,2025-06-13,Quick Commerce A,Peanut Butter,102,340,217.6
+INV5675,2025-06-13,Quick Commerce A,Pasta,186,195,124.8
+INV5675,2025-06-13,Quick Commerce A,Rolled Oats,126,160,102.4
+INV5676,2025-06-13,Quick Commerce A,Peanut Butter,228,340,217.6
+INV5676,2025-06-13,Quick Commerce A,Sesame Oil,192,460,294.4
+INV5676,2025-06-13,Quick Commerce A,Tomato Paste,186,90,57.6
+INV5676,2025-06-13,Quick Commerce A,Green Tea,78,250,160.0
+INV5677,2025-06-13,Marketplace B,Green Tea,108,250,175.0
+INV5677,2025-06-13,Marketplace B,Trail Mix,180,525,367.5
+INV5678,2025-06-13,Quick Commerce A,Red Lentils,168,230,147.2
+INV5678,2025-06-13,Quick Commerce A,Peanut Butter,210,340,217.6
+INV5678,2025-06-13,Quick Commerce A,Trail Mix,18,525,336.0
+INV5678,2025-06-13,Quick Commerce A,Pasta,126,195,124.8
+INV5679,2025-06-14,Quick Commerce B,Filter Coffee,126,425,276.25
+INV5679,2025-06-14,Quick Commerce B,Trail Mix,120,525,341.25
+INV5679,2025-06-14,Quick Commerce B,Protein Bar,12,130,84.5
+INV5680,2025-06-14,Quick Commerce A,Peanut Butter,186,340,217.6
+INV5680,2025-06-14,Quick Commerce A,Sesame Oil,156,460,294.4
+INV5681,2025-06-14,Quick Commerce B,Filter Coffee,84,425,276.25
+INV5681,2025-06-14,Quick Commerce B,Protein Bar,138,130,84.5
+INV5682,2025-06-14,Quick Commerce B,Filter Coffee,24,390,253.5
+INV5682,2025-06-14,Quick Commerce B,Trail Mix,198,480,312.0
+INV5682,2025-06-14,Quick Commerce B,Sesame Oil,186,460,299.0
+INV5683,2025-06-14,Marketplace B,Sesame Oil,66,460,322.0
+INV5683,2025-06-14,Marketplace B,Trail Mix,138,525,367.5
+INV5683,2025-06-14,Marketplace B,Tomato Paste,102,90,63.0
+INV5683,2025-06-14,Marketplace B,Rolled Oats,60,160,112.0
+INV5684,2025-06-14,Quick Commerce A,Filter Coffee,72,425,272.0
+INV5684,2025-06-14,Quick Commerce A,Tomato Paste,48,90,57.6
+INV5684,2025-06-14,Quick Commerce A,Green Tea,156,250,160.0
+INV5684,2025-06-14,Quick Commerce A,Red Lentils,132,230,147.2
+INV5685,2025-06-14,Marketplace B,Pasta,108,195,136.5
+INV5685,2025-06-14,Marketplace B,Protein Bar,186,130,91.0
+INV5686,2025-06-14,Marketplace B,Red Lentils,66,230,161.0
+INV5686,2025-06-14,Marketplace B,Pasta,156,195,136.5
+INV5686,2025-06-14,Marketplace B,Trail Mix,180,525,367.5
+INV5687,2025-06-14,Marketplace B,Protein Bar,192,130,91.0
+INV5687,2025-06-14,Marketplace B,Trail Mix,138,525,367.5
+INV5688,2025-06-14,Marketplace A,Green Tea,114,250,170.0
+INV5688,2025-06-14,Marketplace A,Trail Mix,192,525,357.0
+INV5689,2025-06-14,Quick Commerce B,Peanut Butter,198,340,221.0
+INV5689,2025-06-14,Quick Commerce B,Red Lentils,210,230,149.5
+INV5689,2025-06-14,Quick Commerce B,Tomato Paste,192,90,58.5
+INV5689,2025-06-14,Quick Commerce B,Filter Coffee,234,425,276.25
+INV5690,2025-06-14,Quick Commerce B,Green Tea,162,250,162.5
+INV5690,2025-06-14,Quick Commerce B,Tomato Paste,126,90,58.5
+INV5690,2025-06-14,Quick Commerce B,Rolled Oats,216,160,104.0
+INV5690,2025-06-14,Quick Commerce B,Pasta,126,195,126.75
+INV5691,2025-06-14,Marketplace B,Filter Coffee,60,425,297.5
+INV5691,2025-06-14,Marketplace B,Tomato Paste,120,90,63.0
+INV5691,2025-06-14,Marketplace B,Peanut Butter,78,340,238.0
+INV5692,2025-06-15,Marketplace A,Rolled Oats,102,160,104.0
+INV5693,2025-06-15,Marketplace A,Rolled Oats,156,160,108.8
+INV5693,2025-06-15,Marketplace A,Green Tea,186,250,170.0
+INV5693,2025-06-15,Marketplace A,Red Lentils,180,230,156.4
+INV5693,2025-06-15,Marketplace A,Trail Mix,162,525,357.0
+INV5694,2025-06-15,Marketplace B,Red Lentils,96,230,161.0
+INV5694,2025-06-15,Marketplace B,Tomato Paste,192,90,63.0
+INV5695,2025-06-15,Quick Commerce A,Pasta,66,195,124.8
+INV5695,2025-06-15,Quick Commerce A,Red Lentils,24,230,147.2
+INV5695,2025-06-15,Quick Commerce A,Green Tea,96,250,160.0
+INV5696,2025-06-15,Quick Commerce B,Sesame Oil,54,460,299.0
+INV5696,2025-06-15,Quick Commerce B,Tomato Paste,228,90,58.5
+INV5697,2025-06-15,Quick Commerce B,Sesame Oil,48,460,299.0
+INV5697,2025-06-15,Quick Commerce B,Trail Mix,138,480,312.0
+INV5697,2025-06-15,Quick Commerce B,Filter Coffee,90,425,255.0
+INV5697,2025-06-15,Quick Commerce B,Peanut Butter,54,340,221.0
+INV5698,2025-06-15,Quick Commerce A,Trail Mix,174,525,336.0
+INV5698,2025-06-15,Quick Commerce A,Green Tea,90,250,160.0
+INV5698,2025-06-15,Quick Commerce A,Peanut Butter,228,340,217.6
+INV5698,2025-06-15,Quick Commerce A,Pasta,36,195,124.8
+INV5699,2025-06-15,Marketplace B,Sesame Oil,216,460,322.0
+INV5700,2025-06-15,Marketplace A,Trail Mix,24,525,357.0
+INV5700,2025-06-15,Marketplace A,Rolled Oats,150,160,108.8
+INV5700,2025-06-15,Marketplace A,Sesame Oil,54,420,285.6
+INV5701,2025-06-16,Marketplace A,Trail Mix,18,525,357.0
+INV5701,2025-06-16,Marketplace A,Filter Coffee,96,425,289.0
+INV5701,2025-06-16,Marketplace A,Protein Bar,90,130,88.4
+INV5702,2025-06-16,Quick Commerce A,Green Tea,198,250,147.5
+INV5703,2025-06-16,Marketplace B,Red Lentils,192,230,161.0
+INV5703,2025-06-16,Marketplace B,Protein Bar,210,130,91.0
+INV5703,2025-06-16,Marketplace B,Peanut Butter,12,340,238.0
+INV5703,2025-06-16,Marketplace B,Trail Mix,42,525,367.5
+INV5704,2025-06-16,Quick Commerce A,Tomato Paste,36,90,57.6
+INV5704,2025-06-16,Quick Commerce A,Red Lentils,66,230,147.2
+INV5704,2025-06-16,Quick Commerce A,Protein Bar,204,130,83.2
+INV5705,2025-06-16,Quick Commerce B,Green Tea,42,250,162.5
+INV5706,2025-06-16,Quick Commerce B,Trail Mix,228,525,341.25
+INV5707,2025-06-16,Quick Commerce A,Tomato Paste,234,90,57.6
+INV5707,2025-06-16,Quick Commerce A,Green Tea,42,250,160.0
+INV5707,2025-06-16,Quick Commerce A,Protein Bar,234,130,83.2
+INV5707,2025-06-16,Quick Commerce A,Peanut Butter,48,340,217.6
+INV5708,2025-06-16,Marketplace A,Rolled Oats,114,160,108.8
+INV5708,2025-06-16,Marketplace A,Filter Coffee,24,425,289.0
+INV5709,2025-06-16,Marketplace B,Trail Mix,30,525,367.5
+INV5709,2025-06-16,Marketplace B,Tomato Paste,198,90,63.0
+INV5709,2025-06-16,Marketplace B,Peanut Butter,66,340,238.0
+INV5710,2025-06-17,Quick Commerce A,Green Tea,216,250,160.0
+INV5710,2025-06-17,Quick Commerce A,Pasta,54,180,115.2
+INV5711,2025-06-17,Quick Commerce B,Green Tea,120,250,162.5
+INV5712,2025-06-17,Marketplace B,Peanut Butter,192,340,238.0
+INV5713,2025-06-17,Marketplace B,Rolled Oats,210,160,112.0
+INV5713,2025-06-17,Marketplace B,Filter Coffee,18,425,297.5
+INV5713,2025-06-17,Marketplace B,Pasta,48,195,136.5
+INV5714,2025-06-17,Quick Commerce B,Trail Mix,132,525,341.25
+INV5714,2025-06-17,Quick Commerce B,Protein Bar,216,120,78.0
+INV5714,2025-06-17,Quick Commerce B,Sesame Oil,162,460,299.0
+INV5715,2025-06-17,Quick Commerce A,Tomato Paste,54,90,57.6
+INV5715,2025-06-17,Quick Commerce A,Filter Coffee,144,425,272.0
+INV5715,2025-06-17,Quick Commerce A,Peanut Butter,24,340,217.6
+INV5715,2025-06-17,Quick Commerce A,Rolled Oats,174,160,102.4
+INV5716,2025-06-17,Quick Commerce B,Sesame Oil,24,460,299.0
+INV5717,2025-06-17,Marketplace B,Red Lentils,186,230,161.0
+INV5717,2025-06-17,Marketplace B,Tomato Paste,42,90,63.0
+INV5718,2025-06-17,Marketplace A,Pasta,90,195,132.6
+INV5718,2025-06-17,Marketplace A,Green Tea,216,250,170.0
+INV5718,2025-06-17,Marketplace A,Sesame Oil,204,460,312.8
+INV5719,2025-06-17,Marketplace B,Green Tea,234,250,175.0
+INV5719,2025-06-17,Marketplace B,Red Lentils,228,230,161.0
+INV5719,2025-06-17,Marketplace B,Pasta,186,195,136.5
+INV5719,2025-06-17,Marketplace B,Tomato Paste,162,90,63.0
+INV5720,2025-06-17,Marketplace A,Green Tea,138,250,170.0
+INV5721,2025-06-17,Quick Commerce A,Trail Mix,174,525,336.0
+INV5722,2025-06-17,Marketplace B,Sesame Oil,150,460,322.0
+INV5722,2025-06-17,Marketplace B,Trail Mix,84,525,367.5
+INV5722,2025-06-17,Marketplace B,Red Lentils,120,230,161.0
+INV5722,2025-06-17,Marketplace B,Rolled Oats,66,160,112.0
+INV5723,2025-06-18,Quick Commerce B,Rolled Oats,24,160,104.0
+INV5723,2025-06-18,Quick Commerce B,Protein Bar,114,130,84.5
+INV5724,2025-06-18,Quick Commerce A,Filter Coffee,216,425,272.0
+INV5724,2025-06-18,Quick Commerce A,Sesame Oil,204,460,294.4
+INV5725,2025-06-18,Marketplace A,Peanut Butter,12,340,231.2
+INV5725,2025-06-18,Marketplace A,Protein Bar,84,130,88.4
+INV5726,2025-06-18,Marketplace B,Red Lentils,84,230,161.0
+INV5726,2025-06-18,Marketplace B,Sesame Oil,150,460,322.0
+INV5727,2025-06-18,Quick Commerce A,Peanut Butter,108,340,217.6
+INV5727,2025-06-18,Quick Commerce A,Green Tea,222,250,160.0
+INV5728,2025-06-18,Quick Commerce B,Pasta,180,195,126.75
+INV5728,2025-06-18,Quick Commerce B,Tomato Paste,192,90,58.5
+INV5729,2025-06-18,Marketplace B,Filter Coffee,234,425,297.5
+INV5729,2025-06-18,Marketplace B,Tomato Paste,66,90,63.0
+INV5729,2025-06-18,Marketplace B,Green Tea,78,250,175.0
+INV5729,2025-06-18,Marketplace B,Sesame Oil,18,460,322.0
+INV5730,2025-06-18,Marketplace B,Sesame Oil,126,460,322.0
+INV5730,2025-06-18,Marketplace B,Red Lentils,90,230,161.0
+INV5730,2025-06-18,Marketplace B,Tomato Paste,114,90,63.0
+INV5731,2025-06-19,Marketplace B,Protein Bar,24,130,91.0
+INV5731,2025-06-19,Marketplace B,Red Lentils,210,230,161.0
+INV5732,2025-06-19,Marketplace B,Peanut Butter,180,340,238.0
+INV5732,2025-06-19,Marketplace B,Trail Mix,42,525,367.5
+INV5732,2025-06-19,Marketplace B,Pasta,216,195,136.5
+INV5733,2025-06-19,Marketplace A,Rolled Oats,150,160,108.8
+INV5733,2025-06-19,Marketplace A,Pasta,12,180,122.4
+INV5734,2025-06-19,Quick Commerce B,Filter Coffee,138,425,276.25
+INV5735,2025-06-19,Quick Commerce A,Tomato Paste,198,90,57.6
+INV5735,2025-06-19,Quick Commerce A,Green Tea,96,250,160.0
+INV5736,2025-06-19,Quick Commerce B,Red Lentils,204,230,149.5
+INV5736,2025-06-19,Quick Commerce B,Filter Coffee,66,425,276.25
+INV5736,2025-06-19,Quick Commerce B,Peanut Butter,54,340,221.0
+INV5737,2025-06-19,Marketplace A,Filter Coffee,78,425,289.0
+INV5737,2025-06-19,Marketplace A,Green Tea,162,250,170.0
+INV5738,2025-06-19,Marketplace B,Rolled Oats,72,160,112.0
+INV5738,2025-06-19,Marketplace B,Trail Mix,210,525,367.5
+INV5738,2025-06-19,Marketplace B,Filter Coffee,102,425,297.5
+INV5739,2025-06-19,Marketplace A,Trail Mix,234,525,357.0
+INV5739,2025-06-19,Marketplace A,Rolled Oats,60,160,108.8
+INV5739,2025-06-19,Marketplace A,Pasta,222,195,132.6
+INV5739,2025-06-19,Marketplace A,Green Tea,228,250,170.0
+INV5740,2025-06-19,Marketplace A,Pasta,102,180,122.4
+INV5741,2025-06-19,Quick Commerce B,Pasta,126,195,126.75
+INV5741,2025-06-19,Quick Commerce B,Trail Mix,120,525,341.25
+INV5741,2025-06-19,Quick Commerce B,Filter Coffee,156,425,276.25
+INV5741,2025-06-19,Quick Commerce B,Sesame Oil,156,460,299.0
+INV5742,2025-06-20,Quick Commerce B,Pasta,204,195,126.75
+INV5742,2025-06-20,Quick Commerce B,Green Tea,24,250,162.5
+INV5743,2025-06-20,Quick Commerce B,Tomato Paste,132,90,58.5
+INV5743,2025-06-20,Quick Commerce B,Peanut Butter,48,340,221.0
+INV5744,2025-06-20,Quick Commerce A,Peanut Butter,144,340,217.6
+INV5744,2025-06-20,Quick Commerce A,Filter Coffee,48,425,272.0
+INV5744,2025-06-20,Quick Commerce A,Red Lentils,90,230,147.2
+INV5744,2025-06-20,Quick Commerce A,Sesame Oil,192,460,294.4
+INV5745,2025-06-20,Quick Commerce A,Trail Mix,174,525,336.0
+INV5745,2025-06-20,Quick Commerce A,Green Tea,102,250,160.0
+INV5745,2025-06-20,Quick Commerce A,Red Lentils,90,230,147.2
+INV5745,2025-06-20,Quick Commerce A,Peanut Butter,216,340,217.6
+INV5746,2025-06-20,Quick Commerce A,Trail Mix,234,525,336.0
+INV5746,2025-06-20,Quick Commerce A,Rolled Oats,30,160,102.4
+INV5746,2025-06-20,Quick Commerce A,Filter Coffee,138,425,272.0
+INV5746,2025-06-20,Quick Commerce A,Sesame Oil,156,420,268.8
+INV5747,2025-06-21,Marketplace A,Sesame Oil,234,460,312.8
+INV5747,2025-06-21,Marketplace A,Trail Mix,36,480,326.4
+INV5747,2025-06-21,Marketplace A,Peanut Butter,168,340,231.2
+INV5747,2025-06-21,Marketplace A,Green Tea,168,250,157.5
+INV5748,2025-06-22,Marketplace B,Peanut Butter,12,340,238.0
+INV5748,2025-06-22,Marketplace B,Protein Bar,180,120,84.0
+INV5748,2025-06-22,Marketplace B,Filter Coffee,174,425,297.5
+INV5749,2025-06-22,Marketplace B,Sesame Oil,156,460,322.0
+INV5749,2025-06-22,Marketplace B,Tomato Paste,60,90,63.0
+INV5750,2025-06-22,Marketplace B,Red Lentils,96,230,161.0
+INV5750,2025-06-22,Marketplace B,Protein Bar,144,130,91.0
+INV5750,2025-06-22,Marketplace B,Tomato Paste,42,90,63.0
+INV5750,2025-06-22,Marketplace B,Trail Mix,60,480,336.0
+INV5751,2025-06-22,Marketplace B,Filter Coffee,204,425,297.5
+INV5752,2025-06-22,Quick Commerce A,Trail Mix,150,480,307.2
+INV5753,2025-06-22,Marketplace B,Green Tea,12,250,175.0
+INV5753,2025-06-22,Marketplace B,Red Lentils,96,230,161.0
+INV5754,2025-06-22,Quick Commerce A,Protein Bar,150,130,83.2
+INV5754,2025-06-22,Quick Commerce A,Tomato Paste,222,90,57.6
+INV5755,2025-06-22,Marketplace B,Protein Bar,84,130,91.0
+INV5755,2025-06-22,Marketplace B,Trail Mix,150,525,367.5
+INV5755,2025-06-22,Marketplace B,Rolled Oats,36,160,112.0
+INV5755,2025-06-22,Marketplace B,Tomato Paste,126,90,63.0
+INV5756,2025-06-22,Marketplace A,Red Lentils,144,230,156.4
+INV5756,2025-06-22,Marketplace A,Sesame Oil,216,460,312.8
+INV5756,2025-06-22,Marketplace A,Filter Coffee,102,425,289.0
+INV5756,2025-06-22,Marketplace A,Peanut Butter,216,340,231.2
+INV5757,2025-06-22,Quick Commerce A,Green Tea,102,250,160.0
+INV5757,2025-06-22,Quick Commerce A,Sesame Oil,60,460,294.4
+INV5758,2025-06-22,Marketplace A,Sesame Oil,72,460,312.8
+INV5758,2025-06-22,Marketplace A,Rolled Oats,192,160,108.8
+INV5758,2025-06-22,Marketplace A,Peanut Butter,84,340,231.2
+INV5759,2025-06-22,Quick Commerce B,Tomato Paste,228,90,58.5
+INV5760,2025-06-22,Marketplace A,Peanut Butter,132,340,231.2
+INV5760,2025-06-22,Marketplace A,Red Lentils,90,230,156.4
+INV5760,2025-06-22,Marketplace A,Pasta,102,195,132.6
+INV5761,2025-06-22,Marketplace B,Trail Mix,210,525,367.5
+INV5761,2025-06-22,Marketplace B,Green Tea,198,250,175.0
+INV5761,2025-06-22,Marketplace B,Filter Coffee,222,425,297.5
+INV5761,2025-06-22,Marketplace B,Peanut Butter,192,340,238.0
+INV5762,2025-06-23,Marketplace A,Protein Bar,222,130,88.4
+INV5762,2025-06-23,Marketplace A,Tomato Paste,210,90,58.5
+INV5762,2025-06-23,Marketplace A,Red Lentils,114,230,156.4
+INV5762,2025-06-23,Marketplace A,Trail Mix,216,525,357.0
+INV5763,2025-06-23,Marketplace A,Green Tea,174,250,170.0
+INV5764,2025-06-23,Quick Commerce A,Pasta,18,195,124.8
+INV5764,2025-06-23,Quick Commerce A,Sesame Oil,144,460,294.4
+INV5764,2025-06-23,Quick Commerce A,Peanut Butter,210,340,217.6
+INV5764,2025-06-23,Quick Commerce A,Peanut Butter,210,340,217.6
+INV5765,2025-06-23,Quick Commerce B,Protein Bar,48,130,84.5
+INV5765,2025-06-23,Quick Commerce B,Rolled Oats,156,160,104.0
+INV5766,2025-06-23,Marketplace B,Filter Coffee,108,425,297.5
+INV5766,2025-06-23,Marketplace B,Rolled Oats,42,160,112.0
+INV5766,2025-06-23,Marketplace B,Peanut Butter,90,340,238.0
+INV5767,2025-06-23,Marketplace B,Peanut Butter,198,340,238.0
+INV5767,2025-06-23,Marketplace B,Protein Bar,42,130,91.0
+INV5768,2025-06-24,Marketplace B,Peanut Butter,234,340,238.0
+INV5768,2025-06-24,Marketplace B,Filter Coffee,228,425,297.5
+INV5768,2025-06-24,Marketplace B,Sesame Oil,48,460,299.0
+INV5769,2025-06-24,Marketplace B,Red Lentils,120,230,161.0
+INV5769,2025-06-24,Marketplace B,Filter Coffee,150,425,297.5
+INV5770,2025-06-24,Quick Commerce B,Pasta,42,195,126.75
+INV5770,2025-06-24,Quick Commerce B,Rolled Oats,54,160,104.0
+INV5770,2025-06-24,Quick Commerce B,Peanut Butter,54,340,221.0
+INV5771,2025-06-24,Marketplace A,Filter Coffee,222,425,289.0
+INV5772,2025-06-24,Marketplace A,Pasta,162,195,132.6
+INV5772,2025-06-24,Marketplace A,Tomato Paste,30,90,61.2
+INV5773,2025-06-24,Quick Commerce A,Sesame Oil,162,460,294.4
+INV5774,2025-06-24,Quick Commerce B,Protein Bar,54,130,84.5
+INV5774,2025-06-24,Quick Commerce B,Rolled Oats,54,160,104.0
+INV5774,2025-06-24,Quick Commerce B,Peanut Butter,156,340,221.0
+INV5774,2025-06-24,Quick Commerce B,Sesame Oil,48,460,299.0
+INV5775,2025-06-24,Marketplace B,Sesame Oil,192,460,322.0
+INV5776,2025-06-24,Quick Commerce B,Red Lentils,24,230,149.5
+INV5777,2025-06-24,Marketplace A,Protein Bar,210,130,88.4
+INV5778,2025-06-24,Quick Commerce A,Protein Bar,168,130,83.2
+INV5778,2025-06-24,Quick Commerce A,Sesame Oil,204,460,294.4
+INV5778,2025-06-24,Quick Commerce A,Green Tea,12,250,160.0
+INV5779,2025-06-25,Quick Commerce B,Filter Coffee,30,425,276.25
+INV5779,2025-06-25,Quick Commerce B,Red Lentils,72,230,149.5
+INV5779,2025-06-25,Quick Commerce B,Sesame Oil,102,460,299.0
+INV5780,2025-06-25,Quick Commerce B,Trail Mix,66,525,341.25
+INV5780,2025-06-25,Quick Commerce B,Rolled Oats,132,160,104.0
+INV5781,2025-06-25,Marketplace B,Red Lentils,144,230,154.1
+INV5781,2025-06-25,Marketplace B,Peanut Butter,174,340,238.0
+INV5781,2025-06-25,Marketplace B,Rolled Oats,228,160,112.0
+INV5781,2025-06-25,Marketplace B,Green Tea,18,250,175.0
+INV5782,2025-06-25,Quick Commerce B,Rolled Oats,18,160,104.0
+INV5783,2025-06-25,Quick Commerce A,Filter Coffee,60,425,272.0
+INV5783,2025-06-25,Quick Commerce A,Trail Mix,144,525,336.0
+INV5784,2025-06-25,Quick Commerce A,Peanut Butter,234,340,217.6
+INV5785,2025-06-25,Marketplace B,Tomato Paste,54,90,63.0
+INV5785,2025-06-25,Marketplace B,Trail Mix,150,525,367.5
+INV5785,2025-06-25,Marketplace B,Sesame Oil,144,460,322.0
+INV5786,2025-06-25,Marketplace A,Filter Coffee,162,425,289.0
+INV5786,2025-06-25,Marketplace A,Sesame Oil,162,460,312.8
+INV5786,2025-06-25,Marketplace A,Red Lentils,228,230,156.4
+INV5787,2025-06-26,Marketplace A,Peanut Butter,168,340,231.2
+INV5788,2025-06-26,Quick Commerce A,Protein Bar,138,130,83.2
+INV5788,2025-06-26,Quick Commerce A,Peanut Butter,24,340,217.6
+INV5788,2025-06-26,Quick Commerce A,Tomato Paste,222,90,57.6
+INV5789,2025-06-26,Quick Commerce A,Tomato Paste,126,90,57.6
+INV5789,2025-06-26,Quick Commerce A,Filter Coffee,96,425,272.0
+INV5789,2025-06-26,Quick Commerce A,Peanut Butter,12,340,217.6
+INV5789,2025-06-26,Quick Commerce A,Sesame Oil,36,420,268.8
+INV5790,2025-06-26,Quick Commerce B,Red Lentils,132,230,149.5
+INV5791,2025-06-26,Marketplace A,Green Tea,192,250,170.0
+INV5791,2025-06-26,Marketplace A,Protein Bar,156,130,88.4
+INV5791,2025-06-26,Marketplace A,Peanut Butter,132,340,231.2
+INV5791,2025-06-26,Marketplace A,Trail Mix,234,480,326.4
+INV5792,2025-06-26,Marketplace A,Protein Bar,42,130,88.4
+INV5792,2025-06-26,Marketplace A,Pasta,120,195,132.6
+INV5793,2025-06-26,Marketplace A,Rolled Oats,204,160,108.8
+INV5793,2025-06-26,Marketplace A,Peanut Butter,192,340,231.2
+INV5793,2025-06-26,Marketplace A,Protein Bar,162,130,88.4
+INV5793,2025-06-26,Marketplace A,Filter Coffee,42,390,265.2
+INV5794,2025-06-26,Marketplace A,Sesame Oil,60,460,299.0
+INV5794,2025-06-26,Marketplace A,Red Lentils,132,210,142.8
+INV5795,2025-06-26,Quick Commerce B,Rolled Oats,42,160,104.0
+INV5795,2025-06-26,Quick Commerce B,Pasta,48,195,126.75
+INV5795,2025-06-26,Quick Commerce B,Filter Coffee,102,425,276.25
+INV5796,2025-06-26,Marketplace A,Tomato Paste,24,90,61.2
+INV5796,2025-06-26,Marketplace A,Green Tea,204,250,170.0
+INV5796,2025-06-26,Marketplace A,Rolled Oats,198,160,108.8
+INV5797,2025-06-26,Marketplace A,Filter Coffee,12,425,289.0
+INV5797,2025-06-26,Marketplace A,Green Tea,30,250,170.0
+INV5797,2025-06-26,Marketplace A,Sesame Oil,150,460,312.8
+INV5798,2025-06-27,Quick Commerce A,Sesame Oil,102,460,294.4
+INV5798,2025-06-27,Quick Commerce A,Red Lentils,162,230,147.2
+INV5798,2025-06-27,Quick Commerce A,Filter Coffee,60,390,249.6
+INV5798,2025-06-27,Quick Commerce A,Tomato Paste,132,90,57.6
+INV5799,2025-06-27,Quick Commerce A,Filter Coffee,60,425,272.0
+INV5799,2025-06-27,Quick Commerce A,Peanut Butter,24,340,217.6
+INV5799,2025-06-27,Quick Commerce A,Pasta,60,195,124.8
+INV5799,2025-06-27,Quick Commerce A,Tomato Paste,174,90,57.6
+INV5800,2025-06-27,Quick Commerce A,Pasta,30,195,124.8
+INV5800,2025-06-27,Quick Commerce A,Trail Mix,114,525,336.0
+INV5800,2025-06-27,Quick Commerce A,Tomato Paste,84,90,57.6
+INV5801,2025-06-27,Marketplace B,Peanut Butter,216,340,238.0
+INV5801,2025-06-27,Marketplace B,Filter Coffee,90,390,273.0
+INV5801,2025-06-27,Marketplace B,Pasta,228,195,136.5
+INV5801,2025-06-27,Marketplace B,Trail Mix,72,525,367.5
+INV5802,2025-06-27,Quick Commerce B,Green Tea,36,250,162.5
+INV5802,2025-06-27,Quick Commerce B,Protein Bar,186,130,84.5
+INV5802,2025-06-27,Quick Commerce B,Sesame Oil,222,460,299.0
+INV5803,2025-06-27,Marketplace B,Filter Coffee,174,425,297.5
+INV5803,2025-06-27,Marketplace B,Green Tea,222,250,175.0
+INV5804,2025-06-27,Marketplace A,Filter Coffee,156,425,289.0
+INV5805,2025-06-27,Quick Commerce B,Peanut Butter,126,340,204.0
+INV5806,2025-06-28,Quick Commerce A,Red Lentils,36,230,147.2
+INV5806,2025-06-28,Quick Commerce A,Green Tea,66,250,160.0
+INV5806,2025-06-28,Quick Commerce A,Peanut Butter,216,340,217.6
+INV5807,2025-06-28,Marketplace B,Protein Bar,162,130,91.0
+INV5807,2025-06-28,Marketplace B,Tomato Paste,168,90,58.5
+INV5807,2025-06-28,Marketplace B,Rolled Oats,198,160,112.0
+INV5807,2025-06-28,Marketplace B,Red Lentils,222,230,161.0
+INV5808,2025-06-28,Quick Commerce B,Sesame Oil,186,460,299.0
+INV5809,2025-06-28,Marketplace B,Tomato Paste,180,90,63.0
+INV5810,2025-06-28,Quick Commerce B,Trail Mix,30,480,312.0
+INV5810,2025-06-28,Quick Commerce B,Filter Coffee,126,390,253.5
+INV5810,2025-06-28,Quick Commerce B,Pasta,24,195,126.75
+INV5811,2025-06-28,Marketplace B,Tomato Paste,36,90,63.0
+INV5811,2025-06-28,Marketplace B,Trail Mix,204,525,367.5
+INV5811,2025-06-28,Marketplace B,Pasta,180,195,136.5
+INV5812,2025-06-28,Quick Commerce A,Red Lentils,48,210,134.4
+INV5812,2025-06-28,Quick Commerce A,Sesame Oil,228,460,294.4
+INV5812,2025-06-28,Quick Commerce A,Rolled Oats,192,160,102.4
+INV5812,2025-06-28,Quick Commerce A,Trail Mix,114,525,336.0
+INV5813,2025-06-28,Marketplace B,Peanut Butter,144,340,238.0
+INV5813,2025-06-28,Marketplace B,Green Tea,96,250,175.0
+INV5813,2025-06-28,Marketplace B,Protein Bar,36,130,91.0
+INV5814,2025-06-29,Quick Commerce A,Green Tea,138,250,160.0
+INV5814,2025-06-29,Quick Commerce A,Pasta,168,195,124.8
+INV5815,2025-06-29,Quick Commerce A,Red Lentils,120,230,147.2
+INV5815,2025-06-29,Quick Commerce A,Peanut Butter,168,340,217.6
+INV5816,2025-06-29,Quick Commerce A,Filter Coffee,30,425,272.0
+INV5816,2025-06-29,Quick Commerce A,Protein Bar,90,130,83.2
+INV5816,2025-06-29,Quick Commerce A,Trail Mix,168,480,307.2
+INV5816,2025-06-29,Quick Commerce A,Peanut Butter,108,340,217.6
+INV5817,2025-06-29,Quick Commerce A,Pasta,24,195,124.8
+INV5818,2025-06-29,Marketplace B,Protein Bar,78,120,84.0
+INV5819,2025-06-29,Marketplace A,Green Tea,126,250,170.0
+INV5820,2025-06-30,Quick Commerce B,Rolled Oats,234,160,104.0
+INV5820,2025-06-30,Quick Commerce B,Peanut Butter,84,340,221.0
+INV5821,2025-06-30,Marketplace B,Rolled Oats,168,160,112.0
+INV5821,2025-06-30,Marketplace B,Green Tea,216,250,175.0
+INV5821,2025-06-30,Marketplace B,Filter Coffee,162,425,297.5
+INV5821,2025-06-30,Marketplace B,Red Lentils,48,230,161.0
+INV5822,2025-06-30,Quick Commerce A,Sesame Oil,222,460,294.4
+INV5822,2025-06-30,Quick Commerce A,Tomato Paste,186,90,57.6
+INV5823,2025-06-30,Quick Commerce A,Sesame Oil,234,460,294.4
+INV5823,2025-06-30,Quick Commerce A,Trail Mix,108,525,336.0
+INV5823,2025-06-30,Quick Commerce A,Filter Coffee,174,425,272.0
+INV5823,2025-06-30,Quick Commerce A,Rolled Oats,216,160,102.4
+INV5824,2025-06-30,Quick Commerce B,Protein Bar,78,130,80.6
+INV5824,2025-06-30,Quick Commerce B,Sesame Oil,24,460,299.0
+INV5824,2025-06-30,Quick Commerce B,Peanut Butter,114,340,221.0
+INV5825,2025-06-30,Marketplace A,Sesame Oil,174,460,312.8
+INV5825,2025-06-30,Marketplace A,Green Tea,54,250,170.0
+INV5826,2025-06-30,Marketplace A,Trail Mix,96,525,357.0
+INV5826,2025-06-30,Marketplace A,Green Tea,72,250,170.0
+INV5826,2025-06-30,Marketplace A,Red Lentils,210,230,156.4
+INV5826,2025-06-30,Marketplace A,Pasta,150,195,132.6
+INV5827,2025-06-30,Marketplace B,Rolled Oats,72,160,112.0
+INV5828,2025-06-30,Marketplace B,Filter Coffee,180,425,297.5
+INV5828,2025-06-30,Marketplace B,Red Lentils,138,230,161.0
+INV5828,2025-06-30,Marketplace B,Rolled Oats,162,160,112.0
+INV5828,2025-06-30,Marketplace B,Peanut Butter,60,340,238.0
+INV5829,2025-06-30,Marketplace A,Tomato Paste,96,90,61.2
+INV5829,2025-06-30,Marketplace A,Peanut Butter,102,340,231.2
+INV5829,2025-06-30,Marketplace A,Pasta,192,195,132.6
+INV5830,2025-06-30,Quick Commerce B,Red Lentils,144,210,136.5
+INV5830,2025-06-30,Quick Commerce B,Peanut Butter,72,340,221.0
